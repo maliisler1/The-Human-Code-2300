@@ -199,7 +199,7 @@
       "name": "Pim the Lost Button",
       "tr": "Küçük Lina'nın kırmızı paltosundan kopan dördüncü düğme Pim, sokağın altındaki Kayıp Eşyalar Şehri'ne düşer. Oranın tek kuralı var: buraya düşen bir daha çıkamaz. Pim buna inanmıyor. İngilizce konuşmalı, 20 dilde altyazılı, 1 dakikalık bölümler.",
       "en": "Pim, the fourth button on little Lina's red coat, snaps off and falls into the City of Lost Things under the street. There is one rule down there: whatever falls here never goes back up. Pim doesn't believe it. One-minute episodes, spoken in English.",
-      "episodes": 5,
+      "episodes": 6,
       "loc": {
         "de": "Pim, der vierte Knopf an Linas rotem Mantel, reißt ab und fällt in die Stadt der verlorenen Dinge unter der Straße. Dort gilt eine Regel: Was hierher fällt, kommt nie wieder hinauf. Pim glaubt das nicht. Einminütige Folgen.",
         "fr": "Pim, le quatrième bouton du manteau rouge de la petite Lina, se détache et tombe dans la Ville des Objets Perdus, sous la rue. Là-bas, une seule règle : ce qui tombe ici ne remonte jamais. Pim n'y croit pas. Épisodes d'une minute.",
@@ -1960,6 +1960,364 @@
               "நாளைக்கா?",
               "நாளைக்கு.",
               "ஒரு நாள் நான் சரியான கதவைக் கண்டுபிடிப்பேன்."
+            ]
+          }
+        },
+        "6": {
+          "cues": [
+            [
+              0.35,
+              1.52
+            ],
+            [
+              5.51,
+              7.07
+            ],
+            [
+              10.63,
+              12.16
+            ],
+            [
+              15.75,
+              17.46
+            ],
+            [
+              20.87,
+              22.84
+            ],
+            [
+              25.99,
+              27.53
+            ],
+            [
+              31.11,
+              33.56
+            ],
+            [
+              36.23,
+              37.16
+            ],
+            [
+              41.35,
+              43.67
+            ],
+            [
+              46.47,
+              47.91
+            ],
+            [
+              51.59,
+              52.96
+            ],
+            [
+              56.51,
+              57.59
+            ],
+            [
+              57.79,
+              60.06
+            ]
+          ],
+          "text": {
+            "en": [
+              "Rain. A lot of rain.",
+              "The city is filling up!",
+              "Boing. Wet boing.",
+              "Everyone up the Lost Hill. Now.",
+              "Wait. Look at the water.",
+              "I am looking. It is water.",
+              "It is going up. Up the drain.",
+              "Water goes up?",
+              "When there is too much of it, yes.",
+              "No. Absolutely not.",
+              "Rule number one?",
+              "Rule number one.",
+              "Then tomorrow we break it properly."
+            ],
+            "tr": [
+              "Yağmur. Hem de çok yağmur.",
+              "Şehir doluyor!",
+              "Boing. Islak boing.",
+              "Herkes Kayıp Tepe'ye. Hemen.",
+              "Dur. Suya bak.",
+              "Bakıyorum. Su işte.",
+              "Yukarı çıkıyor. Mazgaldan yukarı.",
+              "Su yukarı mı çıkar?",
+              "Çok olunca, evet.",
+              "Hayır. Kesinlikle olmaz.",
+              "Bir numaralı kural mı?",
+              "Bir numaralı kural.",
+              "O zaman yarın onu adam gibi kıracağız."
+            ],
+            "es": [
+              "Lluvia. Mucha lluvia.",
+              "¡La ciudad se está llenando!",
+              "Boing. Boing mojado.",
+              "Todos a la Colina Perdida. Ya.",
+              "Espera. Mira el agua.",
+              "La miro. Es agua.",
+              "Está subiendo. Sube por el desagüe.",
+              "¿El agua sube?",
+              "Cuando hay demasiada, sí.",
+              "No. De ninguna manera.",
+              "¿Regla número uno?",
+              "Regla número uno.",
+              "Entonces mañana la rompemos en serio."
+            ],
+            "fr": [
+              "De la pluie. Beaucoup de pluie.",
+              "La ville se remplit !",
+              "Boing. Boing mouillé.",
+              "Tout le monde sur la Colline Perdue. Maintenant.",
+              "Attends. Regarde l'eau.",
+              "Je regarde. C'est de l'eau.",
+              "Elle monte. Elle remonte la bouche d'égout.",
+              "L'eau monte ?",
+              "Quand il y en a trop, oui.",
+              "Non. Absolument pas.",
+              "Règle numéro un ?",
+              "Règle numéro un.",
+              "Alors demain on la casse pour de bon."
+            ],
+            "de": [
+              "Regen. Eine Menge Regen.",
+              "Die Stadt läuft voll!",
+              "Boing. Nasses Boing.",
+              "Alle hoch auf den Verlorenen Hügel. Sofort.",
+              "Warte. Sieh dir das Wasser an.",
+              "Ich sehe es. Es ist Wasser.",
+              "Es steigt. Den Gully hinauf.",
+              "Wasser steigt nach oben?",
+              "Wenn es zu viel davon gibt, ja.",
+              "Nein. Auf keinen Fall.",
+              "Regel Nummer eins?",
+              "Regel Nummer eins.",
+              "Dann brechen wir sie morgen richtig."
+            ],
+            "it": [
+              "Pioggia. Tanta pioggia.",
+              "La città si sta riempiendo!",
+              "Boing. Boing bagnato.",
+              "Tutti sulla Collina Perduta. Subito.",
+              "Aspetta. Guarda l'acqua.",
+              "La guardo. È acqua.",
+              "Sta salendo. Su per il tombino.",
+              "L'acqua sale?",
+              "Quando ce n'è troppa, sì.",
+              "No. Assolutamente no.",
+              "Regola numero uno?",
+              "Regola numero uno.",
+              "Allora domani la rompiamo per bene."
+            ],
+            "pt": [
+              "Chuva. Muita chuva.",
+              "A cidade está a encher!",
+              "Boing. Boing molhado.",
+              "Todos para a Colina Perdida. Já.",
+              "Espera. Olha para a água.",
+              "Estou a olhar. É água.",
+              "Está a subir. A subir pelo ralo.",
+              "A água sobe?",
+              "Quando há demasiada, sim.",
+              "Não. De maneira nenhuma.",
+              "Regra número um?",
+              "Regra número um.",
+              "Então amanhã partimo-la a sério."
+            ],
+            "ru": [
+              "Дождь. Очень много дождя.",
+              "Город наполняется!",
+              "Бойнг. Мокрый бойнг.",
+              "Все на Потерянный холм. Сейчас же.",
+              "Погоди. Посмотри на воду.",
+              "Смотрю. Это вода.",
+              "Она поднимается. Вверх по стоку.",
+              "Вода поднимается вверх?",
+              "Когда её слишком много, да.",
+              "Нет. Ни в коем случае.",
+              "Правило номер один?",
+              "Правило номер один.",
+              "Тогда завтра мы нарушим его как следует."
+            ],
+            "ar": [
+              "مطر. مطر كثير.",
+              "المدينة تمتلئ!",
+              "بوينغ. بوينغ مبلل.",
+              "الجميع إلى تل الضائعات. الآن.",
+              "انتظر. انظر إلى الماء.",
+              "أنا أنظر. إنه ماء.",
+              "إنه يصعد. يصعد من البالوعة.",
+              "الماء يصعد؟",
+              "حين يكون كثيرًا جدًا، نعم.",
+              "لا. مستحيل تمامًا.",
+              "القاعدة رقم واحد؟",
+              "القاعدة رقم واحد.",
+              "إذن غدًا سنكسرها كما يجب."
+            ],
+            "hi": [
+              "बारिश। बहुत सारी बारिश।",
+              "शहर भरता जा रहा है!",
+              "बोइंग। गीला बोइंग।",
+              "सब खोई पहाड़ी पर चढ़ो। अभी।",
+              "रुको। पानी को देखो।",
+              "देख रहा हूँ। पानी ही तो है।",
+              "यह ऊपर जा रहा है। नाली से ऊपर।",
+              "पानी ऊपर जाता है?",
+              "जब बहुत ज़्यादा हो जाए, तो हाँ।",
+              "नहीं। बिलकुल नहीं।",
+              "नियम नंबर एक?",
+              "नियम नंबर एक।",
+              "तो कल हम इसे ठीक से तोड़ेंगे।"
+            ],
+            "ja": [
+              "雨だ。ひどい雨だ。",
+              "町がいっぱいになっていく！",
+              "ボヨン。濡れたボヨン。",
+              "全員、落とし物の丘へ。今すぐだ。",
+              "待って。水を見て。",
+              "見ているよ。水だろう。",
+              "のぼってる。排水口をのぼってるんだ。",
+              "水がのぼるのか？",
+              "多すぎるときはね、のぼるんだ。",
+              "だめだ。絶対にだめだ。",
+              "ルールその一？",
+              "ルールその一だ。",
+              "じゃあ明日、きちんと破ろう。"
+            ],
+            "ko": [
+              "비다. 엄청난 비야.",
+              "도시가 차오르고 있어!",
+              "보잉. 젖은 보잉.",
+              "모두 잃어버린 언덕 위로. 지금 당장.",
+              "잠깐. 물을 봐.",
+              "보고 있어. 물이잖아.",
+              "올라가고 있어. 배수구를 타고 위로.",
+              "물이 위로 올라간다고?",
+              "너무 많아지면, 그래.",
+              "안 돼. 절대 안 돼.",
+              "규칙 1번?",
+              "규칙 1번.",
+              "그럼 내일 제대로 깨 보자."
+            ],
+            "zh": [
+              "下雨了。好大的雨。",
+              "城里要被灌满了！",
+              "啵嘤。湿答答的啵嘤。",
+              "所有人上失物山。马上。",
+              "等等。看那水。",
+              "我在看。那是水。",
+              "它在往上走。顺着下水道往上。",
+              "水会往上走？",
+              "水太多的时候，会。",
+              "不行。绝对不行。",
+              "第一条规矩？",
+              "第一条规矩。",
+              "那明天我们就把它好好打破。"
+            ],
+            "id": [
+              "Hujan. Hujan yang deras.",
+              "Kota ini mulai penuh!",
+              "Boing. Boing basah.",
+              "Semuanya naik ke Bukit Hilang. Sekarang.",
+              "Tunggu. Lihat airnya.",
+              "Aku melihatnya. Itu air.",
+              "Airnya naik. Naik lewat saluran.",
+              "Air naik ke atas?",
+              "Kalau terlalu banyak, ya.",
+              "Tidak. Sama sekali tidak.",
+              "Aturan nomor satu?",
+              "Aturan nomor satu.",
+              "Kalau begitu besok kita langgar dengan benar."
+            ],
+            "vi": [
+              "Mưa. Mưa thật to.",
+              "Cả thành phố đang đầy nước!",
+              "Boing. Boing ướt nhẹp.",
+              "Tất cả lên Đồi Thất Lạc. Ngay.",
+              "Khoan đã. Nhìn nước kìa.",
+              "Tôi đang nhìn đây. Nước thôi mà.",
+              "Nó đang dâng lên. Dâng ngược lên cống.",
+              "Nước đi lên à?",
+              "Khi nhiều quá thì có.",
+              "Không. Tuyệt đối không.",
+              "Quy tắc số một?",
+              "Quy tắc số một.",
+              "Vậy ngày mai ta sẽ phá nó cho ra trò."
+            ],
+            "bn": [
+              "বৃষ্টি। অনেক বৃষ্টি।",
+              "শহরটা ভরে যাচ্ছে!",
+              "বোয়িং। ভেজা বোয়িং।",
+              "সবাই হারানো পাহাড়ে ওঠো। এক্ষুনি।",
+              "দাঁড়াও। জলটার দিকে তাকাও।",
+              "তাকিয়েই আছি। জলই তো।",
+              "ওটা উপরে উঠছে। নালা বেয়ে উপরে।",
+              "জল উপরে ওঠে নাকি?",
+              "যখন খুব বেশি হয়, তখন ওঠে।",
+              "না। একেবারেই না।",
+              "এক নম্বর নিয়ম?",
+              "এক নম্বর নিয়ম।",
+              "তাহলে কাল আমরা ওটা ঠিকঠাক ভাঙব।"
+            ],
+            "ur": [
+              "بارش۔ بہت زیادہ بارش۔",
+              "شہر بھرتا جا رہا ہے!",
+              "بوئنگ۔ گیلا بوئنگ۔",
+              "سب کھوئی ہوئی پہاڑی پر چڑھو۔ ابھی۔",
+              "رکو۔ پانی کو دیکھو۔",
+              "دیکھ رہا ہوں۔ پانی ہی تو ہے۔",
+              "یہ اوپر جا رہا ہے۔ نالی سے اوپر۔",
+              "پانی اوپر جاتا ہے؟",
+              "جب بہت زیادہ ہو جائے، تو ہاں۔",
+              "نہیں۔ بالکل نہیں۔",
+              "اصول نمبر ایک؟",
+              "اصول نمبر ایک۔",
+              "تو کل ہم اسے ٹھیک سے توڑیں گے۔"
+            ],
+            "ta": [
+              "மழை. நிறைய மழை.",
+              "நகரம் நிரம்பிக் கொண்டிருக்கிறது!",
+              "பாயிங். நனைந்த பாயிங்.",
+              "எல்லோரும் தொலைந்த மேட்டுக்கு. இப்போதே.",
+              "பொறு. தண்ணீரைப் பார்.",
+              "பார்க்கிறேன். தண்ணீர்தானே.",
+              "அது மேலே ஏறுகிறது. வடிகால் வழியாக மேலே.",
+              "தண்ணீர் மேலே ஏறுமா?",
+              "அதிகமாகும்போது, ஆம்.",
+              "இல்லை. நிச்சயமாக இல்லை.",
+              "விதி எண் ஒன்றா?",
+              "விதி எண் ஒன்று.",
+              "அப்படியானால் நாளை அதை ஒழுங்காக உடைப்போம்."
+            ],
+            "te": [
+              "వాన. చాలా వాన.",
+              "నగరం నిండిపోతోంది!",
+              "బాయింగ్. తడి బాయింగ్.",
+              "అందరూ పోయిన గుట్ట ఎక్కండి. ఇప్పుడే.",
+              "ఆగు. నీళ్ల వైపు చూడు.",
+              "చూస్తున్నాను. నీళ్లే కదా.",
+              "అది పైకి వెళ్తోంది. కాలువలో పైకి.",
+              "నీళ్లు పైకి వెళ్తాయా?",
+              "చాలా ఎక్కువైనప్పుడు, అవును.",
+              "లేదు. అస్సలు కుదరదు.",
+              "ఒకటో నియమమా?",
+              "ఒకటో నియమం.",
+              "అయితే రేపు దాన్ని సరిగ్గా బద్దలు కొడదాం."
+            ],
+            "mr": [
+              "पाऊस. खूपच पाऊस.",
+              "शहर भरत चाललंय!",
+              "बोइंग. ओला बोइंग.",
+              "सगळे हरवलेल्या टेकडीवर चला. आत्ताच.",
+              "थांब. पाण्याकडे बघ.",
+              "बघतोच आहे. पाणीच तर आहे.",
+              "ते वर चाललंय. गटारातून वर.",
+              "पाणी वर जातं?",
+              "खूप जास्त झालं की, हो.",
+              "नाही. मुळीच नाही.",
+              "नियम क्रमांक एक?",
+              "नियम क्रमांक एक.",
+              "मग उद्या आपण तो नीट मोडू."
             ]
           }
         }

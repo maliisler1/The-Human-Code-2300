@@ -2325,59 +2325,55 @@
           "cues": [
             [
               0.25,
-              2.37
+              2.32
             ],
             [
-              3.37,
+              3.32,
               4.43
             ],
             [
-              5.77,
-              7.35
+              5.72,
+              7.28
             ],
             [
-              8.35,
-              9.77
+              8.27,
+              9.73
             ],
             [
-              10.77,
-              13.21
+              10.74,
+              13.11
             ],
             [
-              14.21,
-              15.21
+              14.11,
+              15.8
             ],
             [
-              16.61,
-              18.38
+              16.8,
+              17.76
             ],
             [
-              19.46,
-              20.53
+              19.2,
+              21.52
             ],
             [
-              21.73,
-              24.05
+              22.52,
+              24.43
             ],
             [
-              25.05,
-              26.72
+              25.43,
+              27.05
             ],
             [
-              27.72,
-              29.4
+              28.05,
+              29.59
             ],
             [
-              30.39,
-              31.93
+              30.6,
+              32.34
             ],
             [
-              32.93,
-              34.69
-            ],
-            [
-              35.7,
-              36.76
+              33.34,
+              34.4
             ]
           ],
           "text": {
@@ -2387,9 +2383,8 @@
               "Did he just agree with you?",
               "Boing. Hold on to me.",
               "The bars. I can see the street.",
-              "Do not look down.",
               "I am not looking down.",
-              "What do you see?",
+              "Do not look down.",
               "A coat. A dark blue coat.",
               "So what? It is only a coat.",
               "It is missing a button.",
@@ -2403,9 +2398,8 @@
               "O az önce seninle aynı fikirde mi oldu?",
               "Boing. Bana tutun.",
               "Parmaklıklar. Sokağı görebiliyorum.",
-              "Aşağı bakma.",
               "Aşağı bakmıyorum.",
-              "Ne görüyorsun?",
+              "Aşağı bakma.",
               "Bir palto. Koyu mavi bir palto.",
               "E, ne olmuş? Sadece bir palto.",
               "Bir düğmesi eksik.",
@@ -2419,9 +2413,8 @@
               "¿Acaba de darte la razón?",
               "Boing. Agárrate a mí.",
               "Los barrotes. Veo la calle.",
-              "No mires abajo.",
               "No miro abajo.",
-              "¿Qué ves?",
+              "No mires abajo.",
               "Un abrigo. Un abrigo azul oscuro.",
               "¿Y qué? Solo es un abrigo.",
               "Le falta un botón.",
@@ -2435,9 +2428,8 @@
               "Il vient d'être d'accord avec toi ?",
               "Boing. Accroche-toi à moi.",
               "Les barreaux. Je vois la rue.",
-              "Ne regarde pas en bas.",
               "Je ne regarde pas en bas.",
-              "Qu'est-ce que tu vois ?",
+              "Ne regarde pas en bas.",
               "Un manteau. Un manteau bleu foncé.",
               "Et alors ? Ce n'est qu'un manteau.",
               "Il lui manque un bouton.",
@@ -2451,9 +2443,8 @@
               "Hat er dir gerade zugestimmt?",
               "Boing. Halt dich an mir fest.",
               "Die Gitterstäbe. Ich sehe die Straße.",
-              "Schau nicht nach unten.",
               "Ich schaue nicht nach unten.",
-              "Was siehst du?",
+              "Schau nicht nach unten.",
               "Einen Mantel. Einen dunkelblauen Mantel.",
               "Na und? Es ist nur ein Mantel.",
               "Ihm fehlt ein Knopf.",
@@ -2467,9 +2458,8 @@
               "Ti ha appena dato ragione?",
               "Boing. Tieniti a me.",
               "Le sbarre. Vedo la strada.",
-              "Non guardare giù.",
               "Non guardo giù.",
-              "Cosa vedi?",
+              "Non guardare giù.",
               "Un cappotto. Un cappotto blu scuro.",
               "E allora? È solo un cappotto.",
               "Gli manca un bottone.",
@@ -2483,9 +2473,8 @@
               "Ele acabou de concordar com você?",
               "Boing. Segure em mim.",
               "As grades. Vejo a rua.",
-              "Não olhe para baixo.",
               "Não estou olhando para baixo.",
-              "O que você vê?",
+              "Não olhe para baixo.",
               "Um casaco. Um casaco azul-escuro.",
               "E daí? É só um casaco.",
               "Está faltando um botão.",
@@ -2499,9 +2488,8 @@
               "Он только что с тобой согласился?",
               "Боинг. Держись за меня.",
               "Решётка. Я вижу улицу.",
-              "Не смотри вниз.",
               "Я не смотрю вниз.",
-              "Что ты видишь?",
+              "Не смотри вниз.",
               "Пальто. Тёмно-синее пальто.",
               "И что? Это всего лишь пальто.",
               "У него не хватает пуговицы.",
@@ -2515,9 +2503,8 @@
               "هل وافقك للتو؟",
               "بوينغ. تمسّكي بي.",
               "القضبان. أستطيع رؤية الشارع.",
-              "لا تنظري إلى الأسفل.",
               "أنا لا أنظر إلى الأسفل.",
-              "ماذا ترين؟",
+              "لا تنظري إلى الأسفل.",
               "معطف. معطف أزرق داكن.",
               "وماذا في ذلك؟ إنه مجرد معطف.",
               "ينقصه زر.",
@@ -2531,9 +2518,8 @@
               "क्या वह अभी तुमसे सहमत हुआ?",
               "बोइंग। मुझे पकड़ लो।",
               "सलाखें। मुझे सड़क दिख रही है।",
-              "नीचे मत देखना।",
               "मैं नीचे नहीं देख रही।",
-              "तुम्हें क्या दिख रहा है?",
+              "नीचे मत देखना।",
               "एक कोट। गहरे नीले रंग का कोट।",
               "तो क्या? वह बस एक कोट है।",
               "उसका एक बटन गायब है।",
@@ -2547,9 +2533,8 @@
               "今、君に賛成したのか？",
               "ボイン。私につかまって。",
               "格子よ。通りが見える。",
-              "下を見るな。",
               "見てないわ。",
-              "何が見える？",
+              "下を見るな。",
               "コートよ。紺色のコート。",
               "だから何？ただのコートだろ。",
               "ボタンが一つ足りないの。",
@@ -2563,9 +2548,8 @@
               "방금 그가 너한테 동의한 거야?",
               "보잉. 나를 꽉 잡아.",
               "창살이야. 거리가 보여.",
-              "아래를 보지 마.",
               "안 보고 있어.",
-              "뭐가 보여?",
+              "아래를 보지 마.",
               "코트야. 짙은 남색 코트.",
               "그래서? 그냥 코트잖아.",
               "단추가 하나 없어.",
@@ -2579,9 +2563,8 @@
               "他刚才是同意你了吗？",
               "嘣。抓紧我。",
               "栏杆。我能看到街道。",
-              "别往下看。",
               "我没往下看。",
-              "你看到了什么？",
+              "别往下看。",
               "一件外套。一件深蓝色的外套。",
               "那又怎样？只是件外套。",
               "它少了一颗纽扣。",
@@ -2595,9 +2578,8 @@
               "Dia barusan setuju denganmu?",
               "Boing. Pegang aku.",
               "Jeruji. Aku bisa melihat jalan.",
-              "Jangan lihat ke bawah.",
               "Aku tidak melihat ke bawah.",
-              "Apa yang kamu lihat?",
+              "Jangan lihat ke bawah.",
               "Sebuah mantel. Mantel biru tua.",
               "Terus kenapa? Itu cuma mantel.",
               "Ada satu kancing yang hilang.",
@@ -2611,9 +2593,8 @@
               "Anh ấy vừa đồng ý với cậu à?",
               "Boing. Bám vào tớ.",
               "Song sắt. Tớ nhìn thấy đường phố.",
-              "Đừng nhìn xuống.",
               "Tớ không nhìn xuống.",
-              "Cậu thấy gì?",
+              "Đừng nhìn xuống.",
               "Một chiếc áo khoác. Màu xanh đậm.",
               "Thì sao? Chỉ là cái áo thôi.",
               "Nó thiếu một chiếc cúc.",
@@ -2627,9 +2608,8 @@
               "সে কি এইমাত্র তোমার সঙ্গে একমত হলো?",
               "বয়িং। আমাকে ধরে থাকো।",
               "গরাদ। আমি রাস্তা দেখতে পাচ্ছি।",
-              "নিচে তাকিও না।",
               "আমি নিচে তাকাচ্ছি না।",
-              "তুমি কী দেখছ?",
+              "নিচে তাকিও না।",
               "একটা কোট। গাঢ় নীল কোট।",
               "তো কী? ওটা শুধু একটা কোট।",
               "ওটার একটা বোতাম নেই।",
@@ -2643,9 +2623,8 @@
               "کیا وہ ابھی تم سے متفق ہوا؟",
               "بوئنگ۔ مجھے پکڑ لو۔",
               "سلاخیں۔ مجھے سڑک نظر آ رہی ہے۔",
-              "نیچے مت دیکھنا۔",
               "میں نیچے نہیں دیکھ رہی۔",
-              "تمہیں کیا نظر آ رہا ہے؟",
+              "نیچے مت دیکھنا۔",
               "ایک کوٹ۔ گہرے نیلے رنگ کا کوٹ۔",
               "تو کیا؟ وہ بس ایک کوٹ ہے۔",
               "اس کا ایک بٹن غائب ہے۔",
@@ -2659,9 +2638,8 @@
               "அவன் இப்போது உன்னுடன் உடன்பட்டானா?",
               "போயிங். என்னைப் பிடித்துக்கொள்.",
               "கம்பிகள். எனக்குத் தெரு தெரிகிறது.",
-              "கீழே பார்க்காதே.",
               "நான் கீழே பார்க்கவில்லை.",
-              "உனக்கு என்ன தெரிகிறது?",
+              "கீழே பார்க்காதே.",
               "ஒரு கோட். அடர் நீல கோட்.",
               "அதனால் என்ன? அது வெறும் கோட்தான்.",
               "அதில் ஒரு பொத்தான் இல்லை.",
@@ -2675,9 +2653,8 @@
               "అతను ఇప్పుడే నీతో ఏకీభవించాడా?",
               "బోయింగ్. నన్ను పట్టుకో.",
               "చువ్వలు. నాకు వీధి కనిపిస్తోంది.",
-              "కిందకి చూడకు.",
               "నేను కిందకి చూడట్లేదు.",
-              "నీకు ఏం కనిపిస్తోంది?",
+              "కిందకి చూడకు.",
               "ఒక కోటు. ముదురు నీలం కోటు.",
               "అయితే ఏంటి? అది కేవలం కోటు.",
               "దానికి ఒక బటన్ లేదు.",
@@ -2691,9 +2668,8 @@
               "तो आत्ताच तुझ्याशी सहमत झाला का?",
               "बोइंग. मला धरून ठेव.",
               "गजांमधून. मला रस्ता दिसतोय.",
-              "खाली बघू नकोस.",
               "मी खाली बघत नाहीये.",
-              "तुला काय दिसतंय?",
+              "खाली बघू नकोस.",
               "एक कोट. गडद निळा कोट.",
               "मग काय झालं? तो फक्त एक कोट आहे.",
               "त्याचं एक बटण नाही.",

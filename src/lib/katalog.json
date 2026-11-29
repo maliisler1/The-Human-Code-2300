@@ -199,7 +199,7 @@
       "name": "Pim the Lost Button",
       "tr": "Küçük Lina'nın kırmızı paltosundan kopan dördüncü düğme Pim, sokağın altındaki Kayıp Eşyalar Şehri'ne düşer. Oranın tek kuralı var: buraya düşen bir daha çıkamaz. Pim buna inanmıyor. İngilizce konuşmalı, 20 dilde altyazılı, 1 dakikalık bölümler.",
       "en": "Pim, the fourth button on little Lina's red coat, snaps off and falls into the City of Lost Things under the street. There is one rule down there: whatever falls here never goes back up. Pim doesn't believe it. One-minute episodes, spoken in English.",
-      "episodes": 7,
+      "episodes": 8,
       "loc": {
         "de": "Pim, der vierte Knopf an Linas rotem Mantel, reißt ab und fällt in die Stadt der verlorenen Dinge unter der Straße. Dort gilt eine Regel: Was hierher fällt, kommt nie wieder hinauf. Pim glaubt das nicht. Einminütige Folgen.",
         "fr": "Pim, le quatrième bouton du manteau rouge de la petite Lina, se détache et tombe dans la Ville des Objets Perdus, sous la rue. Là-bas, une seule règle : ce qui tombe ici ne remonte jamais. Pim n'y croit pas. Épisodes d'une minute.",
@@ -2652,6 +2652,340 @@
               "त्याचं एक बटण नाही.",
               "माझी जागा तिथेच आहे.",
               "मी येत आहे."
+            ]
+          }
+        },
+        "8": {
+          "cues": [
+            [
+              0.25,
+              2.82
+            ],
+            [
+              3.82,
+              7.37
+            ],
+            [
+              8.38,
+              11.61
+            ],
+            [
+              12.61,
+              14.82
+            ],
+            [
+              15.82,
+              18.63
+            ],
+            [
+              19.63,
+              22.19
+            ],
+            [
+              23.19,
+              25.7
+            ],
+            [
+              26.7,
+              30.63
+            ],
+            [
+              31.62,
+              34.24
+            ],
+            [
+              35.25,
+              38.01
+            ],
+            [
+              39.01,
+              41.96
+            ],
+            [
+              42.96,
+              45.51
+            ]
+          ],
+          "text": {
+            "en": [
+              "The water is dropping. We are going down with it.",
+              "No. Not now. Not when we are this close.",
+              "There is a lock up there. An old iron one. I saw it.",
+              "And you have never once opened the right door.",
+              "Then today would be a very good day to start.",
+              "I can throw him. I am extremely good at throwing.",
+              "That is not comforting, but please go on.",
+              "Wait. The bars are wide enough for me to climb through.",
+              "They are wide enough for you to fall through, little button.",
+              "Then I will simply fall upward instead.",
+              "If you go up there alone, you stay where we can see you.",
+              "I will be standing right on top of you."
+            ],
+            "tr": [
+              "Su alçalıyor. Biz de onunla birlikte iniyoruz.",
+              "Hayır. Şimdi olmaz. Bu kadar yaklaşmışken olmaz.",
+              "Orada bir kilit var. Eski, demir bir kilit. Gördüm.",
+              "Sen de bir kere bile doğru kapıyı açmadın.",
+              "O zaman bugün başlamak için çok iyi bir gün.",
+              "Onu ben fırlatabilirim. Fırlatmakta son derece iyiyim.",
+              "Bu pek rahatlatıcı değil ama devam et lütfen.",
+              "Bekle. Parmaklıklar tırmanıp geçmem için yeterince geniş.",
+              "Senin düşüp geçmen için yeterince geniş, küçük düğme.",
+              "O zaman ben de yukarı doğru düşerim.",
+              "Oraya tek başına çıkarsan, seni görebileceğimiz yerde kal.",
+              "Tam üstünde duruyor olacağım."
+            ],
+            "es": [
+              "El agua está bajando. Bajamos con ella.",
+              "No. Ahora no. No cuando estamos tan cerca.",
+              "Ahí arriba hay una cerradura. Una vieja, de hierro. La vi.",
+              "Y tú nunca has abierto la puerta correcta ni una sola vez.",
+              "Pues hoy sería un día muy bueno para empezar.",
+              "Yo puedo lanzarlo. Soy buenísimo lanzando.",
+              "Eso no es tranquilizador, pero sigue, por favor.",
+              "Espera. Los barrotes son lo bastante anchos para que yo pase trepando.",
+              "Son lo bastante anchos para que te caigas por ellos, botoncita.",
+              "Entonces simplemente caeré hacia arriba.",
+              "Si subes ahí sola, quédate donde podamos verte.",
+              "Estaré justo encima de ti."
+            ],
+            "fr": [
+              "L'eau baisse. Nous descendons avec elle.",
+              "Non. Pas maintenant. Pas si près du but.",
+              "Il y a une serrure là-haut. Une vieille serrure en fer. Je l'ai vue.",
+              "Et toi, tu n'as jamais ouvert la bonne porte, pas une seule fois.",
+              "Alors aujourd'hui serait un excellent jour pour commencer.",
+              "Je peux le lancer. Je suis extrêmement douée pour lancer.",
+              "Ce n'est pas rassurant, mais continue, s'il te plaît.",
+              "Attends. Les barreaux sont assez larges pour que je grimpe entre eux.",
+              "Ils sont assez larges pour que tu tombes au travers, petit bouton.",
+              "Alors je tomberai simplement vers le haut.",
+              "Si tu montes là-haut toute seule, reste là où on peut te voir.",
+              "Je serai juste au-dessus de toi."
+            ],
+            "de": [
+              "Das Wasser sinkt. Wir gehen mit ihm nach unten.",
+              "Nein. Nicht jetzt. Nicht, wo wir so nah dran sind.",
+              "Da oben ist ein Schloss. Ein altes eisernes. Ich habe es gesehen.",
+              "Und du hast noch nie die richtige Tür geöffnet.",
+              "Dann wäre heute ein sehr guter Tag, damit anzufangen.",
+              "Ich kann ihn werfen. Ich bin extrem gut im Werfen.",
+              "Das ist nicht beruhigend, aber red weiter.",
+              "Warte. Die Gitterstäbe sind weit genug, dass ich hindurchklettern kann.",
+              "Sie sind weit genug, dass du hindurchfällst, kleiner Knopf.",
+              "Dann falle ich eben nach oben.",
+              "Wenn du allein da hochgehst, bleib dort, wo wir dich sehen können.",
+              "Ich stehe direkt auf dir."
+            ],
+            "it": [
+              "L'acqua sta calando. Scendiamo con lei.",
+              "No. Non adesso. Non quando siamo così vicini.",
+              "Lassù c'è una serratura. Una vecchia serratura di ferro. L'ho vista.",
+              "E tu non hai mai aperto la porta giusta nemmeno una volta.",
+              "Allora oggi sarebbe un ottimo giorno per cominciare.",
+              "Posso lanciarlo io. Sono bravissimo a lanciare.",
+              "Non è rassicurante, ma continua pure.",
+              "Aspetta. Le sbarre sono abbastanza larghe perché io ci passi arrampicandomi.",
+              "Sono abbastanza larghe perché tu ci cada attraverso, piccolo bottone.",
+              "Allora cadrò semplicemente verso l'alto.",
+              "Se vai lassù da sola, resta dove possiamo vederti.",
+              "Sarò proprio sopra di te."
+            ],
+            "pt": [
+              "A água está baixando. Estamos descendo com ela.",
+              "Não. Agora não. Não quando estamos tão perto.",
+              "Há uma fechadura lá em cima. Uma velha, de ferro. Eu vi.",
+              "E você nunca abriu a porta certa nem uma vez.",
+              "Então hoje seria um ótimo dia para começar.",
+              "Eu posso arremessá-lo. Sou extremamente boa em arremessar.",
+              "Isso não é reconfortante, mas continue, por favor.",
+              "Espere. As grades são largas o bastante para eu passar escalando.",
+              "São largas o bastante para você cair por elas, botãozinho.",
+              "Então eu simplesmente vou cair para cima.",
+              "Se você for lá em cima sozinha, fique onde possamos ver você.",
+              "Vou estar bem em cima de você."
+            ],
+            "ru": [
+              "Вода убывает. Мы спускаемся вместе с ней.",
+              "Нет. Не сейчас. Не тогда, когда мы так близко.",
+              "Там наверху замок. Старый, железный. Я его видел.",
+              "А ты ни разу не открыл нужную дверь.",
+              "Тогда сегодня самый подходящий день, чтобы начать.",
+              "Я могу его забросить. Я потрясающе умею бросать.",
+              "Это не успокаивает, но продолжай, пожалуйста.",
+              "Подождите. Прутья достаточно широки, чтобы я пролезла.",
+              "Они достаточно широки, чтобы ты провалилась, пуговка.",
+              "Тогда я просто упаду вверх.",
+              "Если полезешь туда одна, оставайся там, где мы тебя видим.",
+              "Я буду стоять прямо у тебя на макушке."
+            ],
+            "ar": [
+              "الماء ينخفض. ننزل معه.",
+              "لا. ليس الآن. ليس ونحن بهذا القرب.",
+              "هناك قفل في الأعلى. قفل حديدي قديم. لقد رأيته.",
+              "وأنت لم تفتح الباب الصحيح ولو مرة واحدة.",
+              "إذن اليوم يوم مناسب جدًا للبدء.",
+              "أستطيع أن أرميه. أنا بارعة جدًا في الرمي.",
+              "هذا لا يبعث على الطمأنينة، لكن تابعي من فضلك.",
+              "انتظروا. القضبان واسعة بما يكفي لأتسلق عبرها.",
+              "إنها واسعة بما يكفي لتسقطي من بينها، أيتها الزرّة الصغيرة.",
+              "إذن سأسقط إلى الأعلى بدلًا من ذلك.",
+              "إن صعدتِ إلى هناك وحدك، فابقي حيث نراكِ.",
+              "سأقف فوقك تمامًا."
+            ],
+            "hi": [
+              "पानी उतर रहा है। हम भी उसके साथ नीचे जा रहे हैं।",
+              "नहीं। अभी नहीं। जब हम इतने क़रीब हैं तब तो नहीं।",
+              "वहाँ ऊपर एक ताला है। पुराना लोहे का। मैंने देखा है।",
+              "और तुमने आज तक एक बार भी सही दरवाज़ा नहीं खोला।",
+              "तो आज शुरू करने के लिए बहुत अच्छा दिन होगा।",
+              "मैं उसे फेंक सकती हूँ। मैं फेंकने में बेहद माहिर हूँ।",
+              "यह तसल्ली देने वाली बात नहीं है, पर आगे बोलो।",
+              "रुको। सलाखें इतनी चौड़ी हैं कि मैं चढ़कर निकल जाऊँ।",
+              "इतनी चौड़ी हैं कि तुम गिरकर निकल जाओ, नन्ही बटन।",
+              "तो मैं बस ऊपर की ओर गिर जाऊँगी।",
+              "अगर तुम अकेली ऊपर गई, तो वहीं रहना जहाँ हम तुम्हें देख सकें।",
+              "मैं ठीक तुम्हारे ऊपर खड़ी रहूँगी।"
+            ],
+            "ja": [
+              "水が引いていく。私たちも一緒に下がっていく。",
+              "いやよ。今はだめ。ここまで来たのに。",
+              "あの上に鍵穴がある。古い鉄の鍵穴だ。見たんだ。",
+              "君は一度も正しい扉を開けたことがないじゃないか。",
+              "なら、今日は始めるのにちょうどいい日だ。",
+              "私が彼を投げられるわ。投げるのは大の得意なの。",
+              "安心はできないが、続けてくれ。",
+              "待って。この格子なら、私がよじ登って通れるわ。",
+              "君が落ちて通れるくらいの幅だぞ、小さなボタンさん。",
+              "じゃあ、代わりに上へ落ちるわ。",
+              "一人で上に行くなら、私たちから見える所にいるんだ。",
+              "あなたのすぐ真上に立っているわ。"
+            ],
+            "ko": [
+              "물이 빠지고 있어. 우리도 같이 내려가는 거야.",
+              "안 돼. 지금은 안 돼. 이렇게 가까운데.",
+              "저 위에 자물쇠가 있어. 오래된 쇠 자물쇠야. 내가 봤어.",
+              "너는 한 번도 맞는 문을 연 적이 없잖아.",
+              "그럼 오늘이 시작하기 딱 좋은 날이네.",
+              "내가 던질 수 있어. 나는 던지기를 아주 잘해.",
+              "안심은 안 되지만, 계속해 봐.",
+              "잠깐. 창살이 내가 기어서 지나갈 만큼은 넓어.",
+              "네가 떨어져서 지나갈 만큼 넓기도 해, 꼬마 단추야.",
+              "그럼 나는 위쪽으로 떨어질게.",
+              "혼자 위로 올라가려면, 우리 눈에 보이는 곳에 있어.",
+              "나는 네 바로 위에 서 있을게."
+            ],
+            "zh": [
+              "水在退。我们也跟着一起往下去。",
+              "不行。现在不行。我们都这么近了。",
+              "上面有一把锁。一把老铁锁。我看见了。",
+              "而你连一次正确的门都没打开过。",
+              "那今天正是个开始的好日子。",
+              "我可以把他扔上去。我特别擅长扔东西。",
+              "这并不让人安心，不过请继续说。",
+              "等等。栏杆的缝隙够我爬过去。",
+              "宽得够你掉下去，小纽扣。",
+              "那我就往上掉好了。",
+              "你要是一个人上去，就待在我们看得见的地方。",
+              "我会站在你的正上方。"
+            ],
+            "id": [
+              "Airnya surut. Kita ikut turun bersamanya.",
+              "Jangan. Bukan sekarang. Bukan saat kita sudah sedekat ini.",
+              "Di atas sana ada gembok. Gembok besi tua. Aku melihatnya.",
+              "Dan kamu belum pernah sekali pun membuka pintu yang benar.",
+              "Kalau begitu hari ini hari yang sangat bagus untuk memulai.",
+              "Aku bisa melemparnya. Aku sangat jago melempar.",
+              "Itu tidak menenangkan, tapi silakan lanjutkan.",
+              "Tunggu. Jerujinya cukup lebar untuk kupanjat.",
+              "Cukup lebar juga untukmu jatuh lewat sana, kancing kecil.",
+              "Kalau begitu aku akan jatuh ke atas saja.",
+              "Kalau kamu naik ke sana sendirian, tetaplah di tempat yang bisa kami lihat.",
+              "Aku akan berdiri tepat di atasmu."
+            ],
+            "vi": [
+              "Nước đang rút. Chúng ta xuống cùng với nó.",
+              "Không. Không phải bây giờ. Không phải khi chúng ta gần đến thế này.",
+              "Trên kia có một ổ khóa. Một ổ khóa sắt cũ. Tôi đã thấy.",
+              "Còn cậu thì chưa một lần mở đúng cánh cửa.",
+              "Vậy hôm nay là ngày rất tốt để bắt đầu.",
+              "Tôi có thể ném cậu ấy. Tôi ném cực giỏi.",
+              "Nghe không yên tâm lắm, nhưng cứ nói tiếp đi.",
+              "Khoan. Song sắt đủ rộng để tớ leo qua.",
+              "Đủ rộng để cậu rơi qua đấy, cúc áo bé nhỏ.",
+              "Vậy tớ sẽ rơi ngược lên trên.",
+              "Nếu cậu lên đó một mình, hãy ở chỗ bọn tôi nhìn thấy được.",
+              "Tớ sẽ đứng ngay trên đầu cậu."
+            ],
+            "bn": [
+              "পানি নামছে। আমরাও তার সঙ্গে নেমে যাচ্ছি।",
+              "না। এখন নয়। আমরা যখন এত কাছাকাছি, তখন নয়।",
+              "ওপরে একটা তালা আছে। পুরোনো লোহার তালা। আমি দেখেছি।",
+              "আর তুমি একবারও ঠিক দরজাটা খোলোনি।",
+              "তাহলে আজ শুরু করার জন্য খুব ভালো দিন।",
+              "আমি ওকে ছুড়ে দিতে পারি। ছোড়ায় আমি দারুণ ওস্তাদ।",
+              "এতে স্বস্তি পাচ্ছি না, তবু বলো।",
+              "দাঁড়াও। গরাদগুলো এত চওড়া যে আমি বেয়ে পার হতে পারব।",
+              "তোমার পড়ে যাওয়ার মতোও চওড়া, ছোট্ট বোতাম।",
+              "তাহলে আমি বরং ওপর দিকেই পড়ব।",
+              "তুমি একা ওপরে গেলে, আমরা যেখানে দেখতে পাই সেখানেই থেকো।",
+              "আমি ঠিক তোমার মাথার ওপর দাঁড়িয়ে থাকব।"
+            ],
+            "ur": [
+              "پانی اتر رہا ہے۔ ہم بھی اس کے ساتھ نیچے جا رہے ہیں۔",
+              "نہیں۔ ابھی نہیں۔ جب ہم اتنے قریب ہیں تب تو نہیں۔",
+              "وہاں اوپر ایک تالا ہے۔ پرانا لوہے کا۔ میں نے دیکھا ہے۔",
+              "اور تم نے آج تک ایک بار بھی صحیح دروازہ نہیں کھولا۔",
+              "تو آج شروع کرنے کے لیے بہت اچھا دن ہے۔",
+              "میں اسے پھینک سکتی ہوں۔ میں پھینکنے میں بہت ماہر ہوں۔",
+              "یہ تسلی بخش نہیں، مگر آگے بولو۔",
+              "رکو۔ سلاخیں اتنی چوڑی ہیں کہ میں چڑھ کر نکل جاؤں۔",
+              "اتنی چوڑی ہیں کہ تم گر کر نکل جاؤ، ننھے بٹن۔",
+              "تو میں بس اوپر کی طرف گر جاؤں گی۔",
+              "اگر تم اکیلی اوپر گئیں تو وہیں رہنا جہاں ہم تمہیں دیکھ سکیں۔",
+              "میں بالکل تمہارے اوپر کھڑی رہوں گی۔"
+            ],
+            "ta": [
+              "தண்ணீர் இறங்குகிறது. நாமும் அதனுடன் கீழே போகிறோம்.",
+              "இல்லை. இப்போது வேண்டாம். இவ்வளவு அருகில் வந்த பிறகு வேண்டாம்.",
+              "அங்கே மேலே ஒரு பூட்டு இருக்கிறது. பழைய இரும்புப் பூட்டு. நான் பார்த்தேன்.",
+              "நீ ஒருமுறைகூட சரியான கதவைத் திறந்ததில்லை.",
+              "அப்படியானால் இன்று தொடங்க மிக நல்ல நாள்.",
+              "நான் அவனை எறிய முடியும். எறிவதில் நான் மிகவும் திறமைசாலி.",
+              "இது ஆறுதலாக இல்லை, ஆனாலும் தொடர்ந்து சொல்.",
+              "பொறு. கம்பிகள் நான் ஏறிக் கடக்கும் அளவு அகலமாக இருக்கின்றன.",
+              "நீ விழுந்து கடக்கும் அளவுக்கும் அகலம்தான், குட்டிப் பொத்தானே.",
+              "அப்படியானால் நான் மேல்நோக்கி விழுகிறேன்.",
+              "நீ தனியாக மேலே போனால், நாங்கள் பார்க்கக்கூடிய இடத்திலேயே இரு.",
+              "நான் உன் மேலேயே நின்றிருப்பேன்."
+            ],
+            "te": [
+              "నీరు తగ్గుతోంది. మనం కూడా దానితో పాటు కిందికి వెళ్తున్నాం.",
+              "వద్దు. ఇప్పుడు కాదు. ఇంత దగ్గరగా వచ్చాక కాదు.",
+              "అక్కడ పైన ఒక తాళం ఉంది. పాత ఇనుప తాళం. నేను చూశాను.",
+              "నువ్వు ఒక్కసారి కూడా సరైన తలుపు తెరవలేదు.",
+              "అయితే ఈ రోజు మొదలుపెట్టడానికి చాలా మంచి రోజు.",
+              "నేను అతన్ని విసరగలను. విసరడంలో నేను చాలా నేర్పరిని.",
+              "ఇది ధైర్యం ఇవ్వడం లేదు, కానీ కొనసాగించు.",
+              "ఆగు. ఈ ఊచలు నేను ఎక్కి దాటేంత వెడల్పుగా ఉన్నాయి.",
+              "నువ్వు పడి దాటేంత వెడల్పు కూడా ఉన్నాయి, చిన్న బటన్.",
+              "అయితే నేను పైకి పడతాను.",
+              "నువ్వు ఒంటరిగా పైకి వెళ్తే, మేము చూడగలిగే చోటే ఉండు.",
+              "నేను సరిగ్గా నీ పైనే నిలబడతాను."
+            ],
+            "mr": [
+              "पाणी ओसरत आहे. आपणही त्याच्यासोबत खाली जात आहोत.",
+              "नाही. आत्ता नाही. आपण इतके जवळ असताना नाही.",
+              "तिथे वर एक कुलूप आहे. जुने लोखंडी. मी पाहिले आहे.",
+              "आणि तू एकदाही योग्य दार उघडले नाहीस.",
+              "मग आज सुरुवात करायला खूप चांगला दिवस आहे.",
+              "मी त्याला फेकू शकते. फेकण्यात मी अतिशय पटाईत आहे.",
+              "हे दिलासा देणारे नाही, पण पुढे बोल.",
+              "थांब. गज मला चढून पार होण्याइतके रुंद आहेत.",
+              "तुला पडून पार होण्याइतकेही रुंद आहेत, छोट्या बटणा.",
+              "मग मी फक्त वरच्या दिशेने पडेन.",
+              "तू एकटी वर गेलीस, तर आम्हाला दिसेल अशा ठिकाणीच राहा.",
+              "मी अगदी तुझ्या वरच उभी राहीन."
             ]
           }
         }

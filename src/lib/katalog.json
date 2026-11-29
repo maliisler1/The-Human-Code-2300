@@ -199,7 +199,7 @@
       "name": "Pim the Lost Button",
       "tr": "Küçük Lina'nın kırmızı paltosundan kopan dördüncü düğme Pim, sokağın altındaki Kayıp Eşyalar Şehri'ne düşer. Oranın tek kuralı var: buraya düşen bir daha çıkamaz. Pim buna inanmıyor. İngilizce konuşmalı, 20 dilde altyazılı, 1 dakikalık bölümler.",
       "en": "Pim, the fourth button on little Lina's red coat, snaps off and falls into the City of Lost Things under the street. There is one rule down there: whatever falls here never goes back up. Pim doesn't believe it. One-minute episodes, spoken in English.",
-      "episodes": 8,
+      "episodes": 9,
       "loc": {
         "de": "Pim, der vierte Knopf an Linas rotem Mantel, reißt ab und fällt in die Stadt der verlorenen Dinge unter der Straße. Dort gilt eine Regel: Was hierher fällt, kommt nie wieder hinauf. Pim glaubt das nicht. Einminütige Folgen.",
         "fr": "Pim, le quatrième bouton du manteau rouge de la petite Lina, se détache et tombe dans la Ville des Objets Perdus, sous la rue. Là-bas, une seule règle : ce qui tombe ici ne remonte jamais. Pim n'y croit pas. Épisodes d'une minute.",
@@ -2986,6 +2986,268 @@
               "मग मी फक्त वरच्या दिशेने पडेन.",
               "तू एकटी वर गेलीस, तर आम्हाला दिसेल अशा ठिकाणीच राहा.",
               "मी अगदी तुझ्या वरच उभी राहीन."
+            ]
+          }
+        },
+        "9": {
+          "cues": [
+            [
+              0.25,
+              3.34
+            ],
+            [
+              4.34,
+              5.87
+            ],
+            [
+              6.87,
+              10.08
+            ],
+            [
+              11.08,
+              13.37
+            ],
+            [
+              14.37,
+              17.97
+            ],
+            [
+              18.97,
+              21.39
+            ],
+            [
+              22.39,
+              25.79
+            ],
+            [
+              26.79,
+              30.14
+            ],
+            [
+              31.14,
+              32.88
+            ]
+          ],
+          "text": {
+            "en": [
+              "The street. It is so big, and so bright.",
+              "Stay where we can see you.",
+              "I see the coat. It is hanging on the fence.",
+              "Is it the navy one? Is a button missing?",
+              "It is. There is an empty buttonhole. Right there.",
+              "Then climb. Boing. I will cheer for you.",
+              "Climb slowly, little button. One small step at a time.",
+              "I am trying. It is too heavy for me alone.",
+              "I can almost touch it."
+            ],
+            "tr": [
+              "Sokak. Çok büyük ve çok parlak.",
+              "Seni görebileceğimiz yerde kal.",
+              "Paltoyu görüyorum. Çitin üzerinde asılı duruyor.",
+              "Lacivert olan mı? Bir düğmesi eksik mi?",
+              "Evet. Boş bir ilik var. Tam şurada.",
+              "O zaman tırman. Bom. Seni alkışlayacağım.",
+              "Yavaş tırman, küçük düğme. Her seferinde küçük bir adım.",
+              "Deniyorum. Tek başıma çok ağır.",
+              "Neredeyse dokunabiliyorum."
+            ],
+            "es": [
+              "La calle. Es tan grande y tan brillante.",
+              "Quédate donde podamos verte.",
+              "Veo el abrigo. Está colgado de la valla.",
+              "¿Es el azul marino? ¿Le falta un botón?",
+              "Sí. Hay un ojal vacío. Justo ahí.",
+              "Entonces sube. Boing. Te animaré.",
+              "Sube despacio, botoncita. Un pasito cada vez.",
+              "Lo intento. Es demasiado pesado para mí sola.",
+              "Casi puedo tocarlo."
+            ],
+            "fr": [
+              "La rue. Elle est si grande et si lumineuse.",
+              "Reste là où on peut te voir.",
+              "Je vois le manteau. Il est accroché à la grille.",
+              "C'est le bleu marine ? Il manque un bouton ?",
+              "Oui. Il y a une boutonnière vide. Juste là.",
+              "Alors grimpe. Boing. Je t'encouragerai.",
+              "Grimpe doucement, petit bouton. Un petit pas à la fois.",
+              "J'essaie. C'est trop lourd pour moi toute seule.",
+              "Je peux presque le toucher."
+            ],
+            "de": [
+              "Die Straße. Sie ist so groß und so hell.",
+              "Bleib dort, wo wir dich sehen können.",
+              "Ich sehe den Mantel. Er hängt am Zaun.",
+              "Ist es der dunkelblaue? Fehlt ein Knopf?",
+              "Ja. Da ist ein leeres Knopfloch. Genau dort.",
+              "Dann klettere. Boing. Ich feuere dich an.",
+              "Klettere langsam, kleiner Knopf. Immer ein kleiner Schritt.",
+              "Ich versuche es. Es ist zu schwer für mich allein.",
+              "Ich kann es fast berühren."
+            ],
+            "it": [
+              "La strada. È così grande e così luminosa.",
+              "Resta dove possiamo vederti.",
+              "Vedo il cappotto. È appeso alla recinzione.",
+              "È quello blu scuro? Manca un bottone?",
+              "Sì. C'è un'asola vuota. Proprio lì.",
+              "Allora sali. Boing. Farò il tifo per te.",
+              "Sali piano, piccolo bottone. Un passettino alla volta.",
+              "Ci provo. È troppo pesante per me da sola.",
+              "Riesco quasi a toccarlo."
+            ],
+            "pt": [
+              "A rua. É tão grande e tão brilhante.",
+              "Fique onde possamos ver você.",
+              "Estou vendo o casaco. Está pendurado na cerca.",
+              "É o azul-marinho? Falta um botão?",
+              "É. Há uma casa de botão vazia. Bem ali.",
+              "Então suba. Boing. Eu vou torcer por você.",
+              "Suba devagar, botãozinho. Um passinho de cada vez.",
+              "Estou tentando. É pesado demais para mim sozinha.",
+              "Quase consigo tocar nele."
+            ],
+            "ru": [
+              "Улица. Она такая большая и такая яркая.",
+              "Оставайся там, где мы тебя видим.",
+              "Я вижу пальто. Оно висит на ограде.",
+              "Это тёмно-синее? У него не хватает пуговицы?",
+              "Да. Там пустая петля. Вон там.",
+              "Тогда лезь. Бум. Я буду за тебя болеть.",
+              "Лезь медленно, пуговка. По маленькому шажку.",
+              "Я пытаюсь. Одной мне слишком тяжело.",
+              "Я почти могу до неё дотронуться."
+            ],
+            "ar": [
+              "الشارع. ما أكبره وما أشدّ سطوعه.",
+              "ابقي حيث نراكِ.",
+              "أرى المعطف. إنه معلّق على السياج.",
+              "هل هو الكحلي؟ هل ينقصه زرّ؟",
+              "نعم. هناك عروة فارغة. هناك تمامًا.",
+              "إذن تسلّقي. بوينغ. سأشجّعكِ.",
+              "تسلّقي ببطء أيتها الزرّة الصغيرة. خطوة صغيرة في كل مرة.",
+              "أحاول. إنه ثقيل جدًا عليّ وحدي.",
+              "أكاد ألمسها."
+            ],
+            "hi": [
+              "सड़क। यह कितनी बड़ी और कितनी चमकीली है।",
+              "वहीं रहना जहाँ हम तुम्हें देख सकें।",
+              "मुझे कोट दिख रहा है। वह बाड़ पर टँगा है।",
+              "क्या वह गहरे नीले रंग का है? क्या उसका एक बटन गायब है?",
+              "हाँ। एक खाली काज है। ठीक वहाँ।",
+              "तो चढ़ो। बोइंग। मैं तुम्हारा हौसला बढ़ाऊँगी।",
+              "धीरे चढ़ो, नन्ही बटन। एक-एक छोटा क़दम।",
+              "मैं कोशिश कर रही हूँ। अकेले मेरे लिए यह बहुत भारी है।",
+              "मैं इसे लगभग छू सकती हूँ।"
+            ],
+            "ja": [
+              "通りだ。とても広くて、とても明るい。",
+              "私たちから見える所にいてね。",
+              "コートが見える。柵に掛かっているわ。",
+              "紺色のやつかい？ボタンが一つ足りないのかい？",
+              "そうよ。空っぽのボタン穴があるの。すぐそこ。",
+              "じゃあ登って。ボヨン。応援するわ。",
+              "ゆっくり登るんだ、小さなボタンさん。一歩ずつね。",
+              "やってるわ。私一人じゃ重すぎるの。",
+              "もう少しで触れそう。"
+            ],
+            "ko": [
+              "거리야. 정말 넓고 정말 환해.",
+              "우리 눈에 보이는 곳에 있어.",
+              "코트가 보여. 울타리에 걸려 있어.",
+              "남색 코트야? 단추가 하나 없어?",
+              "맞아. 빈 단춧구멍이 있어. 바로 저기.",
+              "그럼 올라가. 보잉. 내가 응원할게.",
+              "천천히 올라가, 꼬마 단추야. 한 걸음씩 작게.",
+              "하고 있어. 나 혼자서는 너무 무거워.",
+              "거의 만질 수 있어."
+            ],
+            "zh": [
+              "街道。好大，好亮。",
+              "待在我们看得见的地方。",
+              "我看见那件外套了。它挂在栅栏上。",
+              "是那件藏青色的吗？少了一颗纽扣吗？",
+              "是的。有一个空的扣眼。就在那儿。",
+              "那就爬吧。嘣。我会给你加油。",
+              "慢慢爬，小纽扣。一次迈一小步。",
+              "我在努力。我一个人拉不动，太重了。",
+              "我差一点就碰到它了。"
+            ],
+            "id": [
+              "Jalanan. Besar sekali dan terang sekali.",
+              "Tetaplah di tempat yang bisa kami lihat.",
+              "Aku melihat mantelnya. Tergantung di pagar.",
+              "Yang biru tua itu? Ada kancing yang hilang?",
+              "Ya. Ada lubang kancing yang kosong. Tepat di sana.",
+              "Kalau begitu panjatlah. Boing. Aku akan menyemangatimu.",
+              "Panjat pelan-pelan, kancing kecil. Satu langkah kecil setiap kali.",
+              "Aku sedang berusaha. Terlalu berat untukku sendirian.",
+              "Aku hampir bisa menyentuhnya."
+            ],
+            "vi": [
+              "Con đường. Rộng quá, sáng quá.",
+              "Hãy ở chỗ bọn tôi nhìn thấy được.",
+              "Tớ thấy cái áo khoác rồi. Nó treo trên hàng rào.",
+              "Có phải cái màu xanh navy không? Có thiếu một chiếc cúc không?",
+              "Đúng rồi. Có một lỗ cúc trống. Ngay đằng kia.",
+              "Vậy thì leo đi. Boing. Tôi sẽ cổ vũ cậu.",
+              "Leo chậm thôi, cúc áo bé nhỏ. Mỗi lần một bước nhỏ.",
+              "Tớ đang cố. Một mình tớ thì nặng quá.",
+              "Tớ gần chạm tới rồi."
+            ],
+            "bn": [
+              "রাস্তা। কত বড়, আর কত উজ্জ্বল।",
+              "আমরা যেখানে দেখতে পাই সেখানেই থেকো।",
+              "আমি কোটটা দেখতে পাচ্ছি। ওটা বেড়ায় ঝুলছে।",
+              "ওটা কি নেভি রঙের? একটা বোতাম কি নেই?",
+              "হ্যাঁ। একটা খালি বোতামঘর আছে। ঠিক ওখানে।",
+              "তাহলে ওঠো। বয়িং। আমি তোমাকে উৎসাহ দেব।",
+              "ধীরে ওঠো, ছোট্ট বোতাম। একবারে এক ছোট পদক্ষেপ।",
+              "চেষ্টা করছি। একা আমার জন্য এটা খুব ভারী।",
+              "আমি প্রায় ছুঁতে পারছি।"
+            ],
+            "ur": [
+              "سڑک۔ کتنی بڑی اور کتنی روشن ہے۔",
+              "وہیں رہنا جہاں ہم تمہیں دیکھ سکیں۔",
+              "مجھے کوٹ نظر آ رہا ہے۔ وہ باڑ پر لٹکا ہے۔",
+              "کیا وہ گہرے نیلے رنگ کا ہے؟ کیا اس کا ایک بٹن غائب ہے؟",
+              "ہاں۔ ایک خالی کاج ہے۔ بالکل وہاں۔",
+              "تو چڑھو۔ بوئنگ۔ میں تمہاری حوصلہ افزائی کروں گی۔",
+              "آہستہ چڑھو، ننھے بٹن۔ ایک وقت میں ایک چھوٹا قدم۔",
+              "میں کوشش کر رہی ہوں۔ اکیلی کے لیے یہ بہت بھاری ہے۔",
+              "میں اسے تقریباً چھو سکتی ہوں۔"
+            ],
+            "ta": [
+              "தெரு. எவ்வளவு பெரியது, எவ்வளவு பிரகாசமானது.",
+              "நாங்கள் பார்க்கக்கூடிய இடத்திலேயே இரு.",
+              "நான் கோட்டைப் பார்க்கிறேன். அது வேலியில் தொங்குகிறது.",
+              "அது கடல்நீலமானதா? ஒரு பொத்தான் காணவில்லையா?",
+              "ஆமாம். ஒரு காலியான பொத்தான் துளை இருக்கிறது. அங்கேதான்.",
+              "அப்படியானால் ஏறு. பாயிங். நான் உன்னை உற்சாகப்படுத்துவேன்.",
+              "மெதுவாக ஏறு, குட்டிப் பொத்தானே. ஒரு நேரத்தில் ஒரு சிறு அடி.",
+              "முயற்சிக்கிறேன். தனியாக எனக்கு இது மிகவும் கனமாக இருக்கிறது.",
+              "கிட்டத்தட்ட தொட்டுவிடுவேன்."
+            ],
+            "te": [
+              "వీధి. ఎంత పెద్దదో, ఎంత వెలుగుగా ఉందో.",
+              "మేము చూడగలిగే చోటే ఉండు.",
+              "నాకు కోటు కనిపిస్తోంది. అది కంచెకు వేలాడుతోంది.",
+              "అది నేవీ రంగుదేనా? ఒక బటన్ లేదా?",
+              "అవును. ఒక ఖాళీ బటన్ రంధ్రం ఉంది. అక్కడే.",
+              "అయితే ఎక్కు. బోయింగ్. నేను నిన్ను ప్రోత్సహిస్తాను.",
+              "నెమ్మదిగా ఎక్కు, చిన్న బటన్. ఒక్కో చిన్న అడుగు.",
+              "ప్రయత్నిస్తున్నాను. ఒంటరిగా నాకు ఇది చాలా బరువు.",
+              "దాదాపు తాకగలను."
+            ],
+            "mr": [
+              "रस्ता. किती मोठा आणि किती लख्ख आहे.",
+              "आम्हाला दिसेल अशा ठिकाणीच राहा.",
+              "मला कोट दिसतो आहे. तो कुंपणावर टांगलेला आहे.",
+              "तो गडद निळा आहे का? एक बटण गायब आहे का?",
+              "हो. एक रिकामे काज आहे. अगदी तिथे.",
+              "मग चढ. बोईंग. मी तुला प्रोत्साहन देईन.",
+              "हळू चढ, छोट्या बटणा. एकेक छोटे पाऊल.",
+              "मी प्रयत्न करते आहे. एकटीला हे खूप जड आहे.",
+              "मी जवळजवळ त्याला स्पर्श करू शकते."
             ]
           }
         }

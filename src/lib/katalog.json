@@ -199,7 +199,7 @@
       "name": "Pim the Lost Button",
       "tr": "Küçük Lina'nın kırmızı paltosundan kopan dördüncü düğme Pim, sokağın altındaki Kayıp Eşyalar Şehri'ne düşer. Oranın tek kuralı var: buraya düşen bir daha çıkamaz. Pim buna inanmıyor. İngilizce konuşmalı, 20 dilde altyazılı, 1 dakikalık bölümler.",
       "en": "Pim, the fourth button on little Lina's red coat, snaps off and falls into the City of Lost Things under the street. There is one rule down there: whatever falls here never goes back up. Pim doesn't believe it. One-minute episodes, spoken in English.",
-      "episodes": 6,
+      "episodes": 7,
       "loc": {
         "de": "Pim, der vierte Knopf an Linas rotem Mantel, reißt ab und fällt in die Stadt der verlorenen Dinge unter der Straße. Dort gilt eine Regel: Was hierher fällt, kommt nie wieder hinauf. Pim glaubt das nicht. Einminütige Folgen.",
         "fr": "Pim, le quatrième bouton du manteau rouge de la petite Lina, se détache et tombe dans la Ville des Objets Perdus, sous la rue. Là-bas, une seule règle : ce qui tombe ici ne remonte jamais. Pim n'y croit pas. Épisodes d'une minute.",
@@ -2318,6 +2318,364 @@
               "नियम क्रमांक एक?",
               "नियम क्रमांक एक.",
               "मग उद्या आपण तो नीट मोडू."
+            ]
+          }
+        },
+        "7": {
+          "cues": [
+            [
+              0.35,
+              2.56
+            ],
+            [
+              5.47,
+              6.6
+            ],
+            [
+              10.59,
+              12.24
+            ],
+            [
+              15.71,
+              17.2
+            ],
+            [
+              20.83,
+              23.29
+            ],
+            [
+              25.95,
+              26.84
+            ],
+            [
+              31.07,
+              32.84
+            ],
+            [
+              36.19,
+              37.19
+            ],
+            [
+              41.31,
+              43.49
+            ],
+            [
+              46.43,
+              48.11
+            ],
+            [
+              51.55,
+              53.18
+            ],
+            [
+              56.67,
+              58.44
+            ],
+            [
+              61.79,
+              63.6
+            ]
+          ],
+          "text": {
+            "en": [
+              "The water is still climbing.",
+              "Then we climb with it.",
+              "Did he just agree with you?",
+              "Boing. Hold on to me.",
+              "The bars. I can see the street.",
+              "Do not look down.",
+              "I am not looking down.",
+              "What do you see?",
+              "A coat. A dark blue coat.",
+              "So what? It is only a coat.",
+              "It is missing a button.",
+              "Little button. Is that yours?",
+              "That is where I belong."
+            ],
+            "tr": [
+              "Su hâlâ yükseliyor.",
+              "O zaman biz de onunla yükselelim.",
+              "O az önce seninle aynı fikirde mi oldu?",
+              "Boing. Bana tutun.",
+              "Parmaklıklar. Sokağı görebiliyorum.",
+              "Aşağı bakma.",
+              "Aşağı bakmıyorum.",
+              "Ne görüyorsun?",
+              "Bir palto. Koyu mavi bir palto.",
+              "E, ne olmuş? Sadece bir palto.",
+              "Bir düğmesi eksik.",
+              "Küçük düğme. O senin mi?",
+              "Ben oraya aitim."
+            ],
+            "es": [
+              "El agua sigue subiendo.",
+              "Entonces subimos con ella.",
+              "¿Acaba de darte la razón?",
+              "Boing. Agárrate a mí.",
+              "Los barrotes. Veo la calle.",
+              "No mires abajo.",
+              "No miro abajo.",
+              "¿Qué ves?",
+              "Un abrigo. Un abrigo azul oscuro.",
+              "¿Y qué? Solo es un abrigo.",
+              "Le falta un botón.",
+              "Botoncito. ¿Es tuyo?",
+              "Ahí es donde pertenezco."
+            ],
+            "fr": [
+              "L'eau monte encore.",
+              "Alors on monte avec elle.",
+              "Il vient d'être d'accord avec toi ?",
+              "Boing. Accroche-toi à moi.",
+              "Les barreaux. Je vois la rue.",
+              "Ne regarde pas en bas.",
+              "Je ne regarde pas en bas.",
+              "Qu'est-ce que tu vois ?",
+              "Un manteau. Un manteau bleu foncé.",
+              "Et alors ? Ce n'est qu'un manteau.",
+              "Il lui manque un bouton.",
+              "Petit bouton. C'est le tien ?",
+              "C'est là que j'ai ma place."
+            ],
+            "de": [
+              "Das Wasser steigt immer noch.",
+              "Dann steigen wir mit.",
+              "Hat er dir gerade zugestimmt?",
+              "Boing. Halt dich an mir fest.",
+              "Die Gitterstäbe. Ich sehe die Straße.",
+              "Schau nicht nach unten.",
+              "Ich schaue nicht nach unten.",
+              "Was siehst du?",
+              "Einen Mantel. Einen dunkelblauen Mantel.",
+              "Na und? Es ist nur ein Mantel.",
+              "Ihm fehlt ein Knopf.",
+              "Kleiner Knopf. Ist das deiner?",
+              "Dort gehöre ich hin."
+            ],
+            "it": [
+              "L'acqua sale ancora.",
+              "Allora saliamo con lei.",
+              "Ti ha appena dato ragione?",
+              "Boing. Tieniti a me.",
+              "Le sbarre. Vedo la strada.",
+              "Non guardare giù.",
+              "Non guardo giù.",
+              "Cosa vedi?",
+              "Un cappotto. Un cappotto blu scuro.",
+              "E allora? È solo un cappotto.",
+              "Gli manca un bottone.",
+              "Piccolo bottone. È tuo?",
+              "È lì che appartengo."
+            ],
+            "pt": [
+              "A água ainda está subindo.",
+              "Então subimos com ela.",
+              "Ele acabou de concordar com você?",
+              "Boing. Segure em mim.",
+              "As grades. Vejo a rua.",
+              "Não olhe para baixo.",
+              "Não estou olhando para baixo.",
+              "O que você vê?",
+              "Um casaco. Um casaco azul-escuro.",
+              "E daí? É só um casaco.",
+              "Está faltando um botão.",
+              "Botãozinho. É o seu?",
+              "É ali que eu pertenço."
+            ],
+            "ru": [
+              "Вода всё ещё поднимается.",
+              "Тогда поднимемся вместе с ней.",
+              "Он только что с тобой согласился?",
+              "Боинг. Держись за меня.",
+              "Решётка. Я вижу улицу.",
+              "Не смотри вниз.",
+              "Я не смотрю вниз.",
+              "Что ты видишь?",
+              "Пальто. Тёмно-синее пальто.",
+              "И что? Это всего лишь пальто.",
+              "У него не хватает пуговицы.",
+              "Маленькая пуговица. Это твоя?",
+              "Вот где моё место."
+            ],
+            "ar": [
+              "الماء ما زال يرتفع.",
+              "إذن نرتفع معه.",
+              "هل وافقك للتو؟",
+              "بوينغ. تمسّكي بي.",
+              "القضبان. أستطيع رؤية الشارع.",
+              "لا تنظري إلى الأسفل.",
+              "أنا لا أنظر إلى الأسفل.",
+              "ماذا ترين؟",
+              "معطف. معطف أزرق داكن.",
+              "وماذا في ذلك؟ إنه مجرد معطف.",
+              "ينقصه زر.",
+              "زر صغير. هل هذا لكِ؟",
+              "هناك مكاني."
+            ],
+            "hi": [
+              "पानी अब भी चढ़ रहा है।",
+              "तो हम भी उसके साथ चढ़ेंगे।",
+              "क्या वह अभी तुमसे सहमत हुआ?",
+              "बोइंग। मुझे पकड़ लो।",
+              "सलाखें। मुझे सड़क दिख रही है।",
+              "नीचे मत देखना।",
+              "मैं नीचे नहीं देख रही।",
+              "तुम्हें क्या दिख रहा है?",
+              "एक कोट। गहरे नीले रंग का कोट।",
+              "तो क्या? वह बस एक कोट है।",
+              "उसका एक बटन गायब है।",
+              "छोटा बटन। क्या वह तुम्हारा है?",
+              "मेरी जगह वहीं है।"
+            ],
+            "ja": [
+              "水はまだ上がっているわ。",
+              "じゃあ、一緒に上がろう。",
+              "今、君に賛成したのか？",
+              "ボイン。私につかまって。",
+              "格子よ。通りが見える。",
+              "下を見るな。",
+              "見てないわ。",
+              "何が見える？",
+              "コートよ。紺色のコート。",
+              "だから何？ただのコートだろ。",
+              "ボタンが一つ足りないの。",
+              "小さなボタンよ。君のか？",
+              "私の居場所はあそこなの。"
+            ],
+            "ko": [
+              "물이 아직도 차오르고 있어.",
+              "그럼 우리도 같이 올라가자.",
+              "방금 그가 너한테 동의한 거야?",
+              "보잉. 나를 꽉 잡아.",
+              "창살이야. 거리가 보여.",
+              "아래를 보지 마.",
+              "안 보고 있어.",
+              "뭐가 보여?",
+              "코트야. 짙은 남색 코트.",
+              "그래서? 그냥 코트잖아.",
+              "단추가 하나 없어.",
+              "작은 단추야. 네 거니?",
+              "내가 있어야 할 곳이 거기야."
+            ],
+            "zh": [
+              "水还在往上涨。",
+              "那我们就跟着一起往上爬。",
+              "他刚才是同意你了吗？",
+              "嘣。抓紧我。",
+              "栏杆。我能看到街道。",
+              "别往下看。",
+              "我没往下看。",
+              "你看到了什么？",
+              "一件外套。一件深蓝色的外套。",
+              "那又怎样？只是件外套。",
+              "它少了一颗纽扣。",
+              "小纽扣，那是你的吗？",
+              "那里才是我的归属。"
+            ],
+            "id": [
+              "Airnya masih naik.",
+              "Kalau begitu kita naik bersamanya.",
+              "Dia barusan setuju denganmu?",
+              "Boing. Pegang aku.",
+              "Jeruji. Aku bisa melihat jalan.",
+              "Jangan lihat ke bawah.",
+              "Aku tidak melihat ke bawah.",
+              "Apa yang kamu lihat?",
+              "Sebuah mantel. Mantel biru tua.",
+              "Terus kenapa? Itu cuma mantel.",
+              "Ada satu kancing yang hilang.",
+              "Kancing kecil. Itu milikmu?",
+              "Di situlah tempatku."
+            ],
+            "vi": [
+              "Nước vẫn đang dâng lên.",
+              "Vậy ta leo lên cùng nó.",
+              "Anh ấy vừa đồng ý với cậu à?",
+              "Boing. Bám vào tớ.",
+              "Song sắt. Tớ nhìn thấy đường phố.",
+              "Đừng nhìn xuống.",
+              "Tớ không nhìn xuống.",
+              "Cậu thấy gì?",
+              "Một chiếc áo khoác. Màu xanh đậm.",
+              "Thì sao? Chỉ là cái áo thôi.",
+              "Nó thiếu một chiếc cúc.",
+              "Cúc nhỏ. Là của cậu à?",
+              "Đó là nơi tớ thuộc về."
+            ],
+            "bn": [
+              "পানি এখনও বাড়ছে।",
+              "তাহলে আমরাও এর সঙ্গে উঠব।",
+              "সে কি এইমাত্র তোমার সঙ্গে একমত হলো?",
+              "বয়িং। আমাকে ধরে থাকো।",
+              "গরাদ। আমি রাস্তা দেখতে পাচ্ছি।",
+              "নিচে তাকিও না।",
+              "আমি নিচে তাকাচ্ছি না।",
+              "তুমি কী দেখছ?",
+              "একটা কোট। গাঢ় নীল কোট।",
+              "তো কী? ওটা শুধু একটা কোট।",
+              "ওটার একটা বোতাম নেই।",
+              "ছোট বোতাম। ওটা কি তোমার?",
+              "ওখানেই আমার জায়গা।"
+            ],
+            "ur": [
+              "پانی ابھی تک چڑھ رہا ہے۔",
+              "تو ہم بھی اس کے ساتھ چڑھتے ہیں۔",
+              "کیا وہ ابھی تم سے متفق ہوا؟",
+              "بوئنگ۔ مجھے پکڑ لو۔",
+              "سلاخیں۔ مجھے سڑک نظر آ رہی ہے۔",
+              "نیچے مت دیکھنا۔",
+              "میں نیچے نہیں دیکھ رہی۔",
+              "تمہیں کیا نظر آ رہا ہے؟",
+              "ایک کوٹ۔ گہرے نیلے رنگ کا کوٹ۔",
+              "تو کیا؟ وہ بس ایک کوٹ ہے۔",
+              "اس کا ایک بٹن غائب ہے۔",
+              "چھوٹا بٹن۔ کیا وہ تمہارا ہے؟",
+              "میری جگہ وہیں ہے۔"
+            ],
+            "ta": [
+              "தண்ணீர் இன்னும் ஏறிக்கொண்டே இருக்கிறது.",
+              "அப்படியானால் நாமும் அதனுடன் ஏறுவோம்.",
+              "அவன் இப்போது உன்னுடன் உடன்பட்டானா?",
+              "போயிங். என்னைப் பிடித்துக்கொள்.",
+              "கம்பிகள். எனக்குத் தெரு தெரிகிறது.",
+              "கீழே பார்க்காதே.",
+              "நான் கீழே பார்க்கவில்லை.",
+              "உனக்கு என்ன தெரிகிறது?",
+              "ஒரு கோட். அடர் நீல கோட்.",
+              "அதனால் என்ன? அது வெறும் கோட்தான்.",
+              "அதில் ஒரு பொத்தான் இல்லை.",
+              "சின்ன பொத்தான். அது உன்னுடையதா?",
+              "அங்குதான் நான் சேர்ந்தவள்."
+            ],
+            "te": [
+              "నీరు ఇంకా పైకి వస్తోంది.",
+              "అయితే మనమూ దానితో పాటు ఎక్కుదాం.",
+              "అతను ఇప్పుడే నీతో ఏకీభవించాడా?",
+              "బోయింగ్. నన్ను పట్టుకో.",
+              "చువ్వలు. నాకు వీధి కనిపిస్తోంది.",
+              "కిందకి చూడకు.",
+              "నేను కిందకి చూడట్లేదు.",
+              "నీకు ఏం కనిపిస్తోంది?",
+              "ఒక కోటు. ముదురు నీలం కోటు.",
+              "అయితే ఏంటి? అది కేవలం కోటు.",
+              "దానికి ఒక బటన్ లేదు.",
+              "చిన్న బటన్. అది నీదేనా?",
+              "అక్కడే నా స్థానం."
+            ],
+            "mr": [
+              "पाणी अजूनही वर येत आहे.",
+              "मग आपणही त्याच्यासोबत वर चढू.",
+              "तो आत्ताच तुझ्याशी सहमत झाला का?",
+              "बोइंग. मला धरून ठेव.",
+              "गजांमधून. मला रस्ता दिसतोय.",
+              "खाली बघू नकोस.",
+              "मी खाली बघत नाहीये.",
+              "तुला काय दिसतंय?",
+              "एक कोट. गडद निळा कोट.",
+              "मग काय झालं? तो फक्त एक कोट आहे.",
+              "त्याचं एक बटण नाही.",
+              "छोटं बटण. ते तुझं आहे का?",
+              "माझी जागा तिथेच आहे."
             ]
           }
         }

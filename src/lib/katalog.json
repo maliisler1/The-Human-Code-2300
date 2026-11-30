@@ -3279,213 +3279,237 @@
           "cues": [
             [
               0.2,
-              3.68
+              3.31
             ],
             [
-              4.48,
-              7.39
+              4.12,
+              7.12
             ],
             [
-              8.2,
-              11.99
+              7.92,
+              10.34
             ],
             [
-              12.8,
-              16.58
+              11.16,
+              13.78
             ],
             [
-              17.36,
-              20.54
+              14.6,
+              17.25
             ],
             [
-              21.32,
-              24.67
+              18.08,
+              22.77
             ],
             [
-              25.44,
-              28.74
+              22.96,
+              25.63
+            ],
+            [
+              26.44,
+              29.44
             ]
           ],
           "text": {
             "en": [
-              "I finally reached the coat and the buttonhole is waiting!",
-              "Now you are very close, little button, so jump once more.",
-              "Boing! I am flying and the buttonhole is waiting for me!",
-              "See how the coat glows? Lost things always find their way home.",
-              "Boing! Our brave little button found her home. Hooray!",
-              "Rule one said never leave the drain, but today I cancel it!",
-              "Thank you my dear friends. I will never forget you."
+              "Thank you Sock, you pulled me out of the dark drain!",
+              "Come along, little button, I know the way across the garden.",
+              "Boing! Climb on top of me and hold on tight!",
+              "Hurray! Look at Pim, she is flying so high!",
+              "Look, a little red coat with one empty buttonhole!",
+              "This is where I belong. I am home at last, thank you my friends!",
+              "Boing! Our brave little button found her home!",
+              "Goodbye Pim, you are home now and we will miss you!"
             ],
             "tr": [
-              "Sonunda paltoya ulaştım ve ilik beni bekliyor!",
-              "Artık çok yakınsın, küçük düğme, bir kez daha zıpla.",
-              "Bom! Uçuyorum ve ilik beni bekliyor!",
-              "Paltonun nasıl parladığını gördün mü? Kayıp şeyler hep eve yolunu bulur.",
-              "Bom! Cesur küçük düğmemiz evini buldu. Yaşasın!",
-              "Birinci kural gideri asla terk etme diyordu, ama bugün onu iptal ediyorum!",
-              "Teşekkürler sevgili dostlarım. Sizi asla unutmayacağım."
+              "Teşekkürler Çorap, beni karanlık giderden çıkardın!",
+              "Gel küçük düğme, bahçeden geçen yolu biliyorum.",
+              "Bom! Üstüme çık ve sıkı tutun!",
+              "Yaşasın! Pim'e bak, ne kadar yükseğe uçuyor!",
+              "Bak, küçük kırmızı bir palto ve tek bir boş ilik!",
+              "Ait olduğum yer burası. Sonunda evdeyim, teşekkürler dostlarım!",
+              "Bom! Cesur küçük düğmemiz evini buldu!",
+              "Güle güle Pim, artık evdesin ve seni özleyeceğiz!"
             ],
             "es": [
-              "¡Por fin llegué al abrigo y el ojal me está esperando!",
-              "Ya estás muy cerca, botoncito, así que salta una vez más.",
-              "¡Boing! ¡Estoy volando y el ojal me está esperando!",
-              "¿Ves cómo brilla el abrigo? Las cosas perdidas siempre encuentran el camino a casa.",
-              "¡Boing! Nuestro valiente botoncito encontró su hogar. ¡Hurra!",
-              "La regla uno decía que nunca dejáramos el desagüe, ¡pero hoy la cancelo!",
-              "Gracias, mis queridos amigos. Nunca los olvidaré."
+              "¡Gracias, Calcetín, me sacaste del oscuro desagüe!",
+              "Ven, botoncito, conozco el camino a través del jardín.",
+              "¡Boing! ¡Súbete encima de mí y agárrate fuerte!",
+              "¡Hurra! ¡Mira a Pim, vuela muy alto!",
+              "¡Mira, un abriguito rojo con un solo ojal vacío!",
+              "Aquí es donde pertenezco. ¡Por fin estoy en casa, gracias amigos!",
+              "¡Boing! ¡Nuestro valiente botoncito encontró su hogar!",
+              "¡Adiós, Pim, ya estás en casa y te echaremos de menos!"
             ],
             "fr": [
-              "J'ai enfin atteint le manteau et la boutonnière m'attend !",
-              "Tu es tout près maintenant, petit bouton, alors saute encore une fois.",
-              "Boing ! Je vole et la boutonnière m'attend !",
-              "Tu vois comme le manteau brille ? Les choses perdues retrouvent toujours le chemin de la maison.",
-              "Boing ! Notre courageux petit bouton a trouvé sa maison. Hourra !",
-              "La règle numéro un disait de ne jamais quitter le caniveau, mais aujourd'hui je l'annule !",
-              "Merci, mes chers amis. Je ne vous oublierai jamais."
+              "Merci Chaussette, tu m'as sortie du sombre caniveau !",
+              "Viens, petit bouton, je connais le chemin à travers le jardin.",
+              "Boing ! Monte sur moi et accroche-toi bien !",
+              "Hourra ! Regarde Pim, elle vole si haut !",
+              "Regarde, un petit manteau rouge avec une seule boutonnière vide !",
+              "C'est ici que j'ai ma place. Je suis enfin chez moi, merci mes amis !",
+              "Boing ! Notre courageux petit bouton a trouvé sa maison !",
+              "Au revoir Pim, tu es chez toi maintenant et tu vas nous manquer !"
             ],
             "de": [
-              "Endlich habe ich den Mantel erreicht und das Knopfloch wartet auf mich!",
-              "Jetzt bist du ganz nah, kleiner Knopf, also spring noch einmal.",
-              "Boing! Ich fliege und das Knopfloch wartet auf mich!",
-              "Siehst du, wie der Mantel leuchtet? Verlorene Dinge finden immer nach Hause.",
-              "Boing! Unser mutiger kleiner Knopf hat sein Zuhause gefunden. Hurra!",
-              "Regel eins besagte, den Abfluss nie zu verlassen, aber heute hebe ich sie auf!",
-              "Danke, meine lieben Freunde. Ich werde euch nie vergessen."
+              "Danke, Socke, du hast mich aus dem dunklen Abfluss gezogen!",
+              "Komm, kleiner Knopf, ich kenne den Weg durch den Garten.",
+              "Boing! Klettere auf mich und halte dich fest!",
+              "Hurra! Seht Pim, sie fliegt so hoch!",
+              "Schau, ein kleiner roter Mantel mit einem leeren Knopfloch!",
+              "Hier gehöre ich hin. Endlich bin ich zu Hause, danke, meine Freunde!",
+              "Boing! Unser mutiger kleiner Knopf hat sein Zuhause gefunden!",
+              "Leb wohl, Pim, du bist jetzt zu Hause und wir werden dich vermissen!"
             ],
             "it": [
-              "Finalmente ho raggiunto il cappotto e l'asola mi sta aspettando!",
-              "Ora sei vicinissima, piccolo bottone, quindi salta ancora una volta.",
-              "Boing! Sto volando e l'asola mi sta aspettando!",
-              "Vedi come brilla il cappotto? Le cose perdute trovano sempre la strada di casa.",
-              "Boing! Il nostro coraggioso bottoncino ha trovato casa. Evviva!",
-              "La regola uno diceva di non lasciare mai lo scarico, ma oggi la annullo!",
-              "Grazie, miei cari amici. Non vi dimenticherò mai."
+              "Grazie Calzino, mi hai tirata fuori dal buio scarico!",
+              "Vieni, bottoncino, conosco la strada attraverso il giardino.",
+              "Boing! Sali sopra di me e tieniti forte!",
+              "Evviva! Guarda Pim, vola così in alto!",
+              "Guarda, un piccolo cappotto rosso con un solo occhiello vuoto!",
+              "Qui è il mio posto. Finalmente sono a casa, grazie amici!",
+              "Boing! Il nostro coraggioso bottoncino ha trovato casa!",
+              "Addio Pim, ora sei a casa e ci mancherai!"
             ],
             "pt": [
-              "Finalmente cheguei ao casaco e a casa do botão está me esperando!",
-              "Agora você está bem perto, botãozinho, então pule mais uma vez.",
-              "Boing! Estou voando e a casa do botão está me esperando!",
-              "Viu como o casaco brilha? As coisas perdidas sempre encontram o caminho de casa.",
-              "Boing! Nosso corajoso botãozinho encontrou seu lar. Viva!",
-              "A regra um dizia para nunca sair do bueiro, mas hoje eu a cancelo!",
-              "Obrigada, meus queridos amigos. Nunca vou esquecer vocês."
+              "Obrigada, Meia, você me tirou do ralo escuro!",
+              "Venha, botãozinho, eu conheço o caminho pelo jardim.",
+              "Boing! Suba em cima de mim e segure firme!",
+              "Viva! Olhe a Pim, ela está voando tão alto!",
+              "Olhe, um casaquinho vermelho com uma única casa vazia!",
+              "É aqui que eu pertenço. Finalmente estou em casa, obrigada, amigos!",
+              "Boing! Nosso corajoso botãozinho encontrou seu lar!",
+              "Adeus, Pim, agora você está em casa e vamos sentir sua falta!"
             ],
             "ru": [
-              "Наконец я добралась до пальто, и петелька ждёт меня!",
-              "Теперь ты совсем близко, маленькая пуговка, прыгни ещё раз.",
-              "Бум! Я лечу, и петелька ждёт меня!",
-              "Видишь, как сияет пальто? Потерянные вещи всегда находят дорогу домой.",
-              "Бум! Наша храбрая пуговка нашла свой дом. Ура!",
-              "Правило первое гласило: никогда не покидать сток, но сегодня я его отменяю!",
-              "Спасибо, мои дорогие друзья. Я никогда вас не забуду."
+              "Спасибо, Носок, ты вытащил меня из тёмной трубы!",
+              "Идём, маленькая пуговка, я знаю дорогу через сад.",
+              "Бум! Залезай на меня и держись крепче!",
+              "Ура! Смотрите, Пим летит так высоко!",
+              "Смотри, маленькое красное пальто с одной пустой петлёй!",
+              "Вот где моё место. Наконец-то я дома, спасибо, друзья!",
+              "Бум! Наша храбрая маленькая пуговка нашла свой дом!",
+              "Прощай, Пим, теперь ты дома, и мы будем скучать по тебе!"
             ],
             "ar": [
-              "وصلتُ أخيرًا إلى المعطف وعروة الزر تنتظرني!",
-              "أنتِ قريبة جدًا الآن أيتها الزرّ الصغيرة، فاقفزي مرة أخرى.",
-              "بوينغ! أنا أطير وعروة الزر تنتظرني!",
-              "هل ترين كيف يتوهّج المعطف؟ الأشياء الضائعة تجد دائمًا طريقها إلى البيت.",
-              "بوينغ! زرّنا الصغير الشجاع وجد بيته. يا هلا!",
-              "القاعدة الأولى تقول لا تغادروا المصرف أبدًا، لكنني اليوم ألغيها!",
-              "شكرًا يا أصدقائي الأعزاء. لن أنساكم أبدًا."
+              "شكرًا يا جورب، لقد أخرجتني من المجرى المظلم!",
+              "تعالي يا زر صغيرة، أعرف الطريق عبر الحديقة.",
+              "بوينغ! اصعدي فوقي وتمسّكي جيدًا!",
+              "هيه! انظروا إلى بيم، إنها تطير عاليًا جدًا!",
+              "انظري، معطف أحمر صغير بعروة واحدة فارغة!",
+              "هنا مكاني. أخيرًا أنا في البيت، شكرًا يا أصدقائي!",
+              "بوينغ! زرّنا الصغير الشجاع وجد بيته!",
+              "وداعًا يا بيم، أنتِ في البيت الآن وسنشتاق إليكِ!"
             ],
             "hi": [
-              "आख़िरकार मैं कोट तक पहुँच गई और बटन का छेद मेरा इंतज़ार कर रहा है!",
-              "अब तुम बहुत पास हो, नन्हे बटन, तो एक बार और कूदो।",
-              "बोइंग! मैं उड़ रही हूँ और बटन का छेद मेरा इंतज़ार कर रहा है!",
-              "देखो, कोट कैसे चमक रहा है? खोई हुई चीज़ें हमेशा घर का रास्ता ढूँढ ही लेती हैं।",
-              "बोइंग! हमारे बहादुर नन्हे बटन को उसका घर मिल गया। हुर्रे!",
-              "पहला नियम कहता था कि नाली कभी मत छोड़ना, पर आज मैं उसे रद्द करता हूँ!",
-              "शुक्रिया, मेरे प्यारे दोस्तों। मैं आपको कभी नहीं भूलूँगी।"
+              "धन्यवाद मोज़े, तुमने मुझे अँधेरी नाली से बाहर निकाला!",
+              "आओ नन्हे बटन, मुझे बगीचे के पार का रास्ता पता है।",
+              "बोइंग! मेरे ऊपर चढ़ जाओ और कसकर पकड़ लो!",
+              "हुर्रे! पिम को देखो, वह कितना ऊँचा उड़ रही है!",
+              "देखो, एक छोटा लाल कोट और एक खाली काज!",
+              "मेरी जगह यही है। आख़िरकार मैं घर आ गई, धन्यवाद दोस्तो!",
+              "बोइंग! हमारे बहादुर नन्हे बटन को उसका घर मिल गया!",
+              "अलविदा पिम, अब तुम घर पर हो और हम तुम्हें याद करेंगे!"
             ],
             "ja": [
-              "やっとコートにたどり着いた、ボタンホールが待ってる！",
-              "もうすぐそこだよ、小さなボタン、もう一度ジャンプだ。",
-              "ボヨーン！飛んでる、ボタンホールが私を待ってる！",
-              "コートが光っているのが見えるかい？なくした物は必ず家に帰ってくるんだ。",
-              "ボヨーン！勇敢な小さなボタンが家を見つけたわ。やったね！",
-              "ルール1は排水口から出るなだったけど、今日それを取り消す！",
-              "ありがとう、大切な友だち。ずっと忘れないよ。"
+              "ソックス、暗い排水管から助けてくれてありがとう!",
+              "おいで、小さなボタン、庭を抜ける道は知ってるよ。",
+              "ボイン!僕の上に乗って、しっかりつかまって!",
+              "やったー!ピムを見て、あんなに高く飛んでる!",
+              "見て、ボタン穴がひとつ空いた小さな赤いコートだよ!",
+              "ここが私の居場所。やっと帰ってこられた、みんなありがとう!",
+              "ボイン!勇敢な小さなボタンが家を見つけたよ!",
+              "さようならピム、もう家に帰ったんだね、寂しくなるよ!"
             ],
             "ko": [
-              "드디어 코트에 도착했어, 단춧구멍이 날 기다려!",
-              "이제 아주 가까워, 작은 단추야, 한 번만 더 뛰어.",
-              "보잉! 나는 날고 있어, 단춧구멍이 날 기다려!",
-              "코트가 빛나는 거 보여? 잃어버린 것은 언제나 집을 찾아와.",
-              "보잉! 용감한 우리 작은 단추가 집을 찾았어. 만세!",
-              "규칙 1은 배수구를 절대 떠나지 말라는 거였지만, 오늘 취소할게!",
-              "고마워, 소중한 친구들. 절대 잊지 않을게."
+              "양말아, 어두운 배수구에서 꺼내 줘서 고마워!",
+              "이리 와, 작은 단추야, 정원을 가로지르는 길을 알아.",
+              "보잉! 내 위에 올라타서 꽉 잡아!",
+              "만세! 핌을 봐, 저렇게 높이 날고 있어!",
+              "봐, 단춧구멍이 하나 비어 있는 작은 빨간 코트야!",
+              "여기가 내 자리야. 드디어 집에 왔어, 친구들 고마워!",
+              "보잉! 우리의 용감한 작은 단추가 집을 찾았어!",
+              "잘 가, 핌, 이제 집에 왔구나, 보고 싶을 거야!"
             ],
             "zh": [
-              "我终于到外套这儿了，扣眼在等着我！",
-              "你已经很近了，小纽扣，再跳一次吧。",
-              "嘣！我在飞，扣眼在等着我！",
-              "看见外套在发光吗？丢失的东西总能找到回家的路。",
-              "嘣！我们勇敢的小纽扣找到家了。太好啦！",
-              "第一条规则说绝不能离开下水道，但今天我把它取消了！",
-              "谢谢你们，我亲爱的朋友们。我永远不会忘记你们。"
+              "谢谢你,袜子,是你把我从黑暗的排水管里拉出来的!",
+              "来吧,小纽扣,我知道穿过花园的路。",
+              "嘣!爬到我身上,抓紧了!",
+              "太棒了!看,皮姆飞得多高啊!",
+              "看,一件小小的红外套,还有一个空着的扣眼!",
+              "这里才是我的归宿。我终于到家了,谢谢你们,朋友们!",
+              "嘣!我们勇敢的小纽扣找到家了!",
+              "再见,皮姆,你现在回家了,我们会想你的!"
             ],
             "id": [
-              "Akhirnya aku sampai di mantel dan lubang kancing menungguku!",
-              "Sekarang kamu sudah dekat sekali, kancing kecil, jadi melompatlah sekali lagi.",
-              "Boing! Aku terbang dan lubang kancing menungguku!",
-              "Lihat mantelnya bersinar? Barang yang hilang selalu menemukan jalan pulang.",
-              "Boing! Kancing kecil kita yang berani menemukan rumahnya. Hore!",
-              "Aturan satu bilang jangan pernah meninggalkan selokan, tapi hari ini aku membatalkannya!",
-              "Terima kasih, teman-temanku tersayang. Aku tidak akan pernah melupakan kalian."
+              "Terima kasih, Kaus Kaki, kamu menarikku keluar dari selokan yang gelap!",
+              "Ayo, kancing kecil, aku tahu jalan melewati kebun.",
+              "Boing! Naiklah ke atasku dan pegangan erat!",
+              "Hore! Lihat Pim, dia terbang tinggi sekali!",
+              "Lihat, mantel merah kecil dengan satu lubang kancing yang kosong!",
+              "Di sinilah tempatku. Akhirnya aku di rumah, terima kasih, teman-teman!",
+              "Boing! Kancing kecil kita yang berani menemukan rumahnya!",
+              "Selamat tinggal, Pim, sekarang kamu sudah di rumah dan kami akan merindukanmu!"
             ],
             "vi": [
-              "Cuối cùng tớ cũng tới chiếc áo khoác, và lỗ khuy đang đợi tớ!",
-              "Giờ bạn rất gần rồi, nút nhỏ, nên nhảy thêm một lần nữa nhé.",
-              "Boing! Tớ đang bay và lỗ khuy đang đợi tớ!",
-              "Thấy áo khoác sáng lên chưa? Đồ vật thất lạc luôn tìm được đường về nhà.",
-              "Boing! Chiếc nút nhỏ dũng cảm của chúng ta đã tìm thấy nhà. Hoan hô!",
-              "Luật một bảo đừng bao giờ rời cống, nhưng hôm nay tôi huỷ nó!",
-              "Cảm ơn các bạn thân yêu của tớ. Tớ sẽ không bao giờ quên các bạn."
+              "Cảm ơn Tất, bạn đã kéo mình ra khỏi cống tối!",
+              "Đi nào, chiếc cúc nhỏ, mình biết đường qua khu vườn.",
+              "Boing! Trèo lên người mình và bám chặt nhé!",
+              "Hoan hô! Nhìn Pim kìa, bạn ấy bay cao quá!",
+              "Nhìn kìa, một chiếc áo khoác đỏ nhỏ với một lỗ khuyết trống!",
+              "Đây là nơi mình thuộc về. Cuối cùng mình đã về nhà, cảm ơn các bạn!",
+              "Boing! Chiếc cúc nhỏ dũng cảm của chúng ta đã tìm thấy nhà!",
+              "Tạm biệt Pim, giờ bạn đã về nhà và chúng mình sẽ nhớ bạn!"
             ],
             "bn": [
-              "অবশেষে আমি কোটের কাছে পৌঁছেছি আর বোতামের ঘর আমার জন্য অপেক্ষা করছে!",
-              "এখন তুমি খুব কাছে, ছোট্ট বোতাম, তাই আরেকবার লাফ দাও।",
-              "বোয়িং! আমি উড়ছি আর বোতামের ঘর আমার অপেক্ষায়!",
-              "দেখো, কোটটা কেমন জ্বলজ্বল করছে? হারানো জিনিস সবসময় বাড়ির পথ খুঁজে পায়।",
-              "বোয়িং! আমাদের সাহসী ছোট্ট বোতাম তার বাড়ি খুঁজে পেয়েছে। হুররে!",
-              "প্রথম নিয়ম ছিল কখনও নর্দমা ছাড়বে না, কিন্তু আজ আমি তা বাতিল করলাম!",
-              "ধন্যবাদ, আমার প্রিয় বন্ধুরা। আমি তোমাদের কখনও ভুলব না।"
+              "ধন্যবাদ মোজা, তুমি আমাকে অন্ধকার নালা থেকে টেনে তুলেছ!",
+              "এসো ছোট্ট বোতাম, আমি বাগান পেরোনোর পথ চিনি।",
+              "বোইং! আমার ওপরে উঠে এসো আর শক্ত করে ধরো!",
+              "হুররে! পিমকে দেখো, সে কত উঁচুতে উড়ছে!",
+              "দেখো, একটা ছোট্ট লাল কোট আর একটাই ফাঁকা বোতামের ঘর!",
+              "এটাই আমার জায়গা। অবশেষে আমি বাড়িতে, ধন্যবাদ বন্ধুরা!",
+              "বোইং! আমাদের সাহসী ছোট্ট বোতাম তার বাড়ি খুঁজে পেয়েছে!",
+              "বিদায় পিম, এখন তুমি বাড়িতে আর আমরা তোমাকে মিস করব!"
             ],
             "ur": [
-              "آخرکار میں کوٹ تک پہنچ گئی اور بٹن کا سوراخ میرا انتظار کر رہا ہے!",
-              "اب تم بہت قریب ہو، ننھے بٹن، تو ایک بار اور کودو۔",
-              "بوئنگ! میں اڑ رہی ہوں اور بٹن کا سوراخ میرا انتظار کر رہا ہے!",
-              "دیکھو کوٹ کیسے چمک رہا ہے؟ کھوئی ہوئی چیزیں ہمیشہ گھر کا راستہ ڈھونڈ لیتی ہیں۔",
-              "بوئنگ! ہمارے بہادر ننھے بٹن کو اپنا گھر مل گیا۔ ہرّے!",
-              "پہلا اصول کہتا تھا کہ نالی کبھی مت چھوڑنا، مگر آج میں اسے منسوخ کرتا ہوں!",
-              "شکریہ، میرے پیارے دوستو۔ میں آپ کو کبھی نہیں بھولوں گی۔"
+              "شکریہ موزے، تم نے مجھے اندھیری نالی سے نکالا!",
+              "آؤ ننھے بٹن، مجھے باغ کے پار کا راستہ معلوم ہے۔",
+              "بوئنگ! میرے اوپر چڑھ جاؤ اور مضبوطی سے پکڑ لو!",
+              "ہُرّے! پم کو دیکھو، وہ کتنا اونچا اڑ رہی ہے!",
+              "دیکھو، ایک چھوٹا سا سرخ کوٹ اور ایک خالی کاج!",
+              "میری جگہ یہی ہے۔ آخرکار میں گھر آ گئی، شکریہ دوستو!",
+              "بوئنگ! ہمارے بہادر ننھے بٹن کو اس کا گھر مل گیا!",
+              "الوداع پم، اب تم گھر پر ہو اور ہم تمہیں یاد کریں گے!"
             ],
             "ta": [
-              "இறுதியில் கோட்டை அடைந்துவிட்டேன், பொத்தான் துளை எனக்காகக் காத்திருக்கிறது!",
-              "இப்போது நீ மிக அருகில் இருக்கிறாய், குட்டி பொத்தானே, இன்னும் ஒரு முறை குதி.",
-              "போயிங்! நான் பறக்கிறேன், பொத்தான் துளை எனக்காகக் காத்திருக்கிறது!",
-              "கோட் எப்படி ஒளிர்கிறது பார்த்தாயா? தொலைந்தவை எப்போதும் வீட்டிற்கு வழி கண்டுபிடிக்கும்.",
-              "போயிங்! நம் துணிச்சலான குட்டி பொத்தான் தன் வீட்டைக் கண்டுபிடித்தது. ஹூரே!",
-              "முதல் விதி வடிகாலை ஒருபோதும் விட்டு வராதே என்றது, ஆனால் இன்று அதை ரத்து செய்கிறேன்!",
-              "நன்றி, என் அன்பு நண்பர்களே. உங்களை ஒருபோதும் மறக்க மாட்டேன்."
+              "நன்றி சாக்ஸ், இருண்ட வடிகாலிலிருந்து என்னை வெளியே இழுத்தாய்!",
+              "வா சின்ன பொத்தானே, தோட்டத்தைக் கடக்கும் வழி எனக்குத் தெரியும்.",
+              "பாயிங்! என் மேல் ஏறி இறுக்கமாகப் பிடித்துக்கொள்!",
+              "ஹூரே! பிம்மைப் பாருங்கள், எவ்வளவு உயரமாகப் பறக்கிறாள்!",
+              "பார், ஒரு காலி பொத்தான் துளையுடன் ஒரு சிறிய சிவப்பு கோட்!",
+              "இதுதான் என் இடம். கடைசியில் நான் வீட்டில் இருக்கிறேன், நன்றி நண்பர்களே!",
+              "பாயிங்! நம் துணிச்சலான சின்ன பொத்தான் தன் வீட்டைக் கண்டுபிடித்தது!",
+              "பிரியாவிடை பிம், இப்போது நீ வீட்டில் இருக்கிறாய், உன்னை மிஸ் செய்வோம்!"
             ],
             "te": [
-              "చివరికి కోటు దగ్గరకు చేరుకున్నాను, బటన్ రంధ్రం నా కోసం ఎదురుచూస్తోంది!",
-              "ఇప్పుడు నువ్వు చాలా దగ్గరలో ఉన్నావు, చిన్న బటన్, మరొక్కసారి దూకు.",
-              "బోయింగ్! నేను ఎగురుతున్నాను, బటన్ రంధ్రం నా కోసం ఎదురుచూస్తోంది!",
-              "కోటు ఎలా వెలుగుతోందో చూశావా? తప్పిపోయినవి ఎప్పుడూ ఇంటికి దారి కనుక్కుంటాయి.",
-              "బోయింగ్! మన ధైర్యవంతమైన చిన్న బటన్ తన ఇంటిని కనుగొంది. హుర్రే!",
-              "మొదటి నియమం కాలువను ఎప్పుడూ వదలొద్దని చెప్పింది, కానీ ఈ రోజు దాన్ని రద్దు చేస్తున్నాను!",
-              "ధన్యవాదాలు, నా ప్రియమైన స్నేహితులారా. మిమ్మల్ని ఎప్పటికీ మర్చిపోను."
+              "థాంక్స్ సాక్స్, చీకటి కాలువ నుంచి నన్ను బయటకు లాగావు!",
+              "రా చిన్న బటన్, తోట దాటే దారి నాకు తెలుసు.",
+              "బోయింగ్! నా మీదకి ఎక్కి గట్టిగా పట్టుకో!",
+              "హుర్రే! పిమ్‌ని చూడండి, ఎంత ఎత్తుగా ఎగురుతోందో!",
+              "చూడు, ఒక్క ఖాళీ బటన్ రంధ్రంతో చిన్న ఎరుపు కోటు!",
+              "నా చోటు ఇదే. చివరికి ఇంటికి వచ్చాను, ధన్యవాదాలు నా స్నేహితులారా!",
+              "బోయింగ్! మన ధైర్యవంతమైన చిన్న బటన్ తన ఇంటిని కనుగొంది!",
+              "వీడ్కోలు పిమ్, ఇప్పుడు నువ్వు ఇంట్లో ఉన్నావు, మేము నిన్ను మిస్ అవుతాం!"
             ],
             "mr": [
-              "शेवटी मी कोटापर्यंत पोहोचले आणि बटणाचे छिद्र माझी वाट पाहतंय!",
-              "आता तू खूप जवळ आहेस, छोट्या बटणा, म्हणून अजून एकदा उडी मार.",
-              "बोईंग! मी उडतेय आणि बटणाचे छिद्र माझी वाट पाहतंय!",
-              "बघ, कोट कसा चमकतोय? हरवलेल्या गोष्टी नेहमी घरी परतायची वाट शोधतात.",
-              "बोईंग! आपल्या धाडसी छोट्या बटणाला तिचं घर सापडलं. हुर्रे!",
-              "पहिला नियम म्हणायचा की गटार कधीही सोडू नका, पण आज मी तो रद्द करतो!",
-              "धन्यवाद, माझ्या प्रिय मित्रांनो. मी तुम्हाला कधीही विसरणार नाही."
+              "धन्यवाद मोज्या, तू मला अंधाऱ्या नळीतून बाहेर काढलंस!",
+              "चल छोट्या बटणा, मला बागेतून जाण्याचा रस्ता माहीत आहे.",
+              "बोइंग! माझ्यावर चढ आणि घट्ट धर!",
+              "हुर्रे! पिमकडे पहा, ती किती उंच उडत आहे!",
+              "पहा, एका रिकाम्या काजासह एक छोटा लाल कोट!",
+              "माझी जागा हीच आहे. शेवटी मी घरी आले, धन्यवाद मित्रांनो!",
+              "बोइंग! आपल्या धाडसी छोट्या बटणाला तिचं घर सापडलं!",
+              "निरोप पिम, आता तू घरी आहेस आणि आम्हाला तुझी आठवण येईल!"
             ]
           }
         }

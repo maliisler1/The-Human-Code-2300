@@ -2992,262 +2992,286 @@
         "9": {
           "cues": [
             [
-              0.3,
-              3.39
+              0.2,
+              4.78
             ],
             [
-              4.04,
-              5.57
+              5.36,
+              8.53
             ],
             [
-              6.34,
-              9.55
+              9.28,
+              13.07
             ],
             [
-              10.2,
-              12.49
+              13.84,
+              16.98
             ],
             [
-              13.14,
-              16.74
+              17.76,
+              21.64
             ],
             [
-              17.39,
-              19.81
+              22.4,
+              26.16
             ],
             [
-              20.46,
-              23.86
+              26.92,
+              30.77
             ],
             [
-              24.51,
-              27.86
+              31.52,
+              34.98
             ],
             [
-              28.51,
-              30.25
+              35.76,
+              39.64
+            ],
+            [
+              40.4,
+              44.36
             ]
           ],
           "text": {
             "en": [
-              "The street. It is so big, and so bright.",
-              "Stay where we can see you.",
-              "I see the coat. It is hanging on the fence.",
-              "Is it the navy one? Is a button missing?",
-              "It is. There is an empty buttonhole. Right there.",
-              "Then climb. Boing. I will cheer for you.",
-              "Climb slowly, little button. One small step at a time.",
-              "I am trying. It is too heavy for me alone.",
-              "I can almost touch it."
+              "The street is so big and so bright. I have never come this far.",
+              "Stay close, little button. The street is not kind.",
+              "I see the coat! It is hanging on the fence, right over there!",
+              "Is it the navy one? Look closely, is a button missing?",
+              "Then climb, little one! Boing! I will cheer for you all the way!",
+              "It is so high, and I am so small. But I will try.",
+              "Go slowly. One small step at a time, and never look down.",
+              "Then we will help you. Spring, give her a good strong bounce!",
+              "I can feel it lifting me. Hold on tight, here I go!",
+              "I can almost touch it. Just a little bit higher, please!"
             ],
             "tr": [
-              "Sokak. Çok büyük ve çok parlak.",
-              "Seni görebileceğimiz yerde kal.",
-              "Paltoyu görüyorum. Çitin üzerinde asılı duruyor.",
-              "Lacivert olan mı? Bir düğmesi eksik mi?",
-              "Evet. Boş bir ilik var. Tam şurada.",
-              "O zaman tırman. Bom. Seni alkışlayacağım.",
-              "Yavaş tırman, küçük düğme. Her seferinde küçük bir adım.",
-              "Deniyorum. Tek başıma çok ağır.",
-              "Neredeyse dokunabiliyorum."
+              "Sokak çok büyük ve çok parlak. Hiç bu kadar uzağa gelmemiştim.",
+              "Yakın dur, küçük düğme. Sokak acımasızdır.",
+              "Paltoyu görüyorum! Çitin üzerinde asılı, tam şurada!",
+              "Lacivert olan mı? İyi bak, bir düğmesi eksik mi?",
+              "O zaman tırman, küçüğüm! Bom! Yol boyunca seni alkışlayacağım!",
+              "Çok yüksek, ben de çok küçüğüm. Ama deneyeceğim.",
+              "Yavaş git. Her seferinde küçük bir adım, ve sakın aşağı bakma.",
+              "O zaman sana yardım edeceğiz. Yay, ona güçlü bir zıplama ver!",
+              "Beni yukarı kaldırdığını hissediyorum. Sıkı tutun, başlıyorum!",
+              "Neredeyse dokunabiliyorum. Biraz daha yukarı, lütfen!"
             ],
             "es": [
-              "La calle. Es tan grande y tan brillante.",
-              "Quédate donde podamos verte.",
-              "Veo el abrigo. Está colgado de la valla.",
-              "¿Es el azul marino? ¿Le falta un botón?",
-              "Sí. Hay un ojal vacío. Justo ahí.",
-              "Entonces sube. Boing. Te animaré.",
-              "Sube despacio, botoncita. Un pasito cada vez.",
-              "Lo intento. Es demasiado pesado para mí sola.",
-              "Casi puedo tocarlo."
+              "La calle es tan grande y tan brillante. Nunca había llegado tan lejos.",
+              "Quédate cerca, botoncito. La calle no es amable.",
+              "¡Veo el abrigo! Está colgado de la valla, justo allí.",
+              "¿Es el azul marino? Mira bien, ¿falta un botón?",
+              "¡Entonces sube, pequeña! ¡Boing! ¡Te animaré todo el camino!",
+              "Está muy alto y yo soy muy pequeña. Pero lo intentaré.",
+              "Ve despacio. Un pequeño paso cada vez, y nunca mires abajo.",
+              "Entonces te ayudaremos. Muelle, ¡dale un buen salto fuerte!",
+              "Siento que me eleva. ¡Agárrense fuerte, allá voy!",
+              "Casi puedo tocarlo. ¡Un poquito más arriba, por favor!"
             ],
             "fr": [
-              "La rue. Elle est si grande et si lumineuse.",
-              "Reste là où on peut te voir.",
-              "Je vois le manteau. Il est accroché à la grille.",
-              "C'est le bleu marine ? Il manque un bouton ?",
-              "Oui. Il y a une boutonnière vide. Juste là.",
-              "Alors grimpe. Boing. Je t'encouragerai.",
-              "Grimpe doucement, petit bouton. Un petit pas à la fois.",
-              "J'essaie. C'est trop lourd pour moi toute seule.",
-              "Je peux presque le toucher."
+              "La rue est si grande et si lumineuse. Je ne suis jamais allée aussi loin.",
+              "Reste près de nous, petit bouton. La rue n'est pas gentille.",
+              "Je vois le manteau ! Il est accroché à la grille, juste là !",
+              "C'est le bleu marine ? Regarde bien, il manque un bouton ?",
+              "Alors grimpe, petite ! Boing ! Je t'encouragerai tout le long !",
+              "C'est si haut, et je suis si petite. Mais j'essaierai.",
+              "Vas-y doucement. Un petit pas à la fois, et ne regarde jamais en bas.",
+              "Alors on va t'aider. Ressort, donne-lui un bon rebond !",
+              "Je sens qu'il me soulève. Accrochez-vous bien, j'y vais !",
+              "Je peux presque le toucher. Encore un peu plus haut, s'il vous plaît !"
             ],
             "de": [
-              "Die Straße. Sie ist so groß und so hell.",
-              "Bleib dort, wo wir dich sehen können.",
-              "Ich sehe den Mantel. Er hängt am Zaun.",
-              "Ist es der dunkelblaue? Fehlt ein Knopf?",
-              "Ja. Da ist ein leeres Knopfloch. Genau dort.",
-              "Dann klettere. Boing. Ich feuere dich an.",
-              "Klettere langsam, kleiner Knopf. Immer ein kleiner Schritt.",
-              "Ich versuche es. Es ist zu schwer für mich allein.",
-              "Ich kann es fast berühren."
+              "Die Straße ist so groß und so hell. So weit war ich noch nie.",
+              "Bleib in der Nähe, kleiner Knopf. Die Straße ist nicht freundlich.",
+              "Ich sehe den Mantel! Er hängt am Zaun, genau da drüben!",
+              "Ist es der dunkelblaue? Sieh genau hin, fehlt ein Knopf?",
+              "Dann klettere, Kleine! Boing! Ich feuere dich den ganzen Weg an!",
+              "Es ist so hoch, und ich bin so klein. Aber ich versuche es.",
+              "Geh langsam. Ein kleiner Schritt nach dem anderen, und schau nie nach unten.",
+              "Dann helfen wir dir. Feder, gib ihr einen kräftigen Sprung!",
+              "Ich spüre, wie es mich hebt. Haltet euch fest, los geht's!",
+              "Ich kann es fast berühren. Nur ein kleines Stück höher, bitte!"
             ],
             "it": [
-              "La strada. È così grande e così luminosa.",
-              "Resta dove possiamo vederti.",
-              "Vedo il cappotto. È appeso alla recinzione.",
-              "È quello blu scuro? Manca un bottone?",
-              "Sì. C'è un'asola vuota. Proprio lì.",
-              "Allora sali. Boing. Farò il tifo per te.",
-              "Sali piano, piccolo bottone. Un passettino alla volta.",
-              "Ci provo. È troppo pesante per me da sola.",
-              "Riesco quasi a toccarlo."
+              "La strada è così grande e così luminosa. Non sono mai arrivata così lontano.",
+              "Resta vicina, piccolo bottone. La strada non è gentile.",
+              "Vedo il cappotto! È appeso alla recinzione, proprio laggiù!",
+              "È quello blu scuro? Guarda bene, manca un bottone?",
+              "Allora sali, piccola! Boing! Farò il tifo per te per tutta la strada!",
+              "È così alto, e io sono così piccola. Ma ci proverò.",
+              "Vai piano. Un piccolo passo alla volta, e non guardare mai giù.",
+              "Allora ti aiuteremo. Molla, dalle un bel rimbalzo forte!",
+              "Sento che mi solleva. Tenetevi forte, eccomi!",
+              "Quasi lo tocco. Ancora un pochino più su, per favore!"
             ],
             "pt": [
-              "A rua. É tão grande e tão brilhante.",
-              "Fique onde possamos ver você.",
-              "Estou vendo o casaco. Está pendurado na cerca.",
-              "É o azul-marinho? Falta um botão?",
-              "É. Há uma casa de botão vazia. Bem ali.",
-              "Então suba. Boing. Eu vou torcer por você.",
-              "Suba devagar, botãozinho. Um passinho de cada vez.",
-              "Estou tentando. É pesado demais para mim sozinha.",
-              "Quase consigo tocar nele."
+              "A rua é tão grande e tão brilhante. Nunca vim tão longe.",
+              "Fique perto, botãozinho. A rua não é gentil.",
+              "Estou vendo o casaco! Está pendurado na cerca, bem ali!",
+              "É o azul-marinho? Olhe bem, falta um botão?",
+              "Então suba, pequena! Boing! Vou torcer por você o caminho todo!",
+              "É tão alto, e eu sou tão pequena. Mas vou tentar.",
+              "Vá devagar. Um pequeno passo de cada vez, e nunca olhe para baixo.",
+              "Então nós vamos ajudar você. Mola, dê a ela um bom pulo forte!",
+              "Sinto que ele me levanta. Segurem firme, lá vou eu!",
+              "Quase consigo tocar. Só um pouquinho mais alto, por favor!"
             ],
             "ru": [
-              "Улица. Она такая большая и такая яркая.",
-              "Оставайся там, где мы тебя видим.",
-              "Я вижу пальто. Оно висит на ограде.",
-              "Это тёмно-синее? У него не хватает пуговицы?",
-              "Да. Там пустая петля. Вон там.",
-              "Тогда лезь. Бум. Я буду за тебя болеть.",
-              "Лезь медленно, пуговка. По маленькому шажку.",
-              "Я пытаюсь. Одной мне слишком тяжело.",
-              "Я почти могу до неё дотронуться."
+              "Улица такая большая и такая яркая. Я никогда не заходила так далеко.",
+              "Держись рядом, маленькая пуговка. Улица недобрая.",
+              "Я вижу пальто! Оно висит на ограде, вон там!",
+              "Это то, тёмно-синее? Посмотри внимательно, не хватает пуговицы?",
+              "Тогда лезь, малышка! Бум! Я буду подбадривать тебя всю дорогу!",
+              "Оно так высоко, а я такая маленькая. Но я попробую.",
+              "Иди медленно. По маленькому шагу, и никогда не смотри вниз.",
+              "Тогда мы тебе поможем. Пружинка, подбрось её как следует!",
+              "Я чувствую, как оно меня поднимает. Держитесь крепче, поехали!",
+              "Я почти дотронулась. Ещё чуть-чуть выше, пожалуйста!"
             ],
             "ar": [
-              "الشارع. ما أكبره وما أشدّ سطوعه.",
-              "ابقي حيث نراكِ.",
-              "أرى المعطف. إنه معلّق على السياج.",
-              "هل هو الكحلي؟ هل ينقصه زرّ؟",
-              "نعم. هناك عروة فارغة. هناك تمامًا.",
-              "إذن تسلّقي. بوينغ. سأشجّعكِ.",
-              "تسلّقي ببطء أيتها الزرّة الصغيرة. خطوة صغيرة في كل مرة.",
-              "أحاول. إنه ثقيل جدًا عليّ وحدي.",
-              "أكاد ألمسها."
+              "الشارع كبير جدًا ومضيء جدًا. لم أصل إلى هنا من قبل أبدًا.",
+              "ابقي قريبة، أيتها الزرّ الصغيرة. الشارع ليس لطيفًا.",
+              "أرى المعطف! إنه معلّق على السياج، هناك تمامًا!",
+              "هل هو الكحلي؟ انظري جيدًا، هل ينقصه زرّ؟",
+              "إذن تسلّقي يا صغيرتي! بوينغ! سأشجّعكِ طوال الطريق!",
+              "إنه عالٍ جدًا وأنا صغيرة جدًا. لكنني سأحاول.",
+              "اذهبي ببطء. خطوة صغيرة في كل مرة، ولا تنظري إلى الأسفل أبدًا.",
+              "إذن سنساعدكِ. يا نابض، أعطِها قفزة قوية!",
+              "أشعر أنه يرفعني. تمسّكوا جيدًا، ها أنا ذا!",
+              "أكاد ألمسه. ارتفاعًا قليلًا فقط، من فضلكم!"
             ],
             "hi": [
-              "सड़क। यह कितनी बड़ी और कितनी चमकीली है।",
-              "वहीं रहना जहाँ हम तुम्हें देख सकें।",
-              "मुझे कोट दिख रहा है। वह बाड़ पर टँगा है।",
-              "क्या वह गहरे नीले रंग का है? क्या उसका एक बटन गायब है?",
-              "हाँ। एक खाली काज है। ठीक वहाँ।",
-              "तो चढ़ो। बोइंग। मैं तुम्हारा हौसला बढ़ाऊँगी।",
-              "धीरे चढ़ो, नन्ही बटन। एक-एक छोटा क़दम।",
-              "मैं कोशिश कर रही हूँ। अकेले मेरे लिए यह बहुत भारी है।",
-              "मैं इसे लगभग छू सकती हूँ।"
+              "सड़क कितनी बड़ी और कितनी चमकीली है। मैं कभी इतनी दूर नहीं आई।",
+              "पास रहना, नन्हे बटन। सड़क दयालु नहीं है।",
+              "मुझे कोट दिख रहा है! वह बाड़ पर लटका है, बिल्कुल वहाँ!",
+              "क्या वह गहरे नीले रंग वाला है? ध्यान से देखो, कोई बटन गायब है?",
+              "तो चढ़ो, नन्ही! बोइंग! मैं पूरे रास्ते तुम्हारा हौसला बढ़ाऊँगी!",
+              "यह बहुत ऊँचा है, और मैं बहुत छोटी हूँ। पर मैं कोशिश करूँगी।",
+              "धीरे जाना। एक बार में एक छोटा कदम, और कभी नीचे मत देखना।",
+              "तो हम तुम्हारी मदद करेंगे। स्प्रिंग, इसे ज़ोर की उछाल दो!",
+              "मुझे लग रहा है कि यह मुझे ऊपर उठा रही है। कसकर पकड़ो, मैं चली!",
+              "मैं लगभग छू पा रही हूँ। बस थोड़ा और ऊपर, प्लीज़!"
             ],
             "ja": [
-              "通りだ。とても広くて、とても明るい。",
-              "私たちから見える所にいてね。",
-              "コートが見える。柵に掛かっているわ。",
-              "紺色のやつかい？ボタンが一つ足りないのかい？",
-              "そうよ。空っぽのボタン穴があるの。すぐそこ。",
-              "じゃあ登って。ボヨン。応援するわ。",
-              "ゆっくり登るんだ、小さなボタンさん。一歩ずつね。",
-              "やってるわ。私一人じゃ重すぎるの。",
-              "もう少しで触れそう。"
+              "通りはとても広くて、とても明るい。こんなに遠くまで来たのは初めて。",
+              "近くにいてね、小さなボタン。通りは優しくないよ。",
+              "コートが見える！あそこの柵に掛かってる！",
+              "紺色のやつかい？よく見て、ボタンが一つ足りないかい？",
+              "じゃあ登って、ちびちゃん！ボヨーン！ずっと応援するわ！",
+              "とても高くて、私はとても小さい。でも、やってみる。",
+              "ゆっくり行くんだ。小さな一歩ずつ、決して下を見ないで。",
+              "じゃあ私たちが手伝おう。バネ、思いきり弾ませてやってくれ！",
+              "持ち上がるのを感じる。しっかりつかまって、行くよ！",
+              "もう少しで触れそう。あとちょっとだけ上へ、お願い！"
             ],
             "ko": [
-              "거리야. 정말 넓고 정말 환해.",
-              "우리 눈에 보이는 곳에 있어.",
-              "코트가 보여. 울타리에 걸려 있어.",
-              "남색 코트야? 단추가 하나 없어?",
-              "맞아. 빈 단춧구멍이 있어. 바로 저기.",
-              "그럼 올라가. 보잉. 내가 응원할게.",
-              "천천히 올라가, 꼬마 단추야. 한 걸음씩 작게.",
-              "하고 있어. 나 혼자서는 너무 무거워.",
-              "거의 만질 수 있어."
+              "거리가 정말 넓고 정말 환해. 이렇게 멀리 온 건 처음이야.",
+              "가까이 있어, 작은 단추야. 거리는 친절하지 않아.",
+              "코트가 보여! 저기 울타리에 걸려 있어!",
+              "남색 코트야? 잘 봐, 단추가 하나 없어?",
+              "그럼 올라가, 꼬마야! 보잉! 끝까지 응원할게!",
+              "너무 높고 나는 너무 작아. 그래도 해볼게.",
+              "천천히 가. 한 번에 작은 한 걸음씩, 절대 아래를 보지 마.",
+              "그럼 우리가 도와줄게. 스프링, 세게 튕겨 줘!",
+              "나를 들어 올리는 게 느껴져. 꽉 잡아, 간다!",
+              "거의 닿을 것 같아. 조금만 더 위로, 제발!"
             ],
             "zh": [
-              "街道。好大，好亮。",
-              "待在我们看得见的地方。",
-              "我看见那件外套了。它挂在栅栏上。",
-              "是那件藏青色的吗？少了一颗纽扣吗？",
-              "是的。有一个空的扣眼。就在那儿。",
-              "那就爬吧。嘣。我会给你加油。",
-              "慢慢爬，小纽扣。一次迈一小步。",
-              "我在努力。我一个人拉不动，太重了。",
-              "我差一点就碰到它了。"
+              "街道好大，好亮。我从没来过这么远的地方。",
+              "靠近点，小纽扣。街上可不友好。",
+              "我看见外套了！它就挂在那边的栅栏上！",
+              "是那件藏青色的吗？仔细看，是不是少了一颗纽扣？",
+              "那就爬上去吧，小家伙！嘣！我会一路为你加油！",
+              "它好高，我好小。不过我会试试。",
+              "慢慢走。一次迈一小步，千万别往下看。",
+              "那我们来帮你。弹簧，给她一个有力的弹跳！",
+              "我感觉它在托着我。抓紧了，我出发啦！",
+              "我快碰到了。再高一点点，拜托！"
             ],
             "id": [
-              "Jalanan. Besar sekali dan terang sekali.",
-              "Tetaplah di tempat yang bisa kami lihat.",
-              "Aku melihat mantelnya. Tergantung di pagar.",
-              "Yang biru tua itu? Ada kancing yang hilang?",
-              "Ya. Ada lubang kancing yang kosong. Tepat di sana.",
-              "Kalau begitu panjatlah. Boing. Aku akan menyemangatimu.",
-              "Panjat pelan-pelan, kancing kecil. Satu langkah kecil setiap kali.",
-              "Aku sedang berusaha. Terlalu berat untukku sendirian.",
-              "Aku hampir bisa menyentuhnya."
+              "Jalanan ini besar sekali dan terang sekali. Aku belum pernah sejauh ini.",
+              "Tetaplah dekat, kancing kecil. Jalanan tidak ramah.",
+              "Aku melihat mantelnya! Tergantung di pagar, tepat di sana!",
+              "Yang biru tua itu? Lihat baik-baik, ada kancing yang hilang?",
+              "Kalau begitu panjatlah, si kecil! Boing! Aku akan menyemangatimu sepanjang jalan!",
+              "Tinggi sekali, dan aku kecil sekali. Tapi aku akan mencoba.",
+              "Pelan-pelan saja. Satu langkah kecil setiap kali, dan jangan pernah melihat ke bawah.",
+              "Kalau begitu kami akan membantumu. Pegas, beri dia pantulan yang kuat!",
+              "Aku merasa terangkat. Pegangan yang erat, aku berangkat!",
+              "Aku hampir bisa menyentuhnya. Sedikit lebih tinggi lagi, tolong!"
             ],
             "vi": [
-              "Con đường. Rộng quá, sáng quá.",
-              "Hãy ở chỗ bọn tôi nhìn thấy được.",
-              "Tớ thấy cái áo khoác rồi. Nó treo trên hàng rào.",
-              "Có phải cái màu xanh navy không? Có thiếu một chiếc cúc không?",
-              "Đúng rồi. Có một lỗ cúc trống. Ngay đằng kia.",
-              "Vậy thì leo đi. Boing. Tôi sẽ cổ vũ cậu.",
-              "Leo chậm thôi, cúc áo bé nhỏ. Mỗi lần một bước nhỏ.",
-              "Tớ đang cố. Một mình tớ thì nặng quá.",
-              "Tớ gần chạm tới rồi."
+              "Con đường rộng quá và sáng quá. Tớ chưa từng đi xa thế này.",
+              "Ở gần bọn tớ nhé, nút nhỏ. Con đường không tử tế đâu.",
+              "Tớ thấy cái áo khoác rồi! Nó treo trên hàng rào, ngay đằng kia!",
+              "Có phải cái màu xanh navy không? Nhìn kỹ xem, có thiếu cúc không?",
+              "Vậy thì leo lên đi, bé con! Boing! Tớ sẽ cổ vũ bạn suốt chặng đường!",
+              "Cao quá, mà tớ thì bé xíu. Nhưng tớ sẽ thử.",
+              "Đi từ từ thôi. Mỗi lần một bước nhỏ, và đừng bao giờ nhìn xuống.",
+              "Vậy bọn tớ sẽ giúp bạn. Lò xo, nảy cho cô ấy một cú thật mạnh nhé!",
+              "Tớ thấy nó nâng tớ lên. Giữ chặt nhé, tớ đi đây!",
+              "Tớ gần chạm được rồi. Cao thêm một chút nữa thôi, làm ơn!"
             ],
             "bn": [
-              "রাস্তা। কত বড়, আর কত উজ্জ্বল।",
-              "আমরা যেখানে দেখতে পাই সেখানেই থেকো।",
-              "আমি কোটটা দেখতে পাচ্ছি। ওটা বেড়ায় ঝুলছে।",
-              "ওটা কি নেভি রঙের? একটা বোতাম কি নেই?",
-              "হ্যাঁ। একটা খালি বোতামঘর আছে। ঠিক ওখানে।",
-              "তাহলে ওঠো। বয়িং। আমি তোমাকে উৎসাহ দেব।",
-              "ধীরে ওঠো, ছোট্ট বোতাম। একবারে এক ছোট পদক্ষেপ।",
-              "চেষ্টা করছি। একা আমার জন্য এটা খুব ভারী।",
-              "আমি প্রায় ছুঁতে পারছি।"
+              "রাস্তাটা কত বড় আর কত উজ্জ্বল। আমি কখনও এত দূরে আসিনি।",
+              "কাছে থেকো, ছোট্ট বোতাম। রাস্তা দয়ালু নয়।",
+              "আমি কোটটা দেখতে পাচ্ছি! ওটা বেড়ার ওপর ঝুলছে, ঠিক ওখানে!",
+              "ওটা কি নেভি রঙের? ভালো করে দেখো, কোনো বোতাম কি নেই?",
+              "তাহলে ওঠো, ছোট্টটি! বোয়িং! আমি পুরো পথ তোমাকে উৎসাহ দেব!",
+              "এটা খুব উঁচু, আর আমি খুব ছোট। তবু আমি চেষ্টা করব।",
+              "ধীরে যাও। একবারে একটা ছোট পা, আর কখনও নিচে তাকিয়ো না।",
+              "তাহলে আমরা তোমাকে সাহায্য করব। স্প্রিং, ওকে জোরে একটা লাফ দাও!",
+              "আমি টের পাচ্ছি এটা আমাকে তুলছে। শক্ত করে ধরো, আমি চললাম!",
+              "আমি প্রায় ছুঁতে পারছি। আর একটু ওপরে, প্লিজ!"
             ],
             "ur": [
-              "سڑک۔ کتنی بڑی اور کتنی روشن ہے۔",
-              "وہیں رہنا جہاں ہم تمہیں دیکھ سکیں۔",
-              "مجھے کوٹ نظر آ رہا ہے۔ وہ باڑ پر لٹکا ہے۔",
-              "کیا وہ گہرے نیلے رنگ کا ہے؟ کیا اس کا ایک بٹن غائب ہے؟",
-              "ہاں۔ ایک خالی کاج ہے۔ بالکل وہاں۔",
-              "تو چڑھو۔ بوئنگ۔ میں تمہاری حوصلہ افزائی کروں گی۔",
-              "آہستہ چڑھو، ننھے بٹن۔ ایک وقت میں ایک چھوٹا قدم۔",
-              "میں کوشش کر رہی ہوں۔ اکیلی کے لیے یہ بہت بھاری ہے۔",
-              "میں اسے تقریباً چھو سکتی ہوں۔"
+              "سڑک کتنی بڑی اور کتنی روشن ہے۔ میں کبھی اتنی دور نہیں آئی۔",
+              "قریب رہنا، ننھے بٹن۔ سڑک مہربان نہیں ہے۔",
+              "مجھے کوٹ نظر آ رہا ہے! وہ باڑ پر لٹکا ہے، بالکل وہاں!",
+              "کیا وہ گہرے نیلے رنگ کا ہے؟ غور سے دیکھو، کوئی بٹن غائب ہے؟",
+              "تو چڑھو، ننھی! بوئنگ! میں پورے راستے تمہاری حوصلہ افزائی کروں گی!",
+              "یہ بہت اونچا ہے اور میں بہت چھوٹی ہوں۔ مگر میں کوشش کروں گی۔",
+              "آہستہ جانا۔ ایک وقت میں ایک چھوٹا قدم، اور کبھی نیچے مت دیکھنا۔",
+              "تو ہم تمہاری مدد کریں گے۔ سپرنگ، اسے زور کی اچھال دو!",
+              "مجھے محسوس ہو رہا ہے کہ یہ مجھے اوپر اٹھا رہی ہے۔ مضبوطی سے پکڑو، میں چلی!",
+              "میں تقریباً چھو سکتی ہوں۔ بس تھوڑا اور اوپر، پلیز!"
             ],
             "ta": [
-              "தெரு. எவ்வளவு பெரியது, எவ்வளவு பிரகாசமானது.",
-              "நாங்கள் பார்க்கக்கூடிய இடத்திலேயே இரு.",
-              "நான் கோட்டைப் பார்க்கிறேன். அது வேலியில் தொங்குகிறது.",
-              "அது கடல்நீலமானதா? ஒரு பொத்தான் காணவில்லையா?",
-              "ஆமாம். ஒரு காலியான பொத்தான் துளை இருக்கிறது. அங்கேதான்.",
-              "அப்படியானால் ஏறு. பாயிங். நான் உன்னை உற்சாகப்படுத்துவேன்.",
-              "மெதுவாக ஏறு, குட்டிப் பொத்தானே. ஒரு நேரத்தில் ஒரு சிறு அடி.",
-              "முயற்சிக்கிறேன். தனியாக எனக்கு இது மிகவும் கனமாக இருக்கிறது.",
-              "கிட்டத்தட்ட தொட்டுவிடுவேன்."
+              "தெரு எவ்வளவு பெரியது, எவ்வளவு பிரகாசமானது. நான் இவ்வளவு தூரம் வந்ததே இல்லை.",
+              "அருகிலேயே இரு, குட்டி பொத்தானே. தெரு இரக்கமற்றது.",
+              "கோட் தெரிகிறது! அது வேலியில் தொங்குகிறது, அங்கேயே!",
+              "அது கடற்படை நீல நிறமா? நன்றாகப் பார், ஒரு பொத்தான் காணவில்லையா?",
+              "அப்படியானால் ஏறு, குட்டி! போயிங்! வழி முழுவதும் உன்னை ஊக்குவிப்பேன்!",
+              "இது மிக உயரம், நானோ மிகச் சிறியவள். ஆனாலும் முயற்சி செய்வேன்.",
+              "மெதுவாகப் போ. ஒரு நேரத்தில் ஒரு சிறிய அடி, கீழே பார்க்காதே.",
+              "அப்படியானால் நாங்கள் உதவுவோம். ஸ்பிரிங், அவளுக்கு ஒரு பலமான துள்ளல் கொடு!",
+              "இது என்னைத் தூக்குவதை உணர்கிறேன். இறுக்கமாகப் பிடித்துக்கொள்ளுங்கள், நான் போகிறேன்!",
+              "கிட்டத்தட்ட தொட்டுவிடுவேன். இன்னும் கொஞ்சம் மேலே, தயவுசெய்து!"
             ],
             "te": [
-              "వీధి. ఎంత పెద్దదో, ఎంత వెలుగుగా ఉందో.",
-              "మేము చూడగలిగే చోటే ఉండు.",
-              "నాకు కోటు కనిపిస్తోంది. అది కంచెకు వేలాడుతోంది.",
-              "అది నేవీ రంగుదేనా? ఒక బటన్ లేదా?",
-              "అవును. ఒక ఖాళీ బటన్ రంధ్రం ఉంది. అక్కడే.",
-              "అయితే ఎక్కు. బోయింగ్. నేను నిన్ను ప్రోత్సహిస్తాను.",
-              "నెమ్మదిగా ఎక్కు, చిన్న బటన్. ఒక్కో చిన్న అడుగు.",
-              "ప్రయత్నిస్తున్నాను. ఒంటరిగా నాకు ఇది చాలా బరువు.",
-              "దాదాపు తాకగలను."
+              "వీధి ఎంత పెద్దదో, ఎంత వెలుగుగా ఉందో. నేను ఎప్పుడూ ఇంత దూరం రాలేదు.",
+              "దగ్గరగా ఉండు, చిన్న బటన్. వీధి దయగలది కాదు.",
+              "కోటు కనిపిస్తోంది! అది కంచె మీద వేలాడుతోంది, అక్కడే!",
+              "అది నేవీ రంగుదేనా? బాగా చూడు, ఒక బటన్ లేదా?",
+              "అయితే ఎక్కు, చిన్నారీ! బోయింగ్! దారి మొత్తం నిన్ను ప్రోత్సహిస్తాను!",
+              "ఇది చాలా ఎత్తు, నేను చాలా చిన్నదాన్ని. అయినా ప్రయత్నిస్తాను.",
+              "నెమ్మదిగా వెళ్ళు. ఒక్కో చిన్న అడుగు, ఎప్పుడూ కిందకి చూడకు.",
+              "అయితే మేము నీకు సాయం చేస్తాం. స్ప్రింగ్, ఆమెకు గట్టి ఎగురు ఇవ్వు!",
+              "ఇది నన్ను పైకి లేపుతున్నట్లు అనిపిస్తోంది. గట్టిగా పట్టుకోండి, నేను వెళ్తున్నాను!",
+              "దాదాపు తాకగలను. ఇంకొంచెం పైకి, దయచేసి!"
             ],
             "mr": [
-              "रस्ता. किती मोठा आणि किती लख्ख आहे.",
-              "आम्हाला दिसेल अशा ठिकाणीच राहा.",
-              "मला कोट दिसतो आहे. तो कुंपणावर टांगलेला आहे.",
-              "तो गडद निळा आहे का? एक बटण गायब आहे का?",
-              "हो. एक रिकामे काज आहे. अगदी तिथे.",
-              "मग चढ. बोईंग. मी तुला प्रोत्साहन देईन.",
-              "हळू चढ, छोट्या बटणा. एकेक छोटे पाऊल.",
-              "मी प्रयत्न करते आहे. एकटीला हे खूप जड आहे.",
-              "मी जवळजवळ त्याला स्पर्श करू शकते."
+              "रस्ता किती मोठा आणि किती लख्ख आहे. मी इतक्या दूर कधीच आले नव्हते.",
+              "जवळ राहा, छोट्या बटणा. रस्ता दयाळू नाही.",
+              "मला कोट दिसतोय! तो कुंपणावर लटकतोय, अगदी तिथे!",
+              "तो गडद निळ्या रंगाचा आहे का? नीट बघ, एखादं बटण गायब आहे का?",
+              "मग चढ, छोटुले! बोईंग! मी वाटेत सारखं तुला प्रोत्साहन देईन!",
+              "हे खूप उंच आहे आणि मी खूप लहान आहे. पण मी प्रयत्न करीन.",
+              "हळू जा. एका वेळी एक छोटं पाऊल, आणि कधीही खाली बघू नकोस.",
+              "मग आम्ही तुला मदत करू. स्प्रिंग, हिला जोरदार उडी दे!",
+              "मला जाणवतंय की ते मला वर उचलतंय. घट्ट धरा, मी निघाले!",
+              "मी जवळजवळ स्पर्श करू शकते. अजून थोडं वर, कृपया!"
             ]
           }
         }

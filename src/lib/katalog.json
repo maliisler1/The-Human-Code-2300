@@ -72,7 +72,8 @@
         "sok",
         "remo",
         "kiko",
-        "nudl"
+        "nudl",
+        "chicken-gang"
       ],
       "loc": {
         "de": "Zuhause",
@@ -16282,6 +16283,33 @@
         "mr": "फ्रिजच्या मागे विसरलेलं लिंबू.",
         "te": "ఫ్రిజ్ వెనుక మరచిపోయిన నిమ్మకాయ.",
         "ta": "ஃப்ரிட்ஜின் பின்புறம் மறக்கப்பட்ட எலுமிச்சை."
+      }
+    },
+    {
+      "key": "chicken-gang",
+      "name": "The Chicken Gang",
+      "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Sözsüz, 1 dakikalık komik bölümler; her dilde anlaşılır.",
+      "en": "A gang of street chickens guards the cat food bowl from every newcomer. Wordless one-minute slapstick, funny in any language.",
+      "episodes": 1,
+      "loc": {
+        "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
+        "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
+        "es": "Una banda de gallinas callejeras defiende el plato de comida de los gatos de cada recién llegado. Episodios cómicos sin palabras de un minuto, divertidos en cualquier idioma.",
+        "pt": "Um bando de galinhas de rua defende a tigela de comida dos gatos de todo recém-chegado. Episódios cômicos sem palavras de um minuto, engraçados em qualquer idioma.",
+        "it": "Una banda di galline di quartiere difende la ciotola dei gatti da ogni nuovo arrivato. Episodi comici senza parole di un minuto, divertenti in ogni lingua.",
+        "ru": "Банда уличных кур защищает кошачью миску от каждого чужака. Минутные комичные серии без слов, смешные на любом языке.",
+        "ar": "عصابة دجاج الشارع تحرس وعاء طعام القطط من كل غريب يصل. حلقات كوميدية صامتة مدتها دقيقة، مضحكة بأي لغة.",
+        "hi": "गली की मुर्गियों का गिरोह बिल्लियों के खाने का कटोरा हर नए आने वाले से बचाता है। बिना शब्दों के एक मिनट के मज़ेदार एपिसोड, हर भाषा में हँसाने वाले।",
+        "zh": "一群街头母鸡守护着猫粮碗，不让任何新来的家伙靠近。一分钟的无台词搞笑短剧，哪种语言都看得懂。",
+        "ja": "街のニワトリ軍団が、やってくる新入りからネコのごはん皿を守ります。セリフなしの1分ドタバタコメディ、どの言語でも楽しめます。",
+        "ko": "동네 닭 무리가 새로 오는 모든 상대에게서 고양이 밥그릇을 지킵니다. 대사 없는 1분짜리 슬랩스틱 코미디, 어느 언어로든 웃을 수 있어요.",
+        "id": "Geng ayam jalanan menjaga mangkuk makanan kucing dari setiap pendatang baru. Episode komedi satu menit tanpa dialog, lucu dalam bahasa apa pun.",
+        "vi": "Một băng gà đường phố bảo vệ bát thức ăn của mèo khỏi mọi kẻ lạ. Các tập hài một phút không lời, cười được bằng mọi ngôn ngữ.",
+        "bn": "রাস্তার মুরগির একটি দল প্রতিটি নতুন আগন্তুকের হাত থেকে বিড়ালের খাবারের বাটি পাহারা দেয়। কথাহীন এক মিনিটের মজার পর্ব, যেকোনো ভাষায় হাসির।",
+        "ur": "گلی کی مرغیوں کا ایک گروہ ہر نئے آنے والے سے بلیوں کے کھانے کا برتن بچاتا ہے۔ بغیر الفاظ کے ایک منٹ کی مزاحیہ اقساط، ہر زبان میں ہنسانے والی۔",
+        "mr": "गल्लीतल्या कोंबड्यांची टोळी प्रत्येक नवख्यापासून मांजरांच्या खाण्याच्या वाटीचं रक्षण करते. शब्दांशिवाय एक मिनिटाचे गमतीदार भाग, कोणत्याही भाषेत हसवणारे.",
+        "te": "వీధి కోళ్ల ముఠా ప్రతి కొత్తగా వచ్చినవాడి నుంచి పిల్లుల భోజనం గిన్నెను కాపాడుతుంది. మాటలు లేని ఒక నిమిషం హాస్య ఎపిసోడ్లు, ఏ భాషలోనైనా నవ్వించేవి.",
+        "ta": "தெருக் கோழிகளின் கும்பல் புதிதாக வரும் ஒவ்வொருவரிடமிருந்தும் பூனைகளின் உணவுக் கிண்ணத்தைக் காக்கிறது. வார்த்தைகள் இல்லாத ஒரு நிமிட நகைச்சுவை அத்தியாயங்கள், எந்த மொழியிலும் சிரிக்க வைக்கும்."
       }
     }
   ]

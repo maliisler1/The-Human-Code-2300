@@ -61,6 +61,7 @@
       "tr": "Ev halleri",
       "en": "Home life",
       "members": [
+        "chicken-gang",
         "pim",
         "mia",
         "abram-hikayesi",
@@ -72,8 +73,7 @@
         "sok",
         "remo",
         "kiko",
-        "nudl",
-        "chicken-gang"
+        "nudl"
       ],
       "loc": {
         "de": "Zuhause",
@@ -195,6 +195,345 @@
     }
   ],
   "characters": [
+    {
+      "key": "chicken-gang",
+      "name": "The Chicken Gang",
+      "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Anlatıcılı, 20 dilde altyazılı, 1 dakikalık komik bölümler.",
+      "en": "A gang of street chickens guards the cat food bowl from every newcomer. Narrated one-minute slapstick episodes in English with 20-language subtitles.",
+      "episodes": 1,
+      "loc": {
+        "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
+        "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
+        "es": "Una banda de gallinas callejeras defiende el plato de comida de los gatos de cada recién llegado. Episodios cómicos sin palabras de un minuto, divertidos en cualquier idioma.",
+        "pt": "Um bando de galinhas de rua defende a tigela de comida dos gatos de todo recém-chegado. Episódios cômicos sem palavras de um minuto, engraçados em qualquer idioma.",
+        "it": "Una banda di galline di quartiere difende la ciotola dei gatti da ogni nuovo arrivato. Episodi comici senza parole di un minuto, divertenti in ogni lingua.",
+        "ru": "Банда уличных кур защищает кошачью миску от каждого чужака. Минутные комичные серии без слов, смешные на любом языке.",
+        "ar": "عصابة دجاج الشارع تحرس وعاء طعام القطط من كل غريب يصل. حلقات كوميدية صامتة مدتها دقيقة، مضحكة بأي لغة.",
+        "hi": "गली की मुर्गियों का गिरोह बिल्लियों के खाने का कटोरा हर नए आने वाले से बचाता है। बिना शब्दों के एक मिनट के मज़ेदार एपिसोड, हर भाषा में हँसाने वाले।",
+        "zh": "一群街头母鸡守护着猫粮碗，不让任何新来的家伙靠近。一分钟的无台词搞笑短剧，哪种语言都看得懂。",
+        "ja": "街のニワトリ軍団が、やってくる新入りからネコのごはん皿を守ります。セリフなしの1分ドタバタコメディ、どの言語でも楽しめます。",
+        "ko": "동네 닭 무리가 새로 오는 모든 상대에게서 고양이 밥그릇을 지킵니다. 대사 없는 1분짜리 슬랩스틱 코미디, 어느 언어로든 웃을 수 있어요.",
+        "id": "Geng ayam jalanan menjaga mangkuk makanan kucing dari setiap pendatang baru. Episode komedi satu menit tanpa dialog, lucu dalam bahasa apa pun.",
+        "vi": "Một băng gà đường phố bảo vệ bát thức ăn của mèo khỏi mọi kẻ lạ. Các tập hài một phút không lời, cười được bằng mọi ngôn ngữ.",
+        "bn": "রাস্তার মুরগির একটি দল প্রতিটি নতুন আগন্তুকের হাত থেকে বিড়ালের খাবারের বাটি পাহারা দেয়। কথাহীন এক মিনিটের মজার পর্ব, যেকোনো ভাষায় হাসির।",
+        "ur": "گلی کی مرغیوں کا ایک گروہ ہر نئے آنے والے سے بلیوں کے کھانے کا برتن بچاتا ہے۔ بغیر الفاظ کے ایک منٹ کی مزاحیہ اقساط، ہر زبان میں ہنسانے والی۔",
+        "mr": "गल्लीतल्या कोंबड्यांची टोळी प्रत्येक नवख्यापासून मांजरांच्या खाण्याच्या वाटीचं रक्षण करते. शब्दांशिवाय एक मिनिटाचे गमतीदार भाग, कोणत्याही भाषेत हसवणारे.",
+        "te": "వీధి కోళ్ల ముఠా ప్రతి కొత్తగా వచ్చినవాడి నుంచి పిల్లుల భోజనం గిన్నెను కాపాడుతుంది. మాటలు లేని ఒక నిమిషం హాస్య ఎపిసోడ్లు, ఏ భాషలోనైనా నవ్వించేవి.",
+        "ta": "தெருக் கோழிகளின் கும்பல் புதிதாக வரும் ஒவ்வொருவரிடமிருந்தும் பூனைகளின் உணவுக் கிண்ணத்தைக் காக்கிறது. வார்த்தைகள் இல்லாத ஒரு நிமிட நகைச்சுவை அத்தியாயங்கள், எந்த மொழியிலும் சிரிக்க வைக்கும்."
+      },
+      "subs": {
+        "1": {
+          "cues": [
+            [
+              0.35,
+              3.35
+            ],
+            [
+              5.47,
+              7.89
+            ],
+            [
+              10.6,
+              14.17
+            ],
+            [
+              15.72,
+              18.56
+            ],
+            [
+              20.84,
+              23.87
+            ],
+            [
+              25.96,
+              28.53
+            ],
+            [
+              31.09,
+              33.47
+            ],
+            [
+              36.21,
+              39.18
+            ],
+            [
+              41.33,
+              44.41
+            ],
+            [
+              46.46,
+              48.89
+            ],
+            [
+              51.58,
+              54.55
+            ]
+          ],
+          "text": {
+            "en": [
+              "Every morning, Boss the rooster guards the cat food bowl.",
+              "His little friend Peep helps herself to a snack.",
+              "But today, a hungry orange cat named Tubby wanders in.",
+              "Tubby tiptoes closer, hoping nobody notices.",
+              "Oh, they noticed. Boss and Peep puff up their feathers.",
+              "Tubby grabs the bowl and runs for his life!",
+              "But Peep is faster, and she is not happy.",
+              "Splash! Tubby slides right into a muddy puddle.",
+              "Boss lifts the bowl high and crows in victory.",
+              "Nothing tastes better than a well defended lunch.",
+              "Tubby walks away, and the Chicken Gang waves goodbye."
+            ],
+            "tr": [
+              "Her sabah horoz Boss, kedi maması kabını bekler.",
+              "Küçük arkadaşı Peep de kendine bir atıştırmalık alır.",
+              "Ama bugün Tubby adında aç, turuncu bir kedi çıkagelir.",
+              "Tubby kimse fark etmesin diye parmak ucuna basarak yaklaşır.",
+              "Ama fark ettiler. Boss ve Peep tüylerini kabartır.",
+              "Tubby kabı kapıp canını kurtarmak için kaçar!",
+              "Ama Peep daha hızlı ve hiç de memnun değil.",
+              "Şlop! Tubby tam çamurlu bir su birikintisine kayar.",
+              "Boss kabı yukarı kaldırıp zaferle öter.",
+              "İyi korunmuş bir öğle yemeğinden güzeli yoktur.",
+              "Tubby yürüyüp gider, Tavuk Çetesi el sallar."
+            ],
+            "es": [
+              "Cada mañana, el gallo Boss vigila el plato de comida de los gatos.",
+              "Su pequeña amiga Peep se sirve un bocadillo.",
+              "Pero hoy aparece un gato naranja y hambriento llamado Tubby.",
+              "Tubby se acerca de puntillas, esperando que nadie lo note.",
+              "Pues lo notaron. Boss y Peep esponjan sus plumas.",
+              "¡Tubby agarra el plato y corre por su vida!",
+              "Pero Peep es más rápida, y no está nada contenta.",
+              "¡Splash! Tubby resbala directo a un charco de barro.",
+              "Boss levanta el plato bien alto y canta victoria.",
+              "Nada sabe mejor que un almuerzo bien defendido.",
+              "Tubby se aleja, y la Pandilla de Gallinas se despide."
+            ],
+            "fr": [
+              "Chaque matin, le coq Boss garde la gamelle des chats.",
+              "Sa petite amie Peep se sert un petit en-cas.",
+              "Mais aujourd'hui, un chat orange affamé nommé Tubby arrive.",
+              "Tubby s'approche sur la pointe des pattes en espérant passer inaperçu.",
+              "Raté. Boss et Peep gonflent leurs plumes.",
+              "Tubby attrape la gamelle et s'enfuit à toutes pattes !",
+              "Mais Peep est plus rapide, et elle n'est pas contente.",
+              "Plouf ! Tubby glisse droit dans une flaque de boue.",
+              "Boss lève la gamelle bien haut et chante victoire.",
+              "Rien n'a meilleur goût qu'un déjeuner bien défendu.",
+              "Tubby s'éloigne, et la Bande de Poules lui fait signe d'adieu."
+            ],
+            "de": [
+              "Jeden Morgen bewacht der Hahn Boss den Katzenfutternapf.",
+              "Seine kleine Freundin Peep gönnt sich einen Happen.",
+              "Doch heute taucht ein hungriger orangefarbener Kater namens Tubby auf.",
+              "Tubby schleicht auf Zehenspitzen näher und hofft, dass es keiner merkt.",
+              "Oh, sie haben es gemerkt. Boss und Peep plustern ihre Federn auf.",
+              "Tubby schnappt sich den Napf und rennt um sein Leben!",
+              "Aber Peep ist schneller, und sie ist gar nicht begeistert.",
+              "Platsch! Tubby rutscht mitten in eine Schlammpfütze.",
+              "Boss hebt den Napf hoch und kräht siegreich.",
+              "Nichts schmeckt besser als ein gut verteidigtes Mittagessen.",
+              "Tubby trottet davon, und die Hühnerbande winkt zum Abschied."
+            ],
+            "it": [
+              "Ogni mattina, il gallo Boss fa la guardia alla ciotola dei gatti.",
+              "La sua piccola amica Peep si concede uno spuntino.",
+              "Ma oggi arriva un gatto arancione affamato di nome Tubby.",
+              "Tubby si avvicina in punta di piedi sperando che nessuno lo noti.",
+              "Eh, se ne sono accorti. Boss e Peep gonfiano le piume.",
+              "Tubby afferra la ciotola e scappa a gambe levate!",
+              "Ma Peep è più veloce, e non è affatto contenta.",
+              "Splash! Tubby scivola dritto in una pozzanghera di fango.",
+              "Boss alza la ciotola in alto e canta vittoria.",
+              "Niente ha un sapore migliore di un pranzo ben difeso.",
+              "Tubby se ne va, e la Banda delle Galline lo saluta."
+            ],
+            "pt": [
+              "Toda manhã, o galo Boss vigia a tigela de comida dos gatos.",
+              "Sua amiguinha Peep se serve de um lanchinho.",
+              "Mas hoje chega um gato laranja e faminto chamado Tubby.",
+              "Tubby se aproxima na ponta dos pés, esperando que ninguém note.",
+              "Eles notaram. Boss e Peep eriçam as penas.",
+              "Tubby pega a tigela e foge para salvar a vida!",
+              "Mas Peep é mais rápida, e não está nada feliz.",
+              "Splash! Tubby escorrega direto numa poça de lama.",
+              "Boss levanta a tigela bem alto e canta vitória.",
+              "Nada tem gosto melhor que um almoço bem defendido.",
+              "Tubby vai embora, e a Gangue das Galinhas acena em despedida."
+            ],
+            "ru": [
+              "Каждое утро петух Boss охраняет кошачью миску.",
+              "Его маленькая подружка Peep берёт себе перекус.",
+              "Но сегодня появляется голодный рыжий кот по имени Tubby.",
+              "Tubby крадётся на цыпочках, надеясь, что никто не заметит.",
+              "О, они заметили. Boss и Peep распушили перья.",
+              "Tubby хватает миску и бежит изо всех сил!",
+              "Но Peep быстрее, и она очень недовольна.",
+              "Плюх! Tubby съезжает прямо в грязную лужу.",
+              "Boss поднимает миску высоко и победно кукарекает.",
+              "Нет ничего вкуснее хорошо защищённого обеда.",
+              "Tubby уходит, а Куриная банда машет ему на прощание."
+            ],
+            "ar": [
+              "كل صباح، يحرس الديك Boss وعاء طعام القطط.",
+              "وصديقته الصغيرة Peep تأخذ لنفسها وجبة خفيفة.",
+              "لكن اليوم يظهر قط برتقالي جائع اسمه Tubby.",
+              "يقترب Tubby على أطراف أصابعه على أمل ألا يلاحظه أحد.",
+              "لكنهم لاحظوا. Boss وPeep ينفشان ريشهما.",
+              "Tubby يخطف الوعاء ويركض لينجو بحياته!",
+              "لكن Peep أسرع، وهي غير سعيدة أبدًا.",
+              "طراخ! Tubby ينزلق مباشرة إلى بركة طين.",
+              "Boss يرفع الوعاء عاليًا ويصيح انتصارًا.",
+              "لا شيء ألذ من غداء تم الدفاع عنه جيدًا.",
+              "يبتعد Tubby، وعصابة الدجاج تلوّح له مودعة."
+            ],
+            "hi": [
+              "हर सुबह मुर्गा Boss बिल्लियों के खाने के कटोरे की रखवाली करता है।",
+              "उसकी नन्ही दोस्त Peep अपने लिए कुछ खाने को ले लेती है।",
+              "पर आज Tubby नाम का एक भूखा नारंगी बिल्ला आ पहुँचता है।",
+              "Tubby दबे पाँव पास आता है, इस उम्मीद में कि कोई न देखे।",
+              "पर उन्होंने देख लिया। Boss और Peep अपने पंख फुला लेते हैं।",
+              "Tubby कटोरा उठाकर जान बचाकर भागता है!",
+              "पर Peep ज़्यादा तेज़ है, और वह बिल्कुल खुश नहीं है।",
+              "छप! Tubby सीधे कीचड़ के गड्ढे में फिसल जाता है।",
+              "Boss कटोरा ऊँचा उठाकर जीत की बाँग देता है।",
+              "अच्छी तरह बचाए गए खाने से स्वादिष्ट कुछ नहीं।",
+              "Tubby चला जाता है, और मुर्गियों का गिरोह हाथ हिलाकर विदा करता है।"
+            ],
+            "ja": [
+              "毎朝、おんどりのBossがネコのごはん皿を見張っています。",
+              "小さな友だちのPeepは、こっそりおやつをつまみ食い。",
+              "でも今日は、おなかをすかせたオレンジ色のネコ、Tubbyがやって来ました。",
+              "Tubbyは、だれにも気づかれないようにそっと近づきます。",
+              "でも、ばれていました。BossとPeepは羽をふくらませます。",
+              "Tubbyは皿をつかんで、必死で逃げ出します!",
+              "でもPeepのほうが速くて、とってもおかんむりです。",
+              "ばしゃん!Tubbyはまっすぐ泥の水たまりへ。",
+              "Bossは皿を高く持ち上げて、勝利の雄叫びをあげます。",
+              "しっかり守ったお昼ごはんが、いちばんおいしい。",
+              "Tubbyは去っていき、ニワトリ軍団が手を振ってお見送り。"
+            ],
+            "ko": [
+              "매일 아침 수탉 Boss는 고양이 밥그릇을 지켜요.",
+              "꼬마 친구 Peep은 슬쩍 간식을 챙겨요.",
+              "그런데 오늘, 배고픈 주황색 고양이 Tubby가 나타났어요.",
+              "Tubby는 아무도 눈치채지 못하길 바라며 살금살금 다가가요.",
+              "하지만 다 들켰어요. Boss와 Peep이 깃털을 부풀려요.",
+              "Tubby는 밥그릇을 낚아채고 죽어라 달려요!",
+              "하지만 Peep이 더 빠르고, 아주 화가 났어요.",
+              "첨벙! Tubby가 진흙 웅덩이로 쭉 미끄러져요.",
+              "Boss는 밥그릇을 높이 들고 승리의 울음을 외쳐요.",
+              "잘 지켜낸 점심만큼 맛있는 건 없어요.",
+              "Tubby는 떠나고, 닭 무리는 손을 흔들며 배웅해요."
+            ],
+            "zh": [
+              "每天早上，公鸡Boss都守着猫粮碗。",
+              "它的小伙伴Peep偷偷吃点心。",
+              "可是今天，一只饥饿的橘猫Tubby晃了过来。",
+              "Tubby踮着脚尖靠近，希望没人发现。",
+              "哎呀，他们发现了。Boss和Peep把羽毛都炸了起来。",
+              "Tubby抓起碗，拼命逃跑！",
+              "可Peep跑得更快，而且她很生气。",
+              "啪嗒！Tubby一路滑进泥水坑里。",
+              "Boss把碗高高举起，得意地打鸣。",
+              "再没有比保卫成功的午餐更香的了。",
+              "Tubby走开了，鸡群向他挥手告别。"
+            ],
+            "id": [
+              "Setiap pagi, ayam jantan Boss menjaga mangkuk makanan kucing.",
+              "Temannya yang kecil, Peep, mengambil camilan untuk dirinya.",
+              "Tapi hari ini, seekor kucing oranye yang lapar bernama Tubby datang.",
+              "Tubby berjingkat mendekat, berharap tak ada yang melihat.",
+              "Ternyata mereka melihat. Boss dan Peep mengembangkan bulu.",
+              "Tubby menyambar mangkuk dan lari sekencang-kencangnya!",
+              "Tapi Peep lebih cepat, dan dia tidak senang.",
+              "Byur! Tubby tergelincir tepat ke genangan lumpur.",
+              "Boss mengangkat mangkuk tinggi-tinggi dan berkokok kemenangan.",
+              "Tak ada yang lebih enak daripada makan siang yang dijaga dengan baik.",
+              "Tubby pergi, dan Geng Ayam melambaikan tangan."
+            ],
+            "vi": [
+              "Mỗi sáng, gà trống Boss canh bát thức ăn của mèo.",
+              "Cô bạn nhỏ Peep lấy cho mình một món ăn vặt.",
+              "Nhưng hôm nay, một chú mèo cam đói bụng tên Tubby lang thang tới.",
+              "Tubby rón rén lại gần, mong không ai để ý.",
+              "Ôi, họ để ý rồi. Boss và Peep xù lông lên.",
+              "Tubby chộp lấy bát và chạy thục mạng!",
+              "Nhưng Peep nhanh hơn, và cô ấy không vui chút nào.",
+              "Tõm! Tubby trượt thẳng vào vũng bùn.",
+              "Boss nâng cao chiếc bát và gáy mừng chiến thắng.",
+              "Không gì ngon bằng bữa trưa được bảo vệ cẩn thận.",
+              "Tubby bỏ đi, và Băng Gà vẫy tay chào tạm biệt."
+            ],
+            "bn": [
+              "প্রতি সকালে মোরগ Boss বিড়ালের খাবারের বাটি পাহারা দেয়।",
+              "তার ছোট্ট বন্ধু Peep নিজের জন্য একটু নাশতা নেয়।",
+              "কিন্তু আজ Tubby নামের একটি ক্ষুধার্ত কমলা বিড়াল এসে হাজির।",
+              "Tubby পা টিপে টিপে কাছে আসে, কেউ যেন টের না পায়।",
+              "কিন্তু ওরা টের পেয়েছে। Boss আর Peep পালক ফুলিয়ে ফেলে।",
+              "Tubby বাটিটা তুলে প্রাণ নিয়ে দৌড় দেয়!",
+              "কিন্তু Peep আরও দ্রুত, আর সে মোটেও খুশি নয়।",
+              "ছপাৎ! Tubby সোজা কাদার গর্তে পিছলে পড়ে।",
+              "Boss বাটিটা উঁচুতে তুলে জয়ের ডাক দেয়।",
+              "ভালো করে পাহারা দেওয়া দুপুরের খাবারের চেয়ে মজার কিছু নেই।",
+              "Tubby চলে যায়, আর মুরগির দল হাত নেড়ে বিদায় জানায়।"
+            ],
+            "ur": [
+              "ہر صبح مرغا Boss بلیوں کے کھانے کے برتن کی رکھوالی کرتا ہے۔",
+              "اس کی ننھی دوست Peep اپنے لیے کچھ کھانے کو لے لیتی ہے۔",
+              "لیکن آج Tubby نام کا ایک بھوکا نارنجی بلا آ نکلتا ہے۔",
+              "Tubby دبے پاؤں قریب آتا ہے کہ کسی کو پتا نہ چلے۔",
+              "مگر انہوں نے دیکھ لیا۔ Boss اور Peep اپنے پر پھلا لیتے ہیں۔",
+              "Tubby برتن اٹھا کر جان بچا کر بھاگتا ہے!",
+              "مگر Peep زیادہ تیز ہے، اور وہ بالکل خوش نہیں۔",
+              "چھپاک! Tubby سیدھا کیچڑ کے گڑھے میں پھسل جاتا ہے۔",
+              "Boss برتن اونچا اٹھا کر فتح کی بانگ دیتا ہے۔",
+              "اچھی طرح بچائے گئے کھانے سے مزیدار کچھ نہیں۔",
+              "Tubby چلا جاتا ہے، اور مرغیوں کا گروہ ہاتھ ہلا کر الوداع کہتا ہے۔"
+            ],
+            "ta": [
+              "தினமும் காலை சேவல் Boss பூனை உணவுக் கிண்ணத்தைக் காவல் காக்கிறது.",
+              "அதன் சின்ன தோழி Peep தனக்கு ஒரு சிற்றுண்டி எடுத்துக்கொள்கிறாள்.",
+              "ஆனால் இன்று Tubby என்ற பசியுள்ள ஆரஞ்சு பூனை வந்து சேர்கிறது.",
+              "யாரும் கவனிக்கக் கூடாது என்று Tubby நுனிக்காலில் நெருங்குகிறது.",
+              "ஆனால் அவர்கள் கவனித்துவிட்டார்கள். Boss, Peep இருவரும் இறகுகளை விரிக்கிறார்கள்.",
+              "Tubby கிண்ணத்தைப் பிடுங்கிக்கொண்டு உயிர் தப்ப ஓடுகிறது!",
+              "ஆனால் Peep வேகமானவள், அவளுக்குக் கோபமும் வந்துவிட்டது.",
+              "தொப்! Tubby நேராக சேற்றுக் குட்டையில் வழுக்கி விழுகிறது.",
+              "Boss கிண்ணத்தை உயர்த்தி வெற்றியில் கூவுகிறது.",
+              "நன்றாகக் காத்த மதிய உணவை விடச் சுவையானது எதுவும் இல்லை.",
+              "Tubby நடந்து செல்கிறது, கோழிக் கும்பல் கை அசைத்து விடைகொடுக்கிறது."
+            ],
+            "te": [
+              "ప్రతి ఉదయం కోడిపుంజు Boss పిల్లుల భోజనం గిన్నెకు కాపలా కాస్తుంది.",
+              "దాని చిన్న స్నేహితురాలు Peep తనకో చిరుతిండి తీసుకుంటుంది.",
+              "కానీ ఈ రోజు Tubby అనే ఆకలిగొన్న నారింజ రంగు పిల్లి వచ్చేస్తుంది.",
+              "ఎవరూ గమనించకూడదని Tubby కాలి వేళ్లపై నడుస్తూ దగ్గరకు వస్తుంది.",
+              "కానీ వాళ్లు గమనించారు. Boss, Peep ఈకలు ఉబ్బించుకుంటాయి.",
+              "Tubby గిన్నె లాక్కుని ప్రాణం కోసం పరుగెత్తుతుంది!",
+              "కానీ Peep ఇంకా వేగంగా ఉంది, ఆమెకు అస్సలు సంతోషం లేదు.",
+              "ఛప్! Tubby నేరుగా బురద గుంటలోకి జారిపోతుంది.",
+              "Boss గిన్నెను ఎత్తి విజయ కూత కూస్తుంది.",
+              "బాగా కాపాడుకున్న మధ్యాహ్న భోజనం కంటే రుచి మరొకటి లేదు.",
+              "Tubby నడిచి వెళ్తుంది, కోళ్ల ముఠా చేతులు ఊపి వీడ్కోలు చెబుతుంది."
+            ],
+            "mr": [
+              "दररोज सकाळी कोंबडा Boss मांजरांच्या खाण्याच्या वाटीची राखण करतो.",
+              "त्याची छोटी मैत्रीण Peep स्वतःसाठी काहीतरी खायला घेते.",
+              "पण आज Tubby नावाचा एक भुकेला नारंगी बोका येतो.",
+              "कोणाला कळू नये म्हणून Tubby पायाच्या बोटांवर चालत जवळ येतो.",
+              "पण त्यांना कळलं. Boss आणि Peep पिसं फुलवतात.",
+              "Tubby वाटी उचलून जीव वाचवायला पळतो!",
+              "पण Peep जास्त वेगवान आहे, आणि ती अजिबात खूश नाही.",
+              "छप! Tubby थेट चिखलाच्या डबक्यात घसरतो.",
+              "Boss वाटी उंच धरून विजयाची बांग देतो.",
+              "नीट राखलेल्या दुपारच्या जेवणासारखं चविष्ट काही नाही.",
+              "Tubby निघून जातो, आणि कोंबड्यांची टोळी हात हलवून निरोप देते."
+            ]
+          }
+        }
+      }
+    },
     {
       "key": "pim",
       "name": "Pim the Lost Button",
@@ -16283,345 +16622,6 @@
         "mr": "फ्रिजच्या मागे विसरलेलं लिंबू.",
         "te": "ఫ్రిజ్ వెనుక మరచిపోయిన నిమ్మకాయ.",
         "ta": "ஃப்ரிட்ஜின் பின்புறம் மறக்கப்பட்ட எலுமிச்சை."
-      }
-    },
-    {
-      "key": "chicken-gang",
-      "name": "The Chicken Gang",
-      "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Anlatıcılı, 20 dilde altyazılı, 1 dakikalık komik bölümler.",
-      "en": "A gang of street chickens guards the cat food bowl from every newcomer. Narrated one-minute slapstick episodes in English with 20-language subtitles.",
-      "episodes": 1,
-      "loc": {
-        "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
-        "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
-        "es": "Una banda de gallinas callejeras defiende el plato de comida de los gatos de cada recién llegado. Episodios cómicos sin palabras de un minuto, divertidos en cualquier idioma.",
-        "pt": "Um bando de galinhas de rua defende a tigela de comida dos gatos de todo recém-chegado. Episódios cômicos sem palavras de um minuto, engraçados em qualquer idioma.",
-        "it": "Una banda di galline di quartiere difende la ciotola dei gatti da ogni nuovo arrivato. Episodi comici senza parole di un minuto, divertenti in ogni lingua.",
-        "ru": "Банда уличных кур защищает кошачью миску от каждого чужака. Минутные комичные серии без слов, смешные на любом языке.",
-        "ar": "عصابة دجاج الشارع تحرس وعاء طعام القطط من كل غريب يصل. حلقات كوميدية صامتة مدتها دقيقة، مضحكة بأي لغة.",
-        "hi": "गली की मुर्गियों का गिरोह बिल्लियों के खाने का कटोरा हर नए आने वाले से बचाता है। बिना शब्दों के एक मिनट के मज़ेदार एपिसोड, हर भाषा में हँसाने वाले।",
-        "zh": "一群街头母鸡守护着猫粮碗，不让任何新来的家伙靠近。一分钟的无台词搞笑短剧，哪种语言都看得懂。",
-        "ja": "街のニワトリ軍団が、やってくる新入りからネコのごはん皿を守ります。セリフなしの1分ドタバタコメディ、どの言語でも楽しめます。",
-        "ko": "동네 닭 무리가 새로 오는 모든 상대에게서 고양이 밥그릇을 지킵니다. 대사 없는 1분짜리 슬랩스틱 코미디, 어느 언어로든 웃을 수 있어요.",
-        "id": "Geng ayam jalanan menjaga mangkuk makanan kucing dari setiap pendatang baru. Episode komedi satu menit tanpa dialog, lucu dalam bahasa apa pun.",
-        "vi": "Một băng gà đường phố bảo vệ bát thức ăn của mèo khỏi mọi kẻ lạ. Các tập hài một phút không lời, cười được bằng mọi ngôn ngữ.",
-        "bn": "রাস্তার মুরগির একটি দল প্রতিটি নতুন আগন্তুকের হাত থেকে বিড়ালের খাবারের বাটি পাহারা দেয়। কথাহীন এক মিনিটের মজার পর্ব, যেকোনো ভাষায় হাসির।",
-        "ur": "گلی کی مرغیوں کا ایک گروہ ہر نئے آنے والے سے بلیوں کے کھانے کا برتن بچاتا ہے۔ بغیر الفاظ کے ایک منٹ کی مزاحیہ اقساط، ہر زبان میں ہنسانے والی۔",
-        "mr": "गल्लीतल्या कोंबड्यांची टोळी प्रत्येक नवख्यापासून मांजरांच्या खाण्याच्या वाटीचं रक्षण करते. शब्दांशिवाय एक मिनिटाचे गमतीदार भाग, कोणत्याही भाषेत हसवणारे.",
-        "te": "వీధి కోళ్ల ముఠా ప్రతి కొత్తగా వచ్చినవాడి నుంచి పిల్లుల భోజనం గిన్నెను కాపాడుతుంది. మాటలు లేని ఒక నిమిషం హాస్య ఎపిసోడ్లు, ఏ భాషలోనైనా నవ్వించేవి.",
-        "ta": "தெருக் கோழிகளின் கும்பல் புதிதாக வரும் ஒவ்வொருவரிடமிருந்தும் பூனைகளின் உணவுக் கிண்ணத்தைக் காக்கிறது. வார்த்தைகள் இல்லாத ஒரு நிமிட நகைச்சுவை அத்தியாயங்கள், எந்த மொழியிலும் சிரிக்க வைக்கும்."
-      },
-      "subs": {
-        "1": {
-          "cues": [
-            [
-              0.35,
-              3.35
-            ],
-            [
-              5.47,
-              7.89
-            ],
-            [
-              10.6,
-              14.17
-            ],
-            [
-              15.72,
-              18.56
-            ],
-            [
-              20.84,
-              23.87
-            ],
-            [
-              25.96,
-              28.53
-            ],
-            [
-              31.09,
-              33.47
-            ],
-            [
-              36.21,
-              39.18
-            ],
-            [
-              41.33,
-              44.41
-            ],
-            [
-              46.46,
-              48.89
-            ],
-            [
-              51.58,
-              54.55
-            ]
-          ],
-          "text": {
-            "en": [
-              "Every morning, Boss the rooster guards the cat food bowl.",
-              "His little friend Peep helps herself to a snack.",
-              "But today, a hungry orange cat named Tubby wanders in.",
-              "Tubby tiptoes closer, hoping nobody notices.",
-              "Oh, they noticed. Boss and Peep puff up their feathers.",
-              "Tubby grabs the bowl and runs for his life!",
-              "But Peep is faster, and she is not happy.",
-              "Splash! Tubby slides right into a muddy puddle.",
-              "Boss lifts the bowl high and crows in victory.",
-              "Nothing tastes better than a well defended lunch.",
-              "Tubby walks away, and the Chicken Gang waves goodbye."
-            ],
-            "tr": [
-              "Her sabah horoz Boss, kedi maması kabını bekler.",
-              "Küçük arkadaşı Peep de kendine bir atıştırmalık alır.",
-              "Ama bugün Tubby adında aç, turuncu bir kedi çıkagelir.",
-              "Tubby kimse fark etmesin diye parmak ucuna basarak yaklaşır.",
-              "Ama fark ettiler. Boss ve Peep tüylerini kabartır.",
-              "Tubby kabı kapıp canını kurtarmak için kaçar!",
-              "Ama Peep daha hızlı ve hiç de memnun değil.",
-              "Şlop! Tubby tam çamurlu bir su birikintisine kayar.",
-              "Boss kabı yukarı kaldırıp zaferle öter.",
-              "İyi korunmuş bir öğle yemeğinden güzeli yoktur.",
-              "Tubby yürüyüp gider, Tavuk Çetesi el sallar."
-            ],
-            "es": [
-              "Cada mañana, el gallo Boss vigila el plato de comida de los gatos.",
-              "Su pequeña amiga Peep se sirve un bocadillo.",
-              "Pero hoy aparece un gato naranja y hambriento llamado Tubby.",
-              "Tubby se acerca de puntillas, esperando que nadie lo note.",
-              "Pues lo notaron. Boss y Peep esponjan sus plumas.",
-              "¡Tubby agarra el plato y corre por su vida!",
-              "Pero Peep es más rápida, y no está nada contenta.",
-              "¡Splash! Tubby resbala directo a un charco de barro.",
-              "Boss levanta el plato bien alto y canta victoria.",
-              "Nada sabe mejor que un almuerzo bien defendido.",
-              "Tubby se aleja, y la Pandilla de Gallinas se despide."
-            ],
-            "fr": [
-              "Chaque matin, le coq Boss garde la gamelle des chats.",
-              "Sa petite amie Peep se sert un petit en-cas.",
-              "Mais aujourd'hui, un chat orange affamé nommé Tubby arrive.",
-              "Tubby s'approche sur la pointe des pattes en espérant passer inaperçu.",
-              "Raté. Boss et Peep gonflent leurs plumes.",
-              "Tubby attrape la gamelle et s'enfuit à toutes pattes !",
-              "Mais Peep est plus rapide, et elle n'est pas contente.",
-              "Plouf ! Tubby glisse droit dans une flaque de boue.",
-              "Boss lève la gamelle bien haut et chante victoire.",
-              "Rien n'a meilleur goût qu'un déjeuner bien défendu.",
-              "Tubby s'éloigne, et la Bande de Poules lui fait signe d'adieu."
-            ],
-            "de": [
-              "Jeden Morgen bewacht der Hahn Boss den Katzenfutternapf.",
-              "Seine kleine Freundin Peep gönnt sich einen Happen.",
-              "Doch heute taucht ein hungriger orangefarbener Kater namens Tubby auf.",
-              "Tubby schleicht auf Zehenspitzen näher und hofft, dass es keiner merkt.",
-              "Oh, sie haben es gemerkt. Boss und Peep plustern ihre Federn auf.",
-              "Tubby schnappt sich den Napf und rennt um sein Leben!",
-              "Aber Peep ist schneller, und sie ist gar nicht begeistert.",
-              "Platsch! Tubby rutscht mitten in eine Schlammpfütze.",
-              "Boss hebt den Napf hoch und kräht siegreich.",
-              "Nichts schmeckt besser als ein gut verteidigtes Mittagessen.",
-              "Tubby trottet davon, und die Hühnerbande winkt zum Abschied."
-            ],
-            "it": [
-              "Ogni mattina, il gallo Boss fa la guardia alla ciotola dei gatti.",
-              "La sua piccola amica Peep si concede uno spuntino.",
-              "Ma oggi arriva un gatto arancione affamato di nome Tubby.",
-              "Tubby si avvicina in punta di piedi sperando che nessuno lo noti.",
-              "Eh, se ne sono accorti. Boss e Peep gonfiano le piume.",
-              "Tubby afferra la ciotola e scappa a gambe levate!",
-              "Ma Peep è più veloce, e non è affatto contenta.",
-              "Splash! Tubby scivola dritto in una pozzanghera di fango.",
-              "Boss alza la ciotola in alto e canta vittoria.",
-              "Niente ha un sapore migliore di un pranzo ben difeso.",
-              "Tubby se ne va, e la Banda delle Galline lo saluta."
-            ],
-            "pt": [
-              "Toda manhã, o galo Boss vigia a tigela de comida dos gatos.",
-              "Sua amiguinha Peep se serve de um lanchinho.",
-              "Mas hoje chega um gato laranja e faminto chamado Tubby.",
-              "Tubby se aproxima na ponta dos pés, esperando que ninguém note.",
-              "Eles notaram. Boss e Peep eriçam as penas.",
-              "Tubby pega a tigela e foge para salvar a vida!",
-              "Mas Peep é mais rápida, e não está nada feliz.",
-              "Splash! Tubby escorrega direto numa poça de lama.",
-              "Boss levanta a tigela bem alto e canta vitória.",
-              "Nada tem gosto melhor que um almoço bem defendido.",
-              "Tubby vai embora, e a Gangue das Galinhas acena em despedida."
-            ],
-            "ru": [
-              "Каждое утро петух Boss охраняет кошачью миску.",
-              "Его маленькая подружка Peep берёт себе перекус.",
-              "Но сегодня появляется голодный рыжий кот по имени Tubby.",
-              "Tubby крадётся на цыпочках, надеясь, что никто не заметит.",
-              "О, они заметили. Boss и Peep распушили перья.",
-              "Tubby хватает миску и бежит изо всех сил!",
-              "Но Peep быстрее, и она очень недовольна.",
-              "Плюх! Tubby съезжает прямо в грязную лужу.",
-              "Boss поднимает миску высоко и победно кукарекает.",
-              "Нет ничего вкуснее хорошо защищённого обеда.",
-              "Tubby уходит, а Куриная банда машет ему на прощание."
-            ],
-            "ar": [
-              "كل صباح، يحرس الديك Boss وعاء طعام القطط.",
-              "وصديقته الصغيرة Peep تأخذ لنفسها وجبة خفيفة.",
-              "لكن اليوم يظهر قط برتقالي جائع اسمه Tubby.",
-              "يقترب Tubby على أطراف أصابعه على أمل ألا يلاحظه أحد.",
-              "لكنهم لاحظوا. Boss وPeep ينفشان ريشهما.",
-              "Tubby يخطف الوعاء ويركض لينجو بحياته!",
-              "لكن Peep أسرع، وهي غير سعيدة أبدًا.",
-              "طراخ! Tubby ينزلق مباشرة إلى بركة طين.",
-              "Boss يرفع الوعاء عاليًا ويصيح انتصارًا.",
-              "لا شيء ألذ من غداء تم الدفاع عنه جيدًا.",
-              "يبتعد Tubby، وعصابة الدجاج تلوّح له مودعة."
-            ],
-            "hi": [
-              "हर सुबह मुर्गा Boss बिल्लियों के खाने के कटोरे की रखवाली करता है।",
-              "उसकी नन्ही दोस्त Peep अपने लिए कुछ खाने को ले लेती है।",
-              "पर आज Tubby नाम का एक भूखा नारंगी बिल्ला आ पहुँचता है।",
-              "Tubby दबे पाँव पास आता है, इस उम्मीद में कि कोई न देखे।",
-              "पर उन्होंने देख लिया। Boss और Peep अपने पंख फुला लेते हैं।",
-              "Tubby कटोरा उठाकर जान बचाकर भागता है!",
-              "पर Peep ज़्यादा तेज़ है, और वह बिल्कुल खुश नहीं है।",
-              "छप! Tubby सीधे कीचड़ के गड्ढे में फिसल जाता है।",
-              "Boss कटोरा ऊँचा उठाकर जीत की बाँग देता है।",
-              "अच्छी तरह बचाए गए खाने से स्वादिष्ट कुछ नहीं।",
-              "Tubby चला जाता है, और मुर्गियों का गिरोह हाथ हिलाकर विदा करता है।"
-            ],
-            "ja": [
-              "毎朝、おんどりのBossがネコのごはん皿を見張っています。",
-              "小さな友だちのPeepは、こっそりおやつをつまみ食い。",
-              "でも今日は、おなかをすかせたオレンジ色のネコ、Tubbyがやって来ました。",
-              "Tubbyは、だれにも気づかれないようにそっと近づきます。",
-              "でも、ばれていました。BossとPeepは羽をふくらませます。",
-              "Tubbyは皿をつかんで、必死で逃げ出します!",
-              "でもPeepのほうが速くて、とってもおかんむりです。",
-              "ばしゃん!Tubbyはまっすぐ泥の水たまりへ。",
-              "Bossは皿を高く持ち上げて、勝利の雄叫びをあげます。",
-              "しっかり守ったお昼ごはんが、いちばんおいしい。",
-              "Tubbyは去っていき、ニワトリ軍団が手を振ってお見送り。"
-            ],
-            "ko": [
-              "매일 아침 수탉 Boss는 고양이 밥그릇을 지켜요.",
-              "꼬마 친구 Peep은 슬쩍 간식을 챙겨요.",
-              "그런데 오늘, 배고픈 주황색 고양이 Tubby가 나타났어요.",
-              "Tubby는 아무도 눈치채지 못하길 바라며 살금살금 다가가요.",
-              "하지만 다 들켰어요. Boss와 Peep이 깃털을 부풀려요.",
-              "Tubby는 밥그릇을 낚아채고 죽어라 달려요!",
-              "하지만 Peep이 더 빠르고, 아주 화가 났어요.",
-              "첨벙! Tubby가 진흙 웅덩이로 쭉 미끄러져요.",
-              "Boss는 밥그릇을 높이 들고 승리의 울음을 외쳐요.",
-              "잘 지켜낸 점심만큼 맛있는 건 없어요.",
-              "Tubby는 떠나고, 닭 무리는 손을 흔들며 배웅해요."
-            ],
-            "zh": [
-              "每天早上，公鸡Boss都守着猫粮碗。",
-              "它的小伙伴Peep偷偷吃点心。",
-              "可是今天，一只饥饿的橘猫Tubby晃了过来。",
-              "Tubby踮着脚尖靠近，希望没人发现。",
-              "哎呀，他们发现了。Boss和Peep把羽毛都炸了起来。",
-              "Tubby抓起碗，拼命逃跑！",
-              "可Peep跑得更快，而且她很生气。",
-              "啪嗒！Tubby一路滑进泥水坑里。",
-              "Boss把碗高高举起，得意地打鸣。",
-              "再没有比保卫成功的午餐更香的了。",
-              "Tubby走开了，鸡群向他挥手告别。"
-            ],
-            "id": [
-              "Setiap pagi, ayam jantan Boss menjaga mangkuk makanan kucing.",
-              "Temannya yang kecil, Peep, mengambil camilan untuk dirinya.",
-              "Tapi hari ini, seekor kucing oranye yang lapar bernama Tubby datang.",
-              "Tubby berjingkat mendekat, berharap tak ada yang melihat.",
-              "Ternyata mereka melihat. Boss dan Peep mengembangkan bulu.",
-              "Tubby menyambar mangkuk dan lari sekencang-kencangnya!",
-              "Tapi Peep lebih cepat, dan dia tidak senang.",
-              "Byur! Tubby tergelincir tepat ke genangan lumpur.",
-              "Boss mengangkat mangkuk tinggi-tinggi dan berkokok kemenangan.",
-              "Tak ada yang lebih enak daripada makan siang yang dijaga dengan baik.",
-              "Tubby pergi, dan Geng Ayam melambaikan tangan."
-            ],
-            "vi": [
-              "Mỗi sáng, gà trống Boss canh bát thức ăn của mèo.",
-              "Cô bạn nhỏ Peep lấy cho mình một món ăn vặt.",
-              "Nhưng hôm nay, một chú mèo cam đói bụng tên Tubby lang thang tới.",
-              "Tubby rón rén lại gần, mong không ai để ý.",
-              "Ôi, họ để ý rồi. Boss và Peep xù lông lên.",
-              "Tubby chộp lấy bát và chạy thục mạng!",
-              "Nhưng Peep nhanh hơn, và cô ấy không vui chút nào.",
-              "Tõm! Tubby trượt thẳng vào vũng bùn.",
-              "Boss nâng cao chiếc bát và gáy mừng chiến thắng.",
-              "Không gì ngon bằng bữa trưa được bảo vệ cẩn thận.",
-              "Tubby bỏ đi, và Băng Gà vẫy tay chào tạm biệt."
-            ],
-            "bn": [
-              "প্রতি সকালে মোরগ Boss বিড়ালের খাবারের বাটি পাহারা দেয়।",
-              "তার ছোট্ট বন্ধু Peep নিজের জন্য একটু নাশতা নেয়।",
-              "কিন্তু আজ Tubby নামের একটি ক্ষুধার্ত কমলা বিড়াল এসে হাজির।",
-              "Tubby পা টিপে টিপে কাছে আসে, কেউ যেন টের না পায়।",
-              "কিন্তু ওরা টের পেয়েছে। Boss আর Peep পালক ফুলিয়ে ফেলে।",
-              "Tubby বাটিটা তুলে প্রাণ নিয়ে দৌড় দেয়!",
-              "কিন্তু Peep আরও দ্রুত, আর সে মোটেও খুশি নয়।",
-              "ছপাৎ! Tubby সোজা কাদার গর্তে পিছলে পড়ে।",
-              "Boss বাটিটা উঁচুতে তুলে জয়ের ডাক দেয়।",
-              "ভালো করে পাহারা দেওয়া দুপুরের খাবারের চেয়ে মজার কিছু নেই।",
-              "Tubby চলে যায়, আর মুরগির দল হাত নেড়ে বিদায় জানায়।"
-            ],
-            "ur": [
-              "ہر صبح مرغا Boss بلیوں کے کھانے کے برتن کی رکھوالی کرتا ہے۔",
-              "اس کی ننھی دوست Peep اپنے لیے کچھ کھانے کو لے لیتی ہے۔",
-              "لیکن آج Tubby نام کا ایک بھوکا نارنجی بلا آ نکلتا ہے۔",
-              "Tubby دبے پاؤں قریب آتا ہے کہ کسی کو پتا نہ چلے۔",
-              "مگر انہوں نے دیکھ لیا۔ Boss اور Peep اپنے پر پھلا لیتے ہیں۔",
-              "Tubby برتن اٹھا کر جان بچا کر بھاگتا ہے!",
-              "مگر Peep زیادہ تیز ہے، اور وہ بالکل خوش نہیں۔",
-              "چھپاک! Tubby سیدھا کیچڑ کے گڑھے میں پھسل جاتا ہے۔",
-              "Boss برتن اونچا اٹھا کر فتح کی بانگ دیتا ہے۔",
-              "اچھی طرح بچائے گئے کھانے سے مزیدار کچھ نہیں۔",
-              "Tubby چلا جاتا ہے، اور مرغیوں کا گروہ ہاتھ ہلا کر الوداع کہتا ہے۔"
-            ],
-            "ta": [
-              "தினமும் காலை சேவல் Boss பூனை உணவுக் கிண்ணத்தைக் காவல் காக்கிறது.",
-              "அதன் சின்ன தோழி Peep தனக்கு ஒரு சிற்றுண்டி எடுத்துக்கொள்கிறாள்.",
-              "ஆனால் இன்று Tubby என்ற பசியுள்ள ஆரஞ்சு பூனை வந்து சேர்கிறது.",
-              "யாரும் கவனிக்கக் கூடாது என்று Tubby நுனிக்காலில் நெருங்குகிறது.",
-              "ஆனால் அவர்கள் கவனித்துவிட்டார்கள். Boss, Peep இருவரும் இறகுகளை விரிக்கிறார்கள்.",
-              "Tubby கிண்ணத்தைப் பிடுங்கிக்கொண்டு உயிர் தப்ப ஓடுகிறது!",
-              "ஆனால் Peep வேகமானவள், அவளுக்குக் கோபமும் வந்துவிட்டது.",
-              "தொப்! Tubby நேராக சேற்றுக் குட்டையில் வழுக்கி விழுகிறது.",
-              "Boss கிண்ணத்தை உயர்த்தி வெற்றியில் கூவுகிறது.",
-              "நன்றாகக் காத்த மதிய உணவை விடச் சுவையானது எதுவும் இல்லை.",
-              "Tubby நடந்து செல்கிறது, கோழிக் கும்பல் கை அசைத்து விடைகொடுக்கிறது."
-            ],
-            "te": [
-              "ప్రతి ఉదయం కోడిపుంజు Boss పిల్లుల భోజనం గిన్నెకు కాపలా కాస్తుంది.",
-              "దాని చిన్న స్నేహితురాలు Peep తనకో చిరుతిండి తీసుకుంటుంది.",
-              "కానీ ఈ రోజు Tubby అనే ఆకలిగొన్న నారింజ రంగు పిల్లి వచ్చేస్తుంది.",
-              "ఎవరూ గమనించకూడదని Tubby కాలి వేళ్లపై నడుస్తూ దగ్గరకు వస్తుంది.",
-              "కానీ వాళ్లు గమనించారు. Boss, Peep ఈకలు ఉబ్బించుకుంటాయి.",
-              "Tubby గిన్నె లాక్కుని ప్రాణం కోసం పరుగెత్తుతుంది!",
-              "కానీ Peep ఇంకా వేగంగా ఉంది, ఆమెకు అస్సలు సంతోషం లేదు.",
-              "ఛప్! Tubby నేరుగా బురద గుంటలోకి జారిపోతుంది.",
-              "Boss గిన్నెను ఎత్తి విజయ కూత కూస్తుంది.",
-              "బాగా కాపాడుకున్న మధ్యాహ్న భోజనం కంటే రుచి మరొకటి లేదు.",
-              "Tubby నడిచి వెళ్తుంది, కోళ్ల ముఠా చేతులు ఊపి వీడ్కోలు చెబుతుంది."
-            ],
-            "mr": [
-              "दररोज सकाळी कोंबडा Boss मांजरांच्या खाण्याच्या वाटीची राखण करतो.",
-              "त्याची छोटी मैत्रीण Peep स्वतःसाठी काहीतरी खायला घेते.",
-              "पण आज Tubby नावाचा एक भुकेला नारंगी बोका येतो.",
-              "कोणाला कळू नये म्हणून Tubby पायाच्या बोटांवर चालत जवळ येतो.",
-              "पण त्यांना कळलं. Boss आणि Peep पिसं फुलवतात.",
-              "Tubby वाटी उचलून जीव वाचवायला पळतो!",
-              "पण Peep जास्त वेगवान आहे, आणि ती अजिबात खूश नाही.",
-              "छप! Tubby थेट चिखलाच्या डबक्यात घसरतो.",
-              "Boss वाटी उंच धरून विजयाची बांग देतो.",
-              "नीट राखलेल्या दुपारच्या जेवणासारखं चविष्ट काही नाही.",
-              "Tubby निघून जातो, आणि कोंबड्यांची टोळी हात हलवून निरोप देते."
-            ]
-          }
-        }
       }
     }
   ]

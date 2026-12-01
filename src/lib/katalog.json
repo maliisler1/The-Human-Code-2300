@@ -200,7 +200,7 @@
       "name": "The Chicken Gang",
       "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Anlatıcılı, 20 dilde altyazılı, 1 dakikalık komik bölümler.",
       "en": "A gang of street chickens guards the cat food bowl from every newcomer. Narrated one-minute slapstick episodes in English with 20-language subtitles.",
-      "episodes": 1,
+      "episodes": 2,
       "loc": {
         "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
         "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
@@ -529,6 +529,268 @@
               "Boss वाटी उंच धरून विजयाची बांग देतो.",
               "नीट राखलेल्या दुपारच्या जेवणासारखं चविष्ट काही नाही.",
               "Tubby निघून जातो, आणि कोंबड्यांची टोळी हात हलवून निरोप देते."
+            ]
+          }
+        },
+        "2": {
+          "cues": [
+            [
+              0.35,
+              4.52
+            ],
+            [
+              5.51,
+              8.01
+            ],
+            [
+              10.71,
+              14.41
+            ],
+            [
+              16.35,
+              19.11
+            ],
+            [
+              21.47,
+              23.3
+            ],
+            [
+              26.59,
+              30.21
+            ],
+            [
+              31.71,
+              35.14
+            ],
+            [
+              36.83,
+              41.32
+            ],
+            [
+              41.95,
+              46.36
+            ]
+          ],
+          "text": {
+            "en": [
+              "Boss and Peep are having a quiet breakfast, but someone is peeking.",
+              "They eat by the blue bowl. Life is good.",
+              "Then Tubby arrives, wearing a very fluffy feather costume.",
+              "Boss squints. Something is not right.",
+              "Peep gives the costume a little peck.",
+              "A feather falls off! Tubby freezes and smiles nervously.",
+              "Busted! Boss and Peep chase Tubby around the hay bales.",
+              "Tubby escapes in a wheelbarrow and crashes into the hay. Feathers everywhere!",
+              "Peep laughs and shares a bite. Boss just rolls his eyes."
+            ],
+            "tr": [
+              "Boss ve Peep sakin bir kahvaltı yapıyor, ama biri onları gizlice izliyor.",
+              "Mavi kabın başında yiyorlar. Hayat güzel.",
+              "Sonra Tubby geliyor, üstünde kabarık tüylerden bir kostüm var.",
+              "Boss gözlerini kısıyor. Bir şeyler ters.",
+              "Peep kostümü hafifçe gagalıyor.",
+              "Bir tüy düşüyor! Tubby donup kalıyor ve gergin gülümsüyor.",
+              "Yakalandın! Boss ve Peep, Tubby'yi saman balyalarının etrafında kovalıyor.",
+              "Tubby el arabasıyla kaçıyor ve samanlığa çarpıyor. Her yerde tüyler!",
+              "Peep gülüyor ve bir lokmayı paylaşıyor. Boss sadece gözlerini deviriyor."
+            ],
+            "es": [
+              "Boss y Peep desayunan tranquilos, pero alguien los espía.",
+              "Comen junto al cuenco azul. La vida es bella.",
+              "Entonces llega Tubby, con un disfraz de plumas muy esponjoso.",
+              "Boss entrecierra los ojos. Algo no cuadra.",
+              "Peep le da un piquetazo al disfraz.",
+              "¡Cae una pluma! Tubby se queda helado y sonríe nervioso.",
+              "¡Descubierto! Boss y Peep persiguen a Tubby alrededor de las pacas.",
+              "Tubby huye en una carretilla y se estrella contra el heno. ¡Plumas por todas partes!",
+              "Peep se ríe y comparte un bocado. Boss pone los ojos en blanco."
+            ],
+            "fr": [
+              "Boss et Peep prennent un petit-déjeuner tranquille, mais quelqu'un les épie.",
+              "Ils mangent près de la gamelle bleue. La vie est belle.",
+              "Puis Tubby arrive, dans un costume de plumes très duveteux.",
+              "Boss plisse les yeux. Quelque chose cloche.",
+              "Peep donne un petit coup de bec au costume.",
+              "Une plume tombe ! Tubby se fige et sourit nerveusement.",
+              "Démasqué ! Boss et Peep poursuivent Tubby autour des bottes de foin.",
+              "Tubby s'enfuit en brouette et s'écrase dans le foin. Des plumes partout !",
+              "Peep rit et partage une bouchée. Boss lève simplement les yeux au ciel."
+            ],
+            "de": [
+              "Boss und Peep frühstücken in Ruhe, aber jemand späht herüber.",
+              "Sie fressen am blauen Napf. Das Leben ist schön.",
+              "Dann kommt Tubby in einem ganz flauschigen Federkostüm.",
+              "Boss kneift die Augen zusammen. Irgendetwas stimmt nicht.",
+              "Peep pickt kurz am Kostüm.",
+              "Eine Feder fällt ab! Tubby erstarrt und lächelt nervös.",
+              "Erwischt! Boss und Peep jagen Tubby um die Heuballen.",
+              "Tubby flieht in einer Schubkarre und kracht ins Heu. Überall Federn!",
+              "Peep lacht und teilt einen Happen. Boss verdreht nur die Augen."
+            ],
+            "it": [
+              "Boss e Peep fanno una colazione tranquilla, ma qualcuno li spia.",
+              "Mangiano vicino alla ciotola blu. La vita è bella.",
+              "Poi arriva Tubby, con un costume di piume morbidissimo.",
+              "Boss strizza gli occhi. Qualcosa non quadra.",
+              "Peep dà una piccola beccata al costume.",
+              "Cade una piuma! Tubby si blocca e sorride nervoso.",
+              "Scoperto! Boss e Peep inseguono Tubby intorno alle balle di fieno.",
+              "Tubby fugge in una carriola e si schianta nel fieno. Piume ovunque!",
+              "Peep ride e condivide un boccone. Boss alza solo gli occhi al cielo."
+            ],
+            "pt": [
+              "Boss e Peep tomam um café da manhã tranquilo, mas alguém está espiando.",
+              "Eles comem perto da tigela azul. A vida é boa.",
+              "Então chega Tubby, com uma fantasia de penas bem fofinha.",
+              "Boss estreita os olhos. Algo não está certo.",
+              "Peep dá uma bicadinha na fantasia.",
+              "Uma pena cai! Tubby congela e sorri, nervoso.",
+              "Pego! Boss e Peep perseguem Tubby em volta dos fardos de feno.",
+              "Tubby foge num carrinho de mão e bate no feno. Penas por todo lado!",
+              "Peep ri e divide uma mordida. Boss só revira os olhos."
+            ],
+            "ru": [
+              "Boss и Peep спокойно завтракают, но кто-то подглядывает.",
+              "Они едят у синей миски. Жизнь хороша.",
+              "Тут появляется Tubby в очень пушистом костюме из перьев.",
+              "Boss щурится. Что-то не так.",
+              "Peep слегка клюёт костюм.",
+              "Падает перо! Tubby замирает и нервно улыбается.",
+              "Попался! Boss и Peep гоняются за Tubby вокруг тюков сена.",
+              "Tubby удирает на тачке и врезается в сено. Повсюду перья!",
+              "Peep смеётся и делится кусочком. Boss просто закатывает глаза."
+            ],
+            "ar": [
+              "يتناول Boss وPeep فطورًا هادئًا، لكن أحدهم يتلصص عليهما.",
+              "يأكلان عند الوعاء الأزرق. الحياة جميلة.",
+              "ثم يصل Tubby مرتديًا زيًّا من الريش الناعم جدًا.",
+              "يضيّق Boss عينيه. هناك شيء غير طبيعي.",
+              "ينقر Peep الزيّ نقرة صغيرة.",
+              "تسقط ريشة! يتجمّد Tubby ويبتسم بتوتر.",
+              "انكشف أمرك! يطارد Boss وPeep القط Tubby حول حزم القش.",
+              "يهرب Tubby في عربة يد ويرتطم بالقش. الريش في كل مكان!",
+              "تضحك Peep وتتقاسم لقمة. أما Boss فيدير عينيه فقط."
+            ],
+            "hi": [
+              "Boss और Peep आराम से नाश्ता कर रहे हैं, पर कोई चुपके से झाँक रहा है।",
+              "वे नीले कटोरे के पास खा रहे हैं। ज़िंदगी मज़ेदार है।",
+              "तभी Tubby आता है, बहुत फूले हुए पंखों वाली पोशाक पहनकर।",
+              "Boss आँखें सिकोड़ता है। कुछ गड़बड़ है।",
+              "Peep पोशाक पर हल्की-सी चोंच मारती है।",
+              "एक पंख गिर जाता है! Tubby जम जाता है और घबराकर मुस्कुराता है।",
+              "पकड़ा गया! Boss और Peep, Tubby को भूसे की गाँठों के चारों ओर दौड़ाते हैं।",
+              "Tubby ठेले में भागता है और भूसे में जा टकराता है। हर तरफ़ पंख ही पंख!",
+              "Peep हँसती है और एक निवाला बाँट देती है। Boss बस आँखें घुमा देता है।"
+            ],
+            "ja": [
+              "BossとPeepは静かに朝ごはん。でも、だれかがこっそりのぞいています。",
+              "青いお皿のそばで食べています。いい朝です。",
+              "そこへTubbyが、ふわふわの羽の衣装を着てやって来ました。",
+              "Bossは目を細めます。なんだかへんです。",
+              "Peepが衣装をちょん、とつつきます。",
+              "羽が1枚ぽとり！Tubbyは固まって、ぎこちなく笑います。",
+              "見つかった！BossとPeepは、干し草の山のまわりでTubbyを追いかけます。",
+              "Tubbyは一輪車で逃げて、干し草に突っ込みました。羽が飛び散ります！",
+              "Peepは笑って、ひと口わけてあげます。Bossはやれやれと目をまわします。"
+            ],
+            "ko": [
+              "Boss와 Peep은 조용히 아침을 먹는데, 누군가 몰래 엿보고 있어요.",
+              "파란 그릇 옆에서 먹어요. 참 좋은 아침이에요.",
+              "그때 Tubby가 아주 보송보송한 깃털 옷을 입고 나타나요.",
+              "Boss가 눈을 가늘게 떠요. 뭔가 이상해요.",
+              "Peep이 옷을 살짝 콕 쪼아요.",
+              "깃털 하나가 툭! Tubby는 얼어붙고 어색하게 웃어요.",
+              "딱 걸렸다! Boss와 Peep이 건초 더미 주위로 Tubby를 쫓아요.",
+              "Tubby는 손수레를 타고 도망치다 건초에 쾅! 깃털이 사방에 날려요!",
+              "Peep은 웃으며 한 입 나눠 줘요. Boss는 그저 눈을 굴려요."
+            ],
+            "zh": [
+              "Boss和Peep正在安静地吃早餐，可是有人在偷看。",
+              "它们在蓝色碗边吃东西。日子真美好。",
+              "这时Tubby来了，穿着一身毛茸茸的羽毛服装。",
+              "Boss眯起眼睛。有点不对劲。",
+              "Peep轻轻啄了一下那套服装。",
+              "一根羽毛掉了下来！Tubby僵住了，紧张地笑了笑。",
+              "被发现啦！Boss和Peep围着干草堆追赶Tubby。",
+              "Tubby坐上手推车逃跑，撞进干草里。到处都是羽毛！",
+              "Peep笑着分了一口给他。Boss只是翻了个白眼。"
+            ],
+            "id": [
+              "Boss dan Peep sarapan dengan tenang, tapi ada yang mengintip.",
+              "Mereka makan di dekat mangkuk biru. Hidup ini indah.",
+              "Lalu Tubby datang, memakai kostum bulu yang sangat lembut.",
+              "Boss menyipitkan mata. Ada yang tidak beres.",
+              "Peep mematuk kostum itu sedikit.",
+              "Sehelai bulu jatuh! Tubby membeku dan tersenyum gugup.",
+              "Ketahuan! Boss dan Peep mengejar Tubby mengelilingi tumpukan jerami.",
+              "Tubby kabur dengan gerobak dan menabrak jerami. Bulu beterbangan di mana-mana!",
+              "Peep tertawa dan berbagi sesuap. Boss hanya memutar bola matanya."
+            ],
+            "vi": [
+              "Boss và Peep đang ăn sáng yên bình, nhưng có ai đó đang lén nhìn.",
+              "Chúng ăn bên cạnh cái bát xanh. Cuộc sống thật tuyệt.",
+              "Rồi Tubby đến, mặc bộ lông vũ rất bông xù.",
+              "Boss nheo mắt. Có gì đó không ổn.",
+              "Peep mổ nhẹ vào bộ đồ.",
+              "Một chiếc lông rơi xuống! Tubby đứng hình và cười gượng.",
+              "Bị lộ rồi! Boss và Peep đuổi Tubby quanh những bó rơm.",
+              "Tubby chạy trốn bằng xe cút kít rồi đâm vào đống rơm. Lông bay khắp nơi!",
+              "Peep cười và chia một miếng. Boss chỉ biết đảo mắt."
+            ],
+            "bn": [
+              "Boss আর Peep শান্তভাবে সকালের নাস্তা করছে, কিন্তু কেউ লুকিয়ে উঁকি দিচ্ছে।",
+              "তারা নীল বাটির পাশে খাচ্ছে। জীবন সুন্দর।",
+              "তারপর Tubby আসে, খুব তুলতুলে পালকের পোশাক পরে।",
+              "Boss চোখ সরু করে। কিছু একটা ঠিক নেই।",
+              "Peep পোশাকটায় একটু ঠোকর দেয়।",
+              "একটা পালক খসে পড়ে! Tubby জমে যায় আর নার্ভাস হাসি দেয়।",
+              "ধরা পড়েছে! Boss আর Peep খড়ের গাদার চারপাশে Tubby-কে তাড়া করে।",
+              "Tubby ঠেলাগাড়িতে পালায় আর খড়ে গিয়ে ধাক্কা খায়। চারদিকে পালক!",
+              "Peep হেসে এক কামড় ভাগ করে দেয়। Boss শুধু চোখ ঘোরায়।"
+            ],
+            "ur": [
+              "Boss اور Peep سکون سے ناشتہ کر رہے ہیں، مگر کوئی چھپ کر جھانک رہا ہے۔",
+              "وہ نیلے برتن کے پاس کھا رہے ہیں۔ زندگی خوبصورت ہے۔",
+              "پھر Tubby آتا ہے، بہت نرم پروں والا لباس پہنے ہوئے۔",
+              "Boss آنکھیں سکیڑتا ہے۔ کچھ گڑبڑ ہے۔",
+              "Peep لباس پر ہلکی سی چونچ مارتی ہے۔",
+              "ایک پر گر جاتا ہے! Tubby جم جاتا ہے اور گھبرا کر مسکراتا ہے۔",
+              "پکڑا گیا! Boss اور Peep، Tubby کو بھوسے کی گانٹھوں کے گرد دوڑاتے ہیں۔",
+              "Tubby ٹھیلے میں بھاگتا ہے اور بھوسے میں جا ٹکراتا ہے۔ ہر طرف پر ہی پر!",
+              "Peep ہنستی ہے اور ایک نوالہ بانٹ دیتی ہے۔ Boss بس آنکھیں گھما دیتا ہے۔"
+            ],
+            "ta": [
+              "Boss மற்றும் Peep அமைதியாகக் காலை உணவு சாப்பிடுகின்றன, ஆனால் யாரோ ஒளிந்து பார்க்கிறார்கள்.",
+              "அவை நீலக் கிண்ணத்தின் அருகே சாப்பிடுகின்றன. வாழ்க்கை இனிமை.",
+              "அப்போது Tubby மிகவும் மென்மையான இறகு உடையணிந்து வருகிறது.",
+              "Boss கண்களைச் சுருக்குகிறது. ஏதோ சரியில்லை.",
+              "Peep அந்த உடையை லேசாகக் கொத்துகிறது.",
+              "ஒரு இறகு விழுகிறது! Tubby உறைந்து, பதற்றத்துடன் சிரிக்கிறது.",
+              "பிடிபட்டாய்! Boss மற்றும் Peep, Tubby-ஐ வைக்கோல் கட்டுகளைச் சுற்றி துரத்துகின்றன.",
+              "Tubby தள்ளுவண்டியில் தப்பி வைக்கோலில் மோதுகிறது. எங்கும் இறகுகள்!",
+              "Peep சிரித்து ஒரு கடி பகிர்கிறது. Boss கண்களை உருட்டுகிறது."
+            ],
+            "te": [
+              "Boss, Peep ప్రశాంతంగా అల్పాహారం తింటున్నాయి, కానీ ఎవరో దాగి చూస్తున్నారు.",
+              "అవి నీలి గిన్నె దగ్గర తింటున్నాయి. జీవితం బాగుంది.",
+              "అప్పుడు Tubby చాలా మెత్తని ఈకల దుస్తులు వేసుకుని వస్తుంది.",
+              "Boss కళ్ళు చిట్లిస్తుంది. ఏదో తేడాగా ఉంది.",
+              "Peep ఆ దుస్తులను చిన్నగా పొడుస్తుంది.",
+              "ఒక ఈక రాలిపోతుంది! Tubby స్తంభించి, కంగారుగా నవ్వుతుంది.",
+              "దొరికిపోయావు! Boss, Peep గడ్డి మోపుల చుట్టూ Tubby ని తరుముతాయి.",
+              "Tubby తోపుడు బండిలో తప్పించుకుని గడ్డిలో ఢీకొడుతుంది. ఎక్కడ చూసినా ఈకలే!",
+              "Peep నవ్వుతూ ఒక ముద్ద పంచుతుంది. Boss కళ్ళు తిప్పుతుంది."
+            ],
+            "mr": [
+              "Boss आणि Peep शांतपणे नाश्ता करत आहेत, पण कोणीतरी लपून डोकावत आहे.",
+              "ते निळ्या वाटीजवळ खात आहेत. आयुष्य छान आहे.",
+              "मग Tubby येतो, खूप मऊ पिसांचा पोशाख घालून.",
+              "Boss डोळे बारीक करतो. काहीतरी बरोबर नाही.",
+              "Peep पोशाखाला हलकीशी चोच मारते.",
+              "एक पीस गळून पडते! Tubby गोठतो आणि घाबरून हसतो.",
+              "पकडला गेलास! Boss आणि Peep गवताच्या गठ्ठ्यांभोवती Tubby चा पाठलाग करतात.",
+              "Tubby हातगाडीतून पळतो आणि गवतात आदळतो. सगळीकडे पिसेच पिसे!",
+              "Peep हसते आणि एक घास वाटून देते. Boss फक्त डोळे फिरवतो."
             ]
           }
         }

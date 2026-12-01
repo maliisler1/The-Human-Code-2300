@@ -200,7 +200,7 @@
       "name": "The Chicken Gang",
       "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Anlatıcılı, 20 dilde altyazılı, 1 dakikalık komik bölümler.",
       "en": "A gang of street chickens guards the cat food bowl from every newcomer. Narrated one-minute slapstick episodes in English with 20-language subtitles.",
-      "episodes": 4,
+      "episodes": 5,
       "loc": {
         "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
         "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
@@ -1387,6 +1387,292 @@
               "Tubby हळूच येऊन पिल्लाचा ब्रेडचा तुकडा हिसकावू पाहतो.",
               "पण पिल्लू Tubby चा गोठ्याभोवती पाठलाग करते, आणि Peep हसते!",
               "शेवटी सगळी टोळी एकत्र आराम करते आणि खाऊ वाटून घेते."
+            ]
+          }
+        },
+        "5": {
+          "cues": [
+            [
+              0.35,
+              3.16
+            ],
+            [
+              5.51,
+              8.86
+            ],
+            [
+              10.63,
+              13.53
+            ],
+            [
+              15.75,
+              18.3
+            ],
+            [
+              20.87,
+              23.98
+            ],
+            [
+              25.99,
+              28.71
+            ],
+            [
+              31.11,
+              33.73
+            ],
+            [
+              36.23,
+              39.61
+            ],
+            [
+              41.35,
+              45.18
+            ],
+            [
+              46.47,
+              49.61
+            ]
+          ],
+          "text": {
+            "en": [
+              "Boss and Peep stand proudly by the blue bowl.",
+              "Dark clouds roll in, and big raindrops start to fall.",
+              "Peep finds a big green leaf, and holds it over her head.",
+              "Boss runs under the leaf too, and they stay dry.",
+              "Tubby the cat gets soaked, and shivers by the barn.",
+              "Peep waves Tubby over, and he squeezes under the leaf.",
+              "A strong gust of wind blows the leaf away!",
+              "All three get wet, and Boss shakes his feathers on Tubby.",
+              "The sun comes out, and a bright rainbow appears over the barn.",
+              "The whole gang sits together, and watches the rainbow."
+            ],
+            "tr": [
+              "Boss ve Peep mavi kabın yanında gururla duruyor.",
+              "Kara bulutlar geliyor ve iri yağmur damlaları düşmeye başlıyor.",
+              "Peep büyük yeşil bir yaprak bulup başının üstünde tutuyor.",
+              "Boss da yaprağın altına koşuyor ve ikisi de kuru kalıyor.",
+              "Kedi Tubby sırılsıklam oluyor ve ahırın yanında titriyor.",
+              "Peep, Tubby'ye el sallıyor ve Tubby yaprağın altına sıkışıyor.",
+              "Güçlü bir rüzgâr yaprağı uçurup götürüyor!",
+              "Üçü de ıslanıyor ve Boss tüylerini Tubby'nin üstüne silkeliyor.",
+              "Güneş çıkıyor ve ahırın üstünde parlak bir gökkuşağı beliriyor.",
+              "Bütün çete bir arada oturup gökkuşağını izliyor."
+            ],
+            "es": [
+              "Boss y Peep están orgullosos junto al cuenco azul.",
+              "Llegan nubarrones oscuros y empiezan a caer gotas grandes de lluvia.",
+              "Peep encuentra una hoja verde enorme y la sostiene sobre su cabeza.",
+              "Boss corre también bajo la hoja y los dos se mantienen secos.",
+              "El gato Tubby queda empapado y tiembla junto al granero.",
+              "Peep le hace señas a Tubby y él se mete bajo la hoja.",
+              "¡Una fuerte ráfaga de viento se lleva la hoja!",
+              "Los tres se mojan, y Boss sacude sus plumas sobre Tubby.",
+              "Sale el sol y aparece un arcoíris brillante sobre el granero.",
+              "Toda la pandilla se sienta junta y mira el arcoíris."
+            ],
+            "fr": [
+              "Boss et Peep se tiennent fièrement près de la gamelle bleue.",
+              "De sombres nuages arrivent, et de grosses gouttes de pluie se mettent à tomber.",
+              "Peep trouve une grande feuille verte et la tient au-dessus de sa tête.",
+              "Boss court lui aussi sous la feuille, et ils restent au sec.",
+              "Le chat Tubby est trempé et grelotte près de la grange.",
+              "Peep fait signe à Tubby, et il se glisse sous la feuille.",
+              "Une forte rafale de vent emporte la feuille !",
+              "Tous les trois sont mouillés, et Boss secoue ses plumes sur Tubby.",
+              "Le soleil sort, et un bel arc-en-ciel apparaît au-dessus de la grange.",
+              "Toute la bande s'assoit ensemble et regarde l'arc-en-ciel."
+            ],
+            "de": [
+              "Boss und Peep stehen stolz neben dem blauen Napf.",
+              "Dunkle Wolken ziehen auf, und dicke Regentropfen fallen.",
+              "Peep findet ein großes grünes Blatt und hält es über ihren Kopf.",
+              "Boss rennt auch unter das Blatt, und sie bleiben trocken.",
+              "Der Kater Tubby wird klitschnass und zittert neben der Scheune.",
+              "Peep winkt Tubby heran, und er quetscht sich unter das Blatt.",
+              "Eine starke Windböe weht das Blatt davon!",
+              "Alle drei werden nass, und Boss schüttelt seine Federn über Tubby.",
+              "Die Sonne kommt heraus, und ein heller Regenbogen erscheint über der Scheune.",
+              "Die ganze Bande sitzt zusammen und schaut den Regenbogen an."
+            ],
+            "it": [
+              "Boss e Peep stanno fieri accanto alla ciotola blu.",
+              "Arrivano nuvole scure e iniziano a cadere grosse gocce di pioggia.",
+              "Peep trova una grande foglia verde e la tiene sopra la testa.",
+              "Anche Boss corre sotto la foglia e restano all'asciutto.",
+              "Il gatto Tubby si bagna tutto e trema vicino al fienile.",
+              "Peep fa cenno a Tubby, che si infila sotto la foglia.",
+              "Una forte raffica di vento porta via la foglia!",
+              "Tutti e tre si bagnano, e Boss scuote le piume addosso a Tubby.",
+              "Esce il sole e appare un arcobaleno luminoso sopra il fienile.",
+              "Tutta la banda si siede insieme e guarda l'arcobaleno."
+            ],
+            "pt": [
+              "Boss e Peep ficam orgulhosos ao lado da tigela azul.",
+              "Nuvens escuras chegam, e grandes gotas de chuva começam a cair.",
+              "Peep encontra uma folha verde grande e a segura sobre a cabeça.",
+              "Boss também corre para debaixo da folha, e os dois ficam secos.",
+              "O gato Tubby fica encharcado e treme perto do celeiro.",
+              "Peep acena para Tubby, e ele se espreme debaixo da folha.",
+              "Uma forte rajada de vento leva a folha embora!",
+              "Os três ficam molhados, e Boss sacode as penas em cima de Tubby.",
+              "O sol aparece, e um arco-íris brilhante surge sobre o celeiro.",
+              "A turma toda se senta junta e observa o arco-íris."
+            ],
+            "ru": [
+              "Boss и Peep гордо стоят у синей миски.",
+              "Набегают тёмные тучи, и начинают падать крупные капли дождя.",
+              "Peep находит большой зелёный лист и держит его над головой.",
+              "Boss тоже бежит под лист, и они остаются сухими.",
+              "Кот Tubby промокает насквозь и дрожит у сарая.",
+              "Peep машет Tubby, и он протискивается под лист.",
+              "Сильный порыв ветра уносит лист!",
+              "Все трое мокнут, а Boss отряхивает перья на Tubby.",
+              "Выходит солнце, и над сараем появляется яркая радуга.",
+              "Вся банда сидит вместе и смотрит на радугу."
+            ],
+            "ar": [
+              "يقف Boss وPeep بفخر بجانب الوعاء الأزرق.",
+              "تتجمع الغيوم الداكنة، وتبدأ قطرات المطر الكبيرة بالسقوط.",
+              "تجد Peep ورقة خضراء كبيرة وتحملها فوق رأسها.",
+              "يركض Boss أيضًا تحت الورقة، ويبقيان جافّين.",
+              "يتبلل القط Tubby تمامًا ويرتجف بجانب الحظيرة.",
+              "تلوّح Peep لـ Tubby، فيتسلل تحت الورقة.",
+              "تهبّ ريح قوية وتطيّر الورقة بعيدًا!",
+              "يبتلّ الثلاثة، وينفض Boss ريشه على Tubby.",
+              "تشرق الشمس، ويظهر قوس قزح لامع فوق الحظيرة.",
+              "تجلس العصابة كلها معًا وتشاهد قوس قزح."
+            ],
+            "hi": [
+              "Boss और Peep नीले कटोरे के पास गर्व से खड़े हैं।",
+              "काले बादल घिर आते हैं, और बारिश की बड़ी-बड़ी बूँदें गिरने लगती हैं।",
+              "Peep को एक बड़ा हरा पत्ता मिलता है, और वह उसे अपने सिर के ऊपर थाम लेती है।",
+              "Boss भी पत्ते के नीचे दौड़ आता है, और दोनों सूखे रहते हैं।",
+              "बिल्ला Tubby पूरी तरह भीग जाता है, और खलिहान के पास काँपता है।",
+              "Peep, Tubby को हाथ हिलाकर बुलाती है, और वह पत्ते के नीचे घुस आता है।",
+              "हवा का तेज़ झोंका पत्ते को उड़ा ले जाता है!",
+              "तीनों भीग जाते हैं, और Boss अपने पंख Tubby पर झाड़ देता है।",
+              "सूरज निकल आता है, और खलिहान के ऊपर एक चमकीला इंद्रधनुष दिखता है।",
+              "पूरा गिरोह साथ बैठकर इंद्रधनुष को निहारता है।"
+            ],
+            "ja": [
+              "BossとPeepは、青いお皿のそばで誇らしげに立っています。",
+              "くらい雲がやってきて、大つぶの雨がふりはじめます。",
+              "Peepは大きな緑の葉っぱを見つけて、頭の上にかざします。",
+              "Bossも葉っぱの下に走りこんで、ふたりはぬれません。",
+              "ねこのTubbyはびしょぬれで、納屋のそばでふるえています。",
+              "PeepがTubbyに手をふると、Tubbyは葉っぱの下にもぐりこみます。",
+              "強い風がふいて、葉っぱをふきとばします！",
+              "三人ともぬれてしまい、BossはTubbyに羽をブルブルふりかけます。",
+              "太陽が出て、納屋の上に明るいにじがかかります。",
+              "みんなでいっしょにすわって、にじを見つめます。"
+            ],
+            "ko": [
+              "Boss와 Peep이 파란 그릇 옆에 당당히 서 있어요.",
+              "먹구름이 몰려오고, 굵은 빗방울이 떨어지기 시작해요.",
+              "Peep은 커다란 초록 잎을 찾아 머리 위로 들어요.",
+              "Boss도 잎 아래로 달려가서, 둘 다 젖지 않아요.",
+              "고양이 Tubby는 흠뻑 젖어서 헛간 옆에서 덜덜 떨어요.",
+              "Peep이 Tubby에게 손을 흔들자, Tubby가 잎 아래로 비집고 들어가요.",
+              "강한 바람이 불어 잎을 날려 버려요!",
+              "셋 다 젖고, Boss는 깃털을 Tubby에게 털어요.",
+              "해가 나오고, 헛간 위에 밝은 무지개가 떠요.",
+              "모두 함께 앉아서 무지개를 바라봐요."
+            ],
+            "zh": [
+              "Boss和Peep骄傲地站在蓝色碗旁边。",
+              "乌云飘来，大颗的雨点开始落下。",
+              "Peep找到一片大大的绿叶，举在头顶。",
+              "Boss也跑到叶子下面，两个都没被淋湿。",
+              "猫咪Tubby被淋得湿透，在谷仓旁发抖。",
+              "Peep朝Tubby挥手，Tubby挤到了叶子下面。",
+              "一阵强风把叶子吹走了！",
+              "三个都淋湿了，Boss把羽毛上的水抖到Tubby身上。",
+              "太阳出来了，谷仓上方出现一道明亮的彩虹。",
+              "整个小团伙坐在一起，看着彩虹。"
+            ],
+            "id": [
+              "Boss dan Peep berdiri bangga di dekat mangkuk biru.",
+              "Awan gelap datang, dan tetesan hujan besar mulai turun.",
+              "Peep menemukan daun hijau besar dan memegangnya di atas kepalanya.",
+              "Boss juga berlari ke bawah daun, dan mereka tetap kering.",
+              "Kucing Tubby basah kuyup dan menggigil di dekat lumbung.",
+              "Peep melambai pada Tubby, dan ia menyelip ke bawah daun.",
+              "Angin kencang meniup daun itu pergi!",
+              "Ketiganya basah, dan Boss mengibaskan bulunya ke Tubby.",
+              "Matahari muncul, dan pelangi cerah terlihat di atas lumbung.",
+              "Seluruh geng duduk bersama dan memandangi pelangi."
+            ],
+            "vi": [
+              "Boss và Peep đứng tự hào bên cạnh cái bát xanh.",
+              "Mây đen kéo đến, và những hạt mưa to bắt đầu rơi.",
+              "Peep tìm thấy một chiếc lá xanh to và giơ nó lên trên đầu.",
+              "Boss cũng chạy vào dưới lá, và cả hai đều khô ráo.",
+              "Mèo Tubby ướt sũng và run rẩy bên cạnh nhà kho.",
+              "Peep vẫy Tubby lại, và nó chen vào dưới chiếc lá.",
+              "Một cơn gió mạnh thổi bay chiếc lá đi!",
+              "Cả ba đều bị ướt, và Boss giũ lông lên người Tubby.",
+              "Mặt trời ló ra, và một cầu vồng rực rỡ hiện lên trên nhà kho.",
+              "Cả băng ngồi cạnh nhau và ngắm cầu vồng."
+            ],
+            "bn": [
+              "Boss আর Peep নীল বাটির পাশে গর্বভরে দাঁড়িয়ে আছে।",
+              "কালো মেঘ ঘনিয়ে আসে, আর বড় বড় বৃষ্টির ফোঁটা পড়তে শুরু করে।",
+              "Peep একটা বড় সবুজ পাতা পায়, আর সেটা মাথার ওপর ধরে।",
+              "Boss-ও পাতার নিচে দৌড়ে আসে, আর দুজনেই শুকনো থাকে।",
+              "বিড়াল Tubby ভিজে চুপচুপে হয়ে গোয়ালঘরের পাশে কাঁপতে থাকে।",
+              "Peep, Tubby-কে হাত নেড়ে ডাকে, আর সে পাতার নিচে ঢুকে পড়ে।",
+              "জোরে হাওয়া এসে পাতাটা উড়িয়ে নিয়ে যায়!",
+              "তিনজনই ভিজে যায়, আর Boss নিজের পালক Tubby-র গায়ে ঝাড়ে।",
+              "সূর্য ওঠে, আর গোয়ালঘরের ওপর উজ্জ্বল রংধনু দেখা দেয়।",
+              "পুরো দলটা একসাথে বসে রংধনু দেখে।"
+            ],
+            "ur": [
+              "Boss اور Peep نیلے برتن کے پاس فخر سے کھڑے ہیں۔",
+              "کالے بادل چھا جاتے ہیں، اور بارش کے بڑے بڑے قطرے گرنے لگتے ہیں۔",
+              "Peep کو ایک بڑا سبز پتا ملتا ہے، اور وہ اسے اپنے سر کے اوپر تھام لیتی ہے۔",
+              "Boss بھی پتے کے نیچے دوڑ آتا ہے، اور دونوں سوکھے رہتے ہیں۔",
+              "بلا Tubby بالکل بھیگ جاتا ہے، اور گودام کے پاس کانپتا ہے۔",
+              "Peep، Tubby کو ہاتھ ہلا کر بلاتی ہے، اور وہ پتے کے نیچے گھس آتا ہے۔",
+              "تیز ہوا کا جھونکا پتے کو اڑا لے جاتا ہے!",
+              "تینوں بھیگ جاتے ہیں، اور Boss اپنے پر Tubby پر جھاڑ دیتا ہے۔",
+              "سورج نکل آتا ہے، اور گودام کے اوپر ایک چمکدار قوسِ قزح دکھائی دیتی ہے۔",
+              "پورا گروہ ساتھ بیٹھ کر قوسِ قزح کو دیکھتا ہے۔"
+            ],
+            "ta": [
+              "Boss மற்றும் Peep நீலக் கிண்ணத்தின் அருகே பெருமையுடன் நிற்கின்றன.",
+              "கருமேகங்கள் சூழ்கின்றன, பெரிய மழைத்துளிகள் விழத் தொடங்குகின்றன.",
+              "Peep ஒரு பெரிய பச்சை இலையைக் கண்டுபிடித்து, தன் தலைக்கு மேல் பிடிக்கிறது.",
+              "Boss-உம் இலையின் கீழ் ஓடி வருகிறது, இரண்டும் உலர்ந்தே இருக்கின்றன.",
+              "பூனை Tubby முழுவதும் நனைந்து, கொட்டகை அருகே நடுங்குகிறது.",
+              "Peep, Tubby-யைக் கை அசைத்து அழைக்கிறது, அது இலையின் கீழ் நுழைந்து கொள்கிறது.",
+              "பலத்த காற்று இலையை அடித்துச் செல்கிறது!",
+              "மூவரும் நனைகின்றனர், Boss தன் இறகுகளை Tubby மேல் உதறுகிறது.",
+              "சூரியன் வெளிவருகிறது, கொட்டகைக்கு மேல் பிரகாசமான வானவில் தோன்றுகிறது.",
+              "முழுக் கும்பலும் சேர்ந்து அமர்ந்து வானவில்லைப் பார்க்கிறது."
+            ],
+            "te": [
+              "Boss, Peep నీలి గిన్నె దగ్గర గర్వంగా నిలబడ్డాయి.",
+              "నల్లని మేఘాలు కమ్ముకుంటాయి, పెద్ద వర్షపు చినుకులు పడటం మొదలవుతుంది.",
+              "Peep ఒక పెద్ద ఆకుపచ్చ ఆకును కనుగొని, దాన్ని తన తలపై పట్టుకుంటుంది.",
+              "Boss కూడా ఆకు కింద పరుగెత్తుకు వస్తుంది, ఇద్దరూ పొడిగా ఉంటారు.",
+              "పిల్లి Tubby పూర్తిగా తడిసి, కొట్టం దగ్గర వణుకుతుంది.",
+              "Peep, Tubby కి చేయి ఊపుతుంది, అది ఆకు కింద దూరిపోతుంది.",
+              "బలమైన గాలి ఆకును ఎగరేసుకుపోతుంది!",
+              "ముగ్గురూ తడుస్తారు, Boss తన ఈకలను Tubby మీద దులుపుతుంది.",
+              "సూర్యుడు వస్తాడు, కొట్టం పైన ప్రకాశవంతమైన ఇంద్రధనస్సు కనిపిస్తుంది.",
+              "గుంపు మొత్తం కలిసి కూర్చుని ఇంద్రధనస్సును చూస్తుంది."
+            ],
+            "mr": [
+              "Boss आणि Peep निळ्या वाटीजवळ अभिमानाने उभे आहेत.",
+              "काळे ढग दाटून येतात, आणि पावसाचे मोठे थेंब पडू लागतात.",
+              "Peep ला एक मोठे हिरवे पान सापडते, आणि ती ते डोक्यावर धरते.",
+              "Boss ही पानाखाली धावत येतो, आणि दोघे कोरडे राहतात.",
+              "बोका Tubby पूर्ण भिजतो, आणि गोठ्याजवळ थरथर कापतो.",
+              "Peep, Tubby ला हात हलवून बोलावते, आणि तो पानाखाली घुसतो.",
+              "वाऱ्याचा जोरदार झोत पान उडवून नेतो!",
+              "तिघेही भिजतात, आणि Boss आपली पिसे Tubby वर झटकतो.",
+              "सूर्य बाहेर येतो, आणि गोठ्यावर तेजस्वी इंद्रधनुष्य दिसते.",
+              "सगळी टोळी एकत्र बसून इंद्रधनुष्य पाहते."
             ]
           }
         }

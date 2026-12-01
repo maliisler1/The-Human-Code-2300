@@ -200,7 +200,7 @@
       "name": "The Chicken Gang",
       "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Anlatıcılı, 20 dilde altyazılı, 1 dakikalık komik bölümler.",
       "en": "A gang of street chickens guards the cat food bowl from every newcomer. Narrated one-minute slapstick episodes in English with 20-language subtitles.",
-      "episodes": 2,
+      "episodes": 3,
       "loc": {
         "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
         "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
@@ -791,6 +791,316 @@
               "पकडला गेलास! Boss आणि Peep गवताच्या गठ्ठ्यांभोवती Tubby चा पाठलाग करतात.",
               "Tubby हातगाडीतून पळतो आणि गवतात आदळतो. सगळीकडे पिसेच पिसे!",
               "Peep हसते आणि एक घास वाटून देते. Boss फक्त डोळे फिरवतो."
+            ]
+          }
+        },
+        "3": {
+          "cues": [
+            [
+              0.35,
+              3.06
+            ],
+            [
+              5.51,
+              8.31
+            ],
+            [
+              8.43,
+              10.83
+            ],
+            [
+              13.27,
+              15.49
+            ],
+            [
+              18.91,
+              21.6
+            ],
+            [
+              24.03,
+              27.32
+            ],
+            [
+              29.55,
+              32.86
+            ],
+            [
+              34.67,
+              38.08
+            ],
+            [
+              39.79,
+              44.34
+            ],
+            [
+              44.91,
+              48.11
+            ],
+            [
+              50.03,
+              54.41
+            ]
+          ],
+          "text": {
+            "en": [
+              "Boss and Peep stand proudly by the blue bowl.",
+              "Today they are building a scarecrow to guard the farm.",
+              "Peep ties the last knot. Perfect!",
+              "But Tubby the cat is sneaking around.",
+              "He pokes the scarecrow, and the hat tumbles down!",
+              "Tubby tries on the hat and coat. He is the scarecrow now!",
+              "Boss and Peep walk right past him. Very confused.",
+              "A little bird lands on his hat. Tubby holds very still.",
+              "Ah... ah... ACHOO! Dust and straw everywhere!",
+              "Busted! Boss and Peep chase Tubby around the barn.",
+              "Peep shares the bowl with him. Boss just rolls his eyes."
+            ],
+            "tr": [
+              "Boss ve Peep mavi kabın yanında gururla duruyor.",
+              "Bugün çiftliği korumak için bir korkuluk yapıyorlar.",
+              "Peep son düğümü atıyor. Mükemmel!",
+              "Ama kedi Tubby etrafta sinsice dolaşıyor.",
+              "Korkuluğa dürtüyor ve şapka yere düşüyor!",
+              "Tubby şapkayı ve ceketi giyiyor. Artık o bir korkuluk!",
+              "Boss ve Peep tam yanından geçiyor. Çok şaşkınlar.",
+              "Küçük bir kuş şapkasına konuyor. Tubby kıpırdamadan duruyor.",
+              "Ah... ah... HAPŞU! Her yer toz ve saman!",
+              "Yakalandın! Boss ve Peep, Tubby'yi ahırın etrafında kovalıyor.",
+              "Peep kabı onunla paylaşıyor. Boss sadece gözlerini deviriyor."
+            ],
+            "es": [
+              "Boss y Peep están orgullosos junto al cuenco azul.",
+              "Hoy construyen un espantapájaros para cuidar la granja.",
+              "Peep ata el último nudo. ¡Perfecto!",
+              "Pero Tubby, el gato, anda merodeando.",
+              "Pincha al espantapájaros, ¡y el sombrero se cae!",
+              "Tubby se pone el sombrero y el abrigo. ¡Ahora él es el espantapájaros!",
+              "Boss y Peep pasan justo a su lado. Muy confundidos.",
+              "Un pajarito se posa en su sombrero. Tubby se queda quietísimo.",
+              "Ah... ah... ¡ACHÚS! ¡Polvo y paja por todas partes!",
+              "¡Descubierto! Boss y Peep persiguen a Tubby por el granero.",
+              "Peep comparte el cuenco con él. Boss solo pone los ojos en blanco."
+            ],
+            "fr": [
+              "Boss et Peep se tiennent fièrement près de la gamelle bleue.",
+              "Aujourd'hui, ils construisent un épouvantail pour garder la ferme.",
+              "Peep fait le dernier nœud. Parfait !",
+              "Mais Tubby le chat rôde sournoisement.",
+              "Il pique l'épouvantail, et le chapeau tombe !",
+              "Tubby enfile le chapeau et le manteau. C'est lui l'épouvantail, maintenant !",
+              "Boss et Peep passent juste à côté de lui. Très perplexes.",
+              "Un petit oiseau se pose sur son chapeau. Tubby reste immobile.",
+              "Ah... ah... ATCHOUM ! De la poussière et de la paille partout !",
+              "Démasqué ! Boss et Peep poursuivent Tubby autour de la grange.",
+              "Peep partage la gamelle avec lui. Boss lève simplement les yeux au ciel."
+            ],
+            "de": [
+              "Boss und Peep stehen stolz neben dem blauen Napf.",
+              "Heute bauen sie eine Vogelscheuche, die den Hof bewacht.",
+              "Peep macht den letzten Knoten. Perfekt!",
+              "Aber Tubby, der Kater, schleicht herum.",
+              "Er stupst die Vogelscheuche an, und der Hut fällt herunter!",
+              "Tubby probiert Hut und Mantel an. Jetzt ist er die Vogelscheuche!",
+              "Boss und Peep laufen direkt an ihm vorbei. Ganz verwirrt.",
+              "Ein kleiner Vogel landet auf seinem Hut. Tubby hält ganz still.",
+              "Ah... ah... HATSCHI! Staub und Stroh überall!",
+              "Erwischt! Boss und Peep jagen Tubby um die Scheune.",
+              "Peep teilt den Napf mit ihm. Boss verdreht nur die Augen."
+            ],
+            "it": [
+              "Boss e Peep stanno fieri accanto alla ciotola blu.",
+              "Oggi costruiscono uno spaventapasseri per proteggere la fattoria.",
+              "Peep fa l'ultimo nodo. Perfetto!",
+              "Ma Tubby, il gatto, si aggira di nascosto.",
+              "Punzecchia lo spaventapasseri, e il cappello cade!",
+              "Tubby indossa cappello e cappotto. Ora lo spaventapasseri è lui!",
+              "Boss e Peep gli passano accanto. Molto confusi.",
+              "Un uccellino si posa sul suo cappello. Tubby resta immobile.",
+              "Ah... ah... ECCIÙ! Polvere e paglia dappertutto!",
+              "Scoperto! Boss e Peep inseguono Tubby intorno al fienile.",
+              "Peep divide la ciotola con lui. Boss alza solo gli occhi al cielo."
+            ],
+            "pt": [
+              "Boss e Peep ficam orgulhosos ao lado da tigela azul.",
+              "Hoje eles constroem um espantalho para proteger a fazenda.",
+              "Peep dá o último nó. Perfeito!",
+              "Mas Tubby, o gato, anda rondando escondido.",
+              "Ele cutuca o espantalho, e o chapéu cai!",
+              "Tubby veste o chapéu e o casaco. Agora ele é o espantalho!",
+              "Boss e Peep passam bem ao lado dele. Muito confusos.",
+              "Um passarinho pousa no chapéu dele. Tubby fica imóvel.",
+              "Ah... ah... ATCHIM! Poeira e palha por todo lado!",
+              "Pego! Boss e Peep perseguem Tubby pelo celeiro.",
+              "Peep divide a tigela com ele. Boss só revira os olhos."
+            ],
+            "ru": [
+              "Boss и Peep гордо стоят у синей миски.",
+              "Сегодня они делают пугало, чтобы охранять ферму.",
+              "Peep завязывает последний узел. Отлично!",
+              "Но кот Tubby крадётся поблизости.",
+              "Он тычет пугало, и шляпа падает!",
+              "Tubby надевает шляпу и пальто. Теперь пугало — это он!",
+              "Boss и Peep проходят прямо мимо. Они сбиты с толку.",
+              "Маленькая птичка садится на его шляпу. Tubby замирает.",
+              "А... а... АПЧХИ! Повсюду пыль и солома!",
+              "Попался! Boss и Peep гоняют Tubby вокруг сарая.",
+              "Peep делится с ним миской. Boss просто закатывает глаза."
+            ],
+            "ar": [
+              "يقف Boss وPeep بفخر بجانب الوعاء الأزرق.",
+              "اليوم يبنيان فزاعة لحراسة المزرعة.",
+              "تربط Peep العقدة الأخيرة. رائع!",
+              "لكن القط Tubby يتسلل في الأرجاء.",
+              "يدفع الفزاعة، فيسقط القبعة!",
+              "يجرّب Tubby القبعة والمعطف. أصبح هو الفزاعة الآن!",
+              "يمرّ Boss وPeep بجانبه تمامًا. في حيرة شديدة.",
+              "يحطّ عصفور صغير على قبعته. يبقى Tubby ساكنًا تمامًا.",
+              "آه... آه... عطسة! غبار وقش في كل مكان!",
+              "انكشف أمرك! يطارد Boss وPeep القط Tubby حول الحظيرة.",
+              "تتقاسم Peep الوعاء معه. أما Boss فيدير عينيه فقط."
+            ],
+            "hi": [
+              "Boss और Peep नीले कटोरे के पास गर्व से खड़े हैं।",
+              "आज वे खेत की रखवाली के लिए एक बिजूका बना रहे हैं।",
+              "Peep आख़िरी गाँठ बाँधती है। एकदम बढ़िया!",
+              "पर बिल्ला Tubby चुपके से घूम रहा है।",
+              "वह बिजूका को कोंचता है, और टोपी गिर जाती है!",
+              "Tubby टोपी और कोट पहन लेता है। अब वही बिजूका है!",
+              "Boss और Peep ठीक उसके पास से गुज़रते हैं। बहुत उलझन में।",
+              "एक छोटी चिड़िया उसकी टोपी पर बैठती है। Tubby बिल्कुल स्थिर रहता है।",
+              "आ... आ... आछीं! हर तरफ़ धूल और भूसा!",
+              "पकड़ा गया! Boss और Peep, Tubby को खलिहान के चारों ओर दौड़ाते हैं।",
+              "Peep कटोरा उसके साथ बाँट लेती है। Boss बस आँखें घुमा देता है।"
+            ],
+            "ja": [
+              "BossとPeepは、青いお皿のそばで誇らしげに立っています。",
+              "今日は農場を守るために、かかしを作っています。",
+              "Peepが最後の結び目をきゅっ。かんぺき！",
+              "でも、ねこのTubbyがこっそりうろうろ。",
+              "かかしをつつくと、帽子がぽとり！",
+              "Tubbyは帽子とコートを着ました。今度は彼がかかしです！",
+              "BossとPeepは、すぐそばを通りすぎます。わけがわかりません。",
+              "小鳥が帽子にとまります。Tubbyはじっとしています。",
+              "は…は…ハクション！ほこりとわらが飛び散ります！",
+              "見つかった！BossとPeepは、納屋のまわりでTubbyを追いかけます。",
+              "Peepはお皿をわけてあげます。Bossはやれやれと目をまわします。"
+            ],
+            "ko": [
+              "Boss와 Peep이 파란 그릇 옆에 당당히 서 있어요.",
+              "오늘은 농장을 지킬 허수아비를 만들어요.",
+              "Peep이 마지막 매듭을 묶어요. 완벽해요!",
+              "그런데 고양이 Tubby가 살금살금 돌아다녀요.",
+              "허수아비를 콕 찌르자 모자가 툭 떨어져요!",
+              "Tubby가 모자와 코트를 입어요. 이제 그가 허수아비예요!",
+              "Boss와 Peep이 바로 옆을 지나가요. 어리둥절해요.",
+              "작은 새가 모자 위에 앉아요. Tubby는 꼼짝 않고 있어요.",
+              "아... 아... 에취! 먼지와 짚이 사방에 날려요!",
+              "딱 걸렸다! Boss와 Peep이 헛간 주위로 Tubby를 쫓아요.",
+              "Peep이 그릇을 나눠 줘요. Boss는 그저 눈을 굴려요."
+            ],
+            "zh": [
+              "Boss和Peep骄傲地站在蓝色碗旁边。",
+              "今天它们要做一个稻草人来看守农场。",
+              "Peep系好最后一个结。完美！",
+              "可是小猫Tubby正在偷偷溜达。",
+              "它戳了戳稻草人，帽子掉了下来！",
+              "Tubby戴上帽子和外套。现在它就是稻草人啦！",
+              "Boss和Peep从它身边走过，一头雾水。",
+              "一只小鸟落在它的帽子上。Tubby一动不动。",
+              "啊……啊……阿嚏！到处都是灰尘和稻草！",
+              "被发现啦！Boss和Peep围着谷仓追赶Tubby。",
+              "Peep和它分享碗里的食物。Boss只是翻了个白眼。"
+            ],
+            "id": [
+              "Boss dan Peep berdiri bangga di dekat mangkuk biru.",
+              "Hari ini mereka membuat orang-orangan sawah untuk menjaga peternakan.",
+              "Peep mengikat simpul terakhir. Sempurna!",
+              "Tapi Tubby si kucing menyelinap ke sana kemari.",
+              "Ia menyodok orang-orangan sawah, dan topinya jatuh!",
+              "Tubby memakai topi dan mantel. Sekarang dialah orang-orangan sawahnya!",
+              "Boss dan Peep berjalan tepat melewatinya. Sangat bingung.",
+              "Seekor burung kecil hinggap di topinya. Tubby diam tak bergerak.",
+              "Ah... ah... HATSYI! Debu dan jerami di mana-mana!",
+              "Ketahuan! Boss dan Peep mengejar Tubby mengelilingi lumbung.",
+              "Peep berbagi mangkuk dengannya. Boss hanya memutar bola matanya."
+            ],
+            "vi": [
+              "Boss và Peep đứng tự hào bên cạnh cái bát xanh.",
+              "Hôm nay chúng làm một con bù nhìn để canh giữ trang trại.",
+              "Peep thắt nút cuối cùng. Hoàn hảo!",
+              "Nhưng chú mèo Tubby đang lén lút đi quanh.",
+              "Nó chọc vào con bù nhìn, và chiếc mũ rơi xuống!",
+              "Tubby đội mũ và mặc áo khoác. Giờ nó là bù nhìn!",
+              "Boss và Peep đi ngay cạnh nó. Rất bối rối.",
+              "Một chú chim nhỏ đậu lên mũ nó. Tubby đứng yên không nhúc nhích.",
+              "A... a... HẮT XÌ! Bụi và rơm bay khắp nơi!",
+              "Bị lộ rồi! Boss và Peep đuổi Tubby quanh nhà kho.",
+              "Peep chia bát cho nó. Boss chỉ biết đảo mắt."
+            ],
+            "bn": [
+              "Boss আর Peep নীল বাটির পাশে গর্বভরে দাঁড়িয়ে আছে।",
+              "আজ তারা খামার পাহারা দিতে একটা কাকতাড়ুয়া বানাচ্ছে।",
+              "Peep শেষ গিঁটটা বাঁধে। একদম নিখুঁত!",
+              "কিন্তু বিড়াল Tubby চুপিচুপি ঘুরছে।",
+              "সে কাকতাড়ুয়াকে খোঁচা দেয়, আর টুপিটা পড়ে যায়!",
+              "Tubby টুপি আর কোট পরে নেয়। এখন সে-ই কাকতাড়ুয়া!",
+              "Boss আর Peep ঠিক তার পাশ দিয়ে হেঁটে যায়। খুব অবাক।",
+              "একটা ছোট পাখি তার টুপিতে বসে। Tubby নড়াচড়া না করে থাকে।",
+              "আ... আ... হাঁচ্চি! চারদিকে ধুলো আর খড়!",
+              "ধরা পড়েছে! Boss আর Peep গোয়ালঘরের চারপাশে Tubby-কে তাড়া করে।",
+              "Peep তার সাথে বাটি ভাগ করে নেয়। Boss শুধু চোখ ঘোরায়।"
+            ],
+            "ur": [
+              "Boss اور Peep نیلے برتن کے پاس فخر سے کھڑے ہیں۔",
+              "آج وہ فارم کی حفاظت کے لیے ایک بجوکا بنا رہے ہیں۔",
+              "Peep آخری گانٹھ باندھتی ہے۔ بہترین!",
+              "لیکن بلا Tubby چپکے چپکے گھوم رہا ہے۔",
+              "وہ بجوکے کو کچوکا دیتا ہے، اور ٹوپی گر جاتی ہے!",
+              "Tubby ٹوپی اور کوٹ پہن لیتا ہے۔ اب وہی بجوکا ہے!",
+              "Boss اور Peep بالکل اس کے پاس سے گزرتے ہیں۔ بہت الجھن میں۔",
+              "ایک چھوٹی چڑیا اس کی ٹوپی پر بیٹھ جاتی ہے۔ Tubby بالکل ساکت رہتا ہے۔",
+              "آ... آ... آچھیں! ہر طرف مٹی اور بھوسا!",
+              "پکڑا گیا! Boss اور Peep، Tubby کو گودام کے گرد دوڑاتے ہیں۔",
+              "Peep برتن اس کے ساتھ بانٹ لیتی ہے۔ Boss بس آنکھیں گھما دیتا ہے۔"
+            ],
+            "ta": [
+              "Boss மற்றும் Peep நீலக் கிண்ணத்தின் அருகே பெருமையுடன் நிற்கின்றன.",
+              "இன்று அவை பண்ணையைக் காக்க ஒரு சோளக்கொல்லை பொம்மை செய்கின்றன.",
+              "Peep கடைசி முடிச்சைப் போடுகிறது. அருமை!",
+              "ஆனால் பூனை Tubby பதுங்கிப் பதுங்கி சுற்றுகிறது.",
+              "அது பொம்மையைக் குத்துகிறது, தொப்பி கீழே விழுகிறது!",
+              "Tubby தொப்பியையும் கோட்டையும் அணிகிறது. இப்போது அதுவே பொம்மை!",
+              "Boss மற்றும் Peep அதன் அருகிலேயே நடந்து செல்கின்றன. மிகவும் குழப்பம்.",
+              "ஒரு சிறிய பறவை அதன் தொப்பியில் அமர்கிறது. Tubby அசையாமல் இருக்கிறது.",
+              "ஆ... ஆ... ஆச்சூ! எங்கும் தூசியும் வைக்கோலும்!",
+              "பிடிபட்டாய்! Boss மற்றும் Peep, Tubby-ஐ கொட்டகையைச் சுற்றி துரத்துகின்றன.",
+              "Peep கிண்ணத்தை அதனுடன் பகிர்கிறது. Boss கண்களை உருட்டுகிறது."
+            ],
+            "te": [
+              "Boss, Peep నీలి గిన్నె దగ్గర గర్వంగా నిలబడ్డాయి.",
+              "ఈరోజు అవి పొలాన్ని కాపాడడానికి దిష్టిబొమ్మ తయారు చేస్తున్నాయి.",
+              "Peep చివరి ముడి వేస్తుంది. అద్భుతం!",
+              "కానీ పిల్లి Tubby దొంగచాటుగా తిరుగుతోంది.",
+              "అది దిష్టిబొమ్మను పొడుస్తుంది, టోపీ కింద పడుతుంది!",
+              "Tubby టోపీ, కోటు వేసుకుంటుంది. ఇప్పుడు అదే దిష్టిబొమ్మ!",
+              "Boss, Peep దాని పక్క నుంచే నడుస్తాయి. చాలా అయోమయంగా.",
+              "ఒక చిన్న పక్షి దాని టోపీపై వాలుతుంది. Tubby కదలకుండా ఉంటుంది.",
+              "ఆ... ఆ... ఆచ్చూ! ఎక్కడ చూసినా దుమ్ము, గడ్డి!",
+              "దొరికిపోయావు! Boss, Peep కొట్టం చుట్టూ Tubby ని తరుముతాయి.",
+              "Peep గిన్నెను దానితో పంచుకుంటుంది. Boss కళ్ళు తిప్పుతుంది."
+            ],
+            "mr": [
+              "Boss आणि Peep निळ्या वाटीजवळ अभिमानाने उभे आहेत.",
+              "आज ते शेताचे रक्षण करण्यासाठी एक बुजगावणे बनवत आहेत.",
+              "Peep शेवटची गाठ बांधते. अगदी परफेक्ट!",
+              "पण बोका Tubby लपूनछपून फिरत आहे.",
+              "तो बुजगावण्याला टोचतो, आणि टोपी खाली पडते!",
+              "Tubby टोपी आणि कोट घालतो. आता तोच बुजगावणे आहे!",
+              "Boss आणि Peep अगदी त्याच्या शेजारून जातात. खूप गोंधळलेले.",
+              "एक छोटा पक्षी त्याच्या टोपीवर बसतो. Tubby अजिबात हलत नाही.",
+              "आ... आ... आक्छी! सगळीकडे धूळ आणि गवत!",
+              "पकडला गेलास! Boss आणि Peep गोठ्याभोवती Tubby चा पाठलाग करतात.",
+              "Peep वाटी त्याच्यासोबत वाटून घेते. Boss फक्त डोळे फिरवतो."
             ]
           }
         }

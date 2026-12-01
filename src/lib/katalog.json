@@ -200,7 +200,7 @@
       "name": "The Chicken Gang",
       "tr": "Mahallenin tavuk çetesi, mama kabını gelen her yabancıya karşı korur. Anlatıcılı, 20 dilde altyazılı, 1 dakikalık komik bölümler.",
       "en": "A gang of street chickens guards the cat food bowl from every newcomer. Narrated one-minute slapstick episodes in English with 20-language subtitles.",
-      "episodes": 3,
+      "episodes": 4,
       "loc": {
         "de": "Eine Bande Straßenhühner verteidigt den Katzenfutternapf gegen jeden Neuankömmling. Wortlose Ein-Minuten-Slapstick-Folgen, in jeder Sprache lustig.",
         "fr": "Une bande de poules de quartier protège la gamelle des chats contre chaque intrus. Des épisodes burlesques d'une minute, sans paroles, drôles dans toutes les langues.",
@@ -1101,6 +1101,292 @@
               "आ... आ... आक्छी! सगळीकडे धूळ आणि गवत!",
               "पकडला गेलास! Boss आणि Peep गोठ्याभोवती Tubby चा पाठलाग करतात.",
               "Peep वाटी त्याच्यासोबत वाटून घेते. Boss फक्त डोळे फिरवतो."
+            ]
+          }
+        },
+        "4": {
+          "cues": [
+            [
+              0.35,
+              3.24
+            ],
+            [
+              5.59,
+              8.85
+            ],
+            [
+              10.71,
+              14.49
+            ],
+            [
+              15.83,
+              18.16
+            ],
+            [
+              20.95,
+              23.9
+            ],
+            [
+              26.07,
+              29.38
+            ],
+            [
+              31.19,
+              33.96
+            ],
+            [
+              36.31,
+              38.7
+            ],
+            [
+              41.43,
+              45.2
+            ],
+            [
+              46.55,
+              50.19
+            ]
+          ],
+          "text": {
+            "en": [
+              "Boss and Peep stand proudly by the blue bowl.",
+              "Suddenly, a huge speckled egg rolls up to their feet.",
+              "Tubby the cat tries to push it away, but the egg rolls right over him!",
+              "Boss and Peep sit on the egg to keep it warm.",
+              "Crack! A tiny fluffy duckling pops out.",
+              "The duckling thinks Boss is its mother, and follows him everywhere.",
+              "Boss is confused, and a little embarrassed.",
+              "Tubby sneaks over to grab the duckling's bread crumb.",
+              "But the duckling chases Tubby around the barn, and Peep laughs!",
+              "At last, the whole gang rests together, and shares a snack."
+            ],
+            "tr": [
+              "Boss ve Peep mavi kabın yanında gururla duruyor.",
+              "Birden kocaman benekli bir yumurta ayaklarının dibine yuvarlanıyor.",
+              "Kedi Tubby onu itmeye çalışıyor ama yumurta tam üstünden geçiyor!",
+              "Boss ve Peep yumurtayı sıcak tutmak için üzerine oturuyor.",
+              "Çıt! Minik, tüylü bir ördek yavrusu çıkıyor.",
+              "Ördek yavrusu Boss'u annesi sanıyor ve her yerde onu takip ediyor.",
+              "Boss şaşkın ve biraz utangaç.",
+              "Tubby ördek yavrusunun ekmek kırıntısını kapmak için sinsice yaklaşıyor.",
+              "Ama ördek yavrusu Tubby'yi ahırın etrafında kovalıyor, Peep ise gülüyor!",
+              "Sonunda bütün çete bir arada dinleniyor ve atıştırmalığı paylaşıyor."
+            ],
+            "es": [
+              "Boss y Peep están orgullosos junto al cuenco azul.",
+              "De pronto, un huevo enorme y moteado rueda hasta sus pies.",
+              "El gato Tubby intenta apartarlo, ¡pero el huevo le pasa por encima!",
+              "Boss y Peep se sientan sobre el huevo para mantenerlo caliente.",
+              "¡Crac! Sale un patito diminuto y esponjoso.",
+              "El patito cree que Boss es su mamá y lo sigue a todas partes.",
+              "Boss está confundido y un poco avergonzado.",
+              "Tubby se acerca a hurtadillas para agarrar la miga de pan del patito.",
+              "¡Pero el patito persigue a Tubby alrededor del granero, y Peep se ríe!",
+              "Por fin, toda la pandilla descansa junta y comparte un bocadillo."
+            ],
+            "fr": [
+              "Boss et Peep se tiennent fièrement près de la gamelle bleue.",
+              "Soudain, un énorme œuf tacheté roule jusqu'à leurs pieds.",
+              "Tubby le chat essaie de le repousser, mais l'œuf lui roule dessus !",
+              "Boss et Peep s'assoient sur l'œuf pour le garder au chaud.",
+              "Crac ! Un minuscule caneton duveteux apparaît.",
+              "Le caneton croit que Boss est sa maman et le suit partout.",
+              "Boss est perdu, et un peu gêné.",
+              "Tubby s'approche en douce pour voler la miette de pain du caneton.",
+              "Mais le caneton poursuit Tubby autour de la grange, et Peep rit !",
+              "Enfin, toute la bande se repose ensemble et partage une collation."
+            ],
+            "de": [
+              "Boss und Peep stehen stolz neben dem blauen Napf.",
+              "Plötzlich rollt ein riesiges gesprenkeltes Ei vor ihre Füße.",
+              "Kater Tubby versucht, es wegzuschieben, aber das Ei rollt über ihn drüber!",
+              "Boss und Peep setzen sich auf das Ei, um es warm zu halten.",
+              "Knack! Ein winziges flauschiges Entenküken schlüpft.",
+              "Das Küken hält Boss für seine Mama und folgt ihm überallhin.",
+              "Boss ist verwirrt und ein bisschen verlegen.",
+              "Tubby schleicht sich heran, um dem Küken den Brotkrümel zu klauen.",
+              "Aber das Küken jagt Tubby um die Scheune, und Peep lacht!",
+              "Endlich ruht die ganze Bande zusammen und teilt sich einen Snack."
+            ],
+            "it": [
+              "Boss e Peep stanno fieri accanto alla ciotola blu.",
+              "All'improvviso, un enorme uovo maculato rotola ai loro piedi.",
+              "Il gatto Tubby prova a spingerlo via, ma l'uovo gli rotola addosso!",
+              "Boss e Peep si siedono sull'uovo per tenerlo al caldo.",
+              "Crac! Spunta un minuscolo anatroccolo soffice.",
+              "L'anatroccolo crede che Boss sia la sua mamma e lo segue ovunque.",
+              "Boss è confuso e un po' imbarazzato.",
+              "Tubby si avvicina di nascosto per prendere la briciola di pane dell'anatroccolo.",
+              "Ma l'anatroccolo insegue Tubby intorno al fienile, e Peep ride!",
+              "Finalmente tutta la banda riposa insieme e condivide uno spuntino."
+            ],
+            "pt": [
+              "Boss e Peep ficam orgulhosos ao lado da tigela azul.",
+              "De repente, um ovo enorme e pintado rola até os pés deles.",
+              "O gato Tubby tenta empurrá-lo, mas o ovo rola por cima dele!",
+              "Boss e Peep sentam no ovo para mantê-lo aquecido.",
+              "Crac! Sai um patinho minúsculo e fofinho.",
+              "O patinho acha que Boss é a mãe dele e o segue por toda parte.",
+              "Boss está confuso e um pouco envergonhado.",
+              "Tubby se esgueira para pegar a migalha de pão do patinho.",
+              "Mas o patinho persegue Tubby pelo celeiro, e Peep ri!",
+              "Enfim, a turma toda descansa junta e divide um lanche."
+            ],
+            "ru": [
+              "Boss и Peep гордо стоят у синей миски.",
+              "Вдруг к их ногам подкатывается огромное пёстрое яйцо.",
+              "Кот Tubby пытается оттолкнуть его, но яйцо катится прямо по нему!",
+              "Boss и Peep садятся на яйцо, чтобы согреть его.",
+              "Хрясь! Появляется крошечный пушистый утёнок.",
+              "Утёнок думает, что Boss — его мама, и ходит за ним повсюду.",
+              "Boss растерян и немного смущён.",
+              "Tubby подкрадывается, чтобы стащить хлебную крошку утёнка.",
+              "Но утёнок гоняет Tubby вокруг сарая, а Peep смеётся!",
+              "Наконец вся банда отдыхает вместе и делится перекусом."
+            ],
+            "ar": [
+              "يقف Boss وPeep بفخر بجانب الوعاء الأزرق.",
+              "فجأة تتدحرج بيضة ضخمة مرقّطة إلى أقدامهما.",
+              "يحاول القط Tubby دفعها بعيدًا، لكن البيضة تتدحرج فوقه مباشرة!",
+              "يجلس Boss وPeep على البيضة ليُبقياها دافئة.",
+              "طَق! يخرج بط صغير ناعم الزغب.",
+              "يظن البط الصغير أن Boss هو أمه ويتبعه في كل مكان.",
+              "يشعر Boss بالحيرة وقليل من الإحراج.",
+              "يتسلل Tubby ليخطف فتات الخبز من البط الصغير.",
+              "لكن البط الصغير يطارد Tubby حول الحظيرة، وPeep تضحك!",
+              "أخيرًا تستريح العصابة كلها معًا وتتشارك وجبة خفيفة."
+            ],
+            "hi": [
+              "Boss और Peep नीले कटोरे के पास गर्व से खड़े हैं।",
+              "अचानक एक विशाल चित्तीदार अंडा लुढ़कता हुआ उनके पैरों तक आ जाता है।",
+              "बिल्ला Tubby उसे धकेलने की कोशिश करता है, पर अंडा उसके ऊपर से लुढ़क जाता है!",
+              "Boss और Peep अंडे को गर्म रखने के लिए उस पर बैठ जाते हैं।",
+              "चटाक! एक नन्हा रोएँदार बत्तख का बच्चा बाहर निकलता है।",
+              "बत्तख का बच्चा Boss को अपनी माँ समझता है और हर जगह उसके पीछे चलता है।",
+              "Boss उलझन में है, और थोड़ा शर्मिंदा भी।",
+              "Tubby चुपके से बत्तख के बच्चे का ब्रेड का टुकड़ा झपटने आता है।",
+              "पर बत्तख का बच्चा Tubby को खलिहान के चारों ओर दौड़ाता है, और Peep हँसती है!",
+              "आख़िरकार पूरा गिरोह साथ आराम करता है और नाश्ता बाँट लेता है।"
+            ],
+            "ja": [
+              "BossとPeepは、青いお皿のそばで誇らしげに立っています。",
+              "とつぜん、大きなまだら模様のたまごが足もとにころがってきました。",
+              "ねこのTubbyがおしのけようとしますが、たまごは彼の上をころがります！",
+              "BossとPeepは、たまごをあたためようと、その上にすわります。",
+              "ぴしっ！小さくてふわふわのアヒルのひなが出てきました。",
+              "ひなはBossをお母さんだと思って、どこへでもついていきます。",
+              "Bossはこんらんして、ちょっとはずかしそう。",
+              "Tubbyは、ひなのパンくずをこっそりねらいます。",
+              "でも、ひなはTubbyを納屋のまわりで追いかけ、Peepは大笑い！",
+              "やっと、みんなでいっしょにひと休み。おやつもわけあいます。"
+            ],
+            "ko": [
+              "Boss와 Peep이 파란 그릇 옆에 당당히 서 있어요.",
+              "갑자기 커다란 얼룩무늬 알이 발 앞으로 굴러와요.",
+              "고양이 Tubby가 알을 밀어내려 하지만 알이 그 위로 굴러가요!",
+              "Boss와 Peep은 알을 따뜻하게 하려고 그 위에 앉아요.",
+              "톡! 작고 보송보송한 아기 오리가 나와요.",
+              "아기 오리는 Boss를 엄마라고 생각하고 어디든 따라다녀요.",
+              "Boss는 어리둥절하고 조금 부끄러워요.",
+              "Tubby가 살금살금 다가가 아기 오리의 빵 부스러기를 노려요.",
+              "하지만 아기 오리가 헛간 주위로 Tubby를 쫓고, Peep은 깔깔 웃어요!",
+              "마침내 모두 함께 쉬면서 간식을 나눠 먹어요."
+            ],
+            "zh": [
+              "Boss和Peep骄傲地站在蓝色碗旁边。",
+              "突然，一颗巨大的斑点蛋滚到了它们脚边。",
+              "小猫Tubby想把它推开，可是蛋直接从它身上滚了过去！",
+              "Boss和Peep坐到蛋上，给它保暖。",
+              "啪！一只毛茸茸的小鸭子钻了出来。",
+              "小鸭子以为Boss是它的妈妈，到哪儿都跟着它。",
+              "Boss一脸困惑，还有点不好意思。",
+              "Tubby偷偷溜过去，想抢小鸭子的面包屑。",
+              "可是小鸭子围着谷仓追着Tubby跑，Peep哈哈大笑！",
+              "终于，大家一起休息，还分享了点心。"
+            ],
+            "id": [
+              "Boss dan Peep berdiri bangga di dekat mangkuk biru.",
+              "Tiba-tiba, sebutir telur besar berbintik menggelinding ke kaki mereka.",
+              "Kucing Tubby mencoba mendorongnya, tapi telur itu menggelinding menindihnya!",
+              "Boss dan Peep duduk di atas telur agar tetap hangat.",
+              "Krak! Seekor anak bebek kecil berbulu halus keluar.",
+              "Anak bebek mengira Boss adalah ibunya dan mengikutinya ke mana-mana.",
+              "Boss bingung dan sedikit malu.",
+              "Tubby mengendap-endap untuk merebut remah roti si anak bebek.",
+              "Tapi anak bebek mengejar Tubby mengelilingi lumbung, dan Peep tertawa!",
+              "Akhirnya seluruh geng beristirahat bersama dan berbagi camilan."
+            ],
+            "vi": [
+              "Boss và Peep đứng tự hào bên cạnh cái bát xanh.",
+              "Bỗng một quả trứng lớn có đốm lăn đến chân chúng.",
+              "Mèo Tubby cố đẩy nó đi, nhưng quả trứng lăn qua người nó!",
+              "Boss và Peep ngồi lên quả trứng để giữ ấm.",
+              "Rắc! Một chú vịt con bé xíu, lông mềm chui ra.",
+              "Vịt con tưởng Boss là mẹ và theo nó khắp nơi.",
+              "Boss bối rối và hơi ngượng.",
+              "Tubby rón rén đến để lấy vụn bánh mì của vịt con.",
+              "Nhưng vịt con đuổi Tubby quanh nhà kho, còn Peep thì cười!",
+              "Cuối cùng cả băng nghỉ ngơi bên nhau và chia nhau một bữa ăn nhẹ."
+            ],
+            "bn": [
+              "Boss আর Peep নীল বাটির পাশে গর্বভরে দাঁড়িয়ে আছে।",
+              "হঠাৎ একটা বিশাল ছিটেফোঁটা দাগের ডিম গড়িয়ে তাদের পায়ের কাছে আসে।",
+              "বিড়াল Tubby ডিমটা ঠেলে সরাতে চায়, কিন্তু ডিমটা তার ওপর দিয়েই গড়িয়ে যায়!",
+              "Boss আর Peep ডিমটা গরম রাখতে তার ওপর বসে।",
+              "মট! একটা ছোট্ট তুলতুলে হাঁসের ছানা বেরিয়ে আসে।",
+              "হাঁসের ছানা ভাবে Boss-ই তার মা, আর সব জায়গায় তার পিছু পিছু যায়।",
+              "Boss হতবুদ্ধি, আর একটু লজ্জিতও।",
+              "Tubby চুপিচুপি এসে হাঁসের ছানার রুটির টুকরো ছিনিয়ে নিতে চায়।",
+              "কিন্তু হাঁসের ছানা Tubby-কে গোয়ালঘরের চারপাশে তাড়া করে, আর Peep হাসে!",
+              "অবশেষে পুরো দলটা একসাথে বিশ্রাম নেয় আর নাস্তা ভাগ করে খায়।"
+            ],
+            "ur": [
+              "Boss اور Peep نیلے برتن کے پاس فخر سے کھڑے ہیں۔",
+              "اچانک ایک بڑا چتکبرا انڈا لڑھک کر ان کے پیروں تک آ جاتا ہے۔",
+              "بلا Tubby اسے ہٹانے کی کوشش کرتا ہے، مگر انڈا اس کے اوپر سے لڑھک جاتا ہے!",
+              "Boss اور Peep انڈے کو گرم رکھنے کے لیے اس پر بیٹھ جاتے ہیں۔",
+              "چٹاخ! ایک ننھا روئیں دار بطخ کا بچہ باہر نکلتا ہے۔",
+              "بطخ کا بچہ Boss کو اپنی ماں سمجھتا ہے اور ہر جگہ اس کے پیچھے جاتا ہے۔",
+              "Boss الجھن میں ہے، اور تھوڑا شرمندہ بھی۔",
+              "Tubby چپکے سے بطخ کے بچے کے روٹی کے ٹکڑے کو جھپٹنے آتا ہے۔",
+              "مگر بطخ کا بچہ Tubby کو گودام کے گرد دوڑاتا ہے، اور Peep ہنستی ہے!",
+              "آخرکار پورا گروہ ساتھ آرام کرتا ہے اور ناشتہ بانٹ لیتا ہے۔"
+            ],
+            "ta": [
+              "Boss மற்றும் Peep நீலக் கிண்ணத்தின் அருகே பெருமையுடன் நிற்கின்றன.",
+              "திடீரென ஒரு பெரிய புள்ளி முட்டை உருண்டு அவற்றின் காலடியில் வருகிறது.",
+              "பூனை Tubby அதைத் தள்ள முயல்கிறது, ஆனால் முட்டை அதன் மேலேயே உருண்டு செல்கிறது!",
+              "Boss மற்றும் Peep முட்டையைச் சூடாக வைக்க அதன் மேல் அமர்கின்றன.",
+              "படார்! ஒரு சிறிய பஞ்சு போன்ற வாத்துக்குஞ்சு வெளியே வருகிறது.",
+              "வாத்துக்குஞ்சு Boss தான் தன் அம்மா என்று நினைத்து, எங்கும் அதைப் பின்தொடர்கிறது.",
+              "Boss குழப்பத்திலும் சற்று வெட்கத்திலும் இருக்கிறது.",
+              "Tubby பதுங்கிச் சென்று வாத்துக்குஞ்சின் ரொட்டித் துண்டைப் பறிக்கப் பார்க்கிறது.",
+              "ஆனால் வாத்துக்குஞ்சு Tubby-ஐ கொட்டகையைச் சுற்றி துரத்துகிறது, Peep சிரிக்கிறது!",
+              "கடைசியில் முழுக் கும்பலும் ஒன்றாக ஓய்வெடுத்து, சிற்றுண்டியைப் பகிர்கிறது."
+            ],
+            "te": [
+              "Boss, Peep నీలి గిన్నె దగ్గర గర్వంగా నిలబడ్డాయి.",
+              "అకస్మాత్తుగా ఒక పెద్ద మచ్చల గుడ్డు వాటి కాళ్ల దగ్గరకు దొర్లుకుంటూ వస్తుంది.",
+              "పిల్లి Tubby దాన్ని తోసేయడానికి చూస్తుంది, కానీ గుడ్డు దాని మీదుగానే దొర్లిపోతుంది!",
+              "Boss, Peep గుడ్డును వెచ్చగా ఉంచడానికి దానిపై కూర్చుంటాయి.",
+              "టప్! ఒక చిన్న మెత్తని బాతు పిల్ల బయటకు వస్తుంది.",
+              "బాతు పిల్ల Boss నే తన అమ్మ అనుకుని ఎక్కడికైనా వెంట వెళ్తుంది.",
+              "Boss అయోమయంలో, కొంచెం సిగ్గుతో ఉంది.",
+              "Tubby దొంగచాటుగా వెళ్లి బాతు పిల్ల రొట్టె ముక్కను లాక్కోవాలని చూస్తుంది.",
+              "కానీ బాతు పిల్ల Tubby ని కొట్టం చుట్టూ తరుముతుంది, Peep నవ్వుతుంది!",
+              "చివరికి ముఠా అంతా కలిసి విశ్రాంతి తీసుకుని, చిరుతిండి పంచుకుంటాయి."
+            ],
+            "mr": [
+              "Boss आणि Peep निळ्या वाटीजवळ अभिमानाने उभे आहेत.",
+              "अचानक एक मोठे ठिपक्यांचे अंडे लोळत त्यांच्या पायाशी येते.",
+              "बोका Tubby ते ढकलण्याचा प्रयत्न करतो, पण अंडे त्याच्या अंगावरूनच लोळत जाते!",
+              "Boss आणि Peep अंडे उबदार ठेवण्यासाठी त्यावर बसतात.",
+              "तडाक! एक इवलेसे मऊ बदकाचे पिल्लू बाहेर येते.",
+              "पिल्लाला वाटते Boss हीच त्याची आई आहे आणि ते सगळीकडे त्याच्या मागे जाते.",
+              "Boss गोंधळलेला आणि थोडा बावरलेला आहे.",
+              "Tubby हळूच येऊन पिल्लाचा ब्रेडचा तुकडा हिसकावू पाहतो.",
+              "पण पिल्लू Tubby चा गोठ्याभोवती पाठलाग करते, आणि Peep हसते!",
+              "शेवटी सगळी टोळी एकत्र आराम करते आणि खाऊ वाटून घेते."
             ]
           }
         }

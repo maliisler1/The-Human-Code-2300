@@ -3103,5 +3103,13 @@
   {
     "hedef": "karakterler/tmp-ep1wide1",
     "video": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7534307423764889600/7534307423764889600_b656ab.mp4"
+  },
+  {
+    "hedef": "karakterler/tmp-ep1hall",
+    "video": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7534311402352173056/7534311402352173056_aed780.mp4"
+  },
+  {
+    "hedef": "karakterler/tmp-ep1ship",
+    "video": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7534311330326888448/7534311330326888448_b99686.mp4"
   }
 ]

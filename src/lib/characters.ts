@@ -169,6 +169,32 @@ export const nextMonthQuery = queryOptions({
   retry: 1,
 });
 
+/**
+ * Vitrinin başına alınacak dizi (dizi adresi). Depodaki katalogdan okunur; böylece yeni bölüm
+ * gelen dizi, uygulama güncellenmeden vitrinin ilk sırasına alınabilir.
+ */
+export function parseSpotlight(json: unknown): string | null {
+  const v = (json as { spotlight?: unknown } | null)?.spotlight;
+  return typeof v === "string" && /^[a-z0-9-]{1,60}$/.test(v) ? v : null;
+}
+
+export const BUNDLED_SPOTLIGHT: string | null = parseSpotlight(bundledCatalog);
+
+export const spotlightQuery = queryOptions({
+  queryKey: ["animations", "spotlight"],
+  queryFn: async (): Promise<string | null> => {
+    const json = await downloadCatalog();
+    return json ? parseSpotlight(json) : BUNDLED_SPOTLIGHT;
+  },
+  staleTime: 30 * 60_000,
+  retry: 1,
+});
+
+export function useSpotlight(): string | null {
+  const { data } = useQuery(spotlightQuery);
+  return data === undefined ? BUNDLED_SPOTLIGHT : data;
+}
+
 /** Köşede gösterilecek diziler: depodaki liste, yoksa uygulamayla gelen liste. */
 export function useNextMonth(): NextMonthSeries[] {
   return useQuery(nextMonthQuery).data ?? BUNDLED_NEXT_MONTH;

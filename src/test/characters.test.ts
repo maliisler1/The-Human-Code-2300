@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { BUNDLED_CATALOG, UPCOMING_CHARACTERS, catalogPaths, characterEpisode, parseCatalog, splitCharacters } from "@/lib/characters";
+import { BUNDLED_CATALOG, BUNDLED_SPOTLIGHT, UPCOMING_CHARACTERS, catalogPaths, characterEpisode, parseCatalog, parseSpotlight, splitCharacters } from "@/lib/characters";
 
 describe("animasyon kataloğu", () => {
   it("uygulamayla gelen katalogda 29 karakterin hepsi bölümlü", () => {
@@ -7,6 +7,13 @@ describe("animasyon kataloğu", () => {
     expect(featured.map((c) => c.key).slice(0, 5)).toEqual(["leon", "chicken-gang", "pim", "mia", "abram-hikayesi"]);
     expect(featured).toHaveLength(29);
     expect(soon).toHaveLength(0);
+  });
+  it("vitrinin başına alınacak dizi katalogdan okunur", () => {
+    expect(BUNDLED_SPOTLIGHT).toBe("the-human-code-2300");
+    expect(parseSpotlight({ spotlight: "leon" })).toBe("leon");
+    expect(parseSpotlight({ spotlight: "../x" })).toBeNull();
+    expect(parseSpotlight({})).toBeNull();
+    expect(parseSpotlight(null)).toBeNull();
   });
   it("depoya ulaşılamadığında afiş uygulamadan gelir, video bağlantısı boştur", () => {
     const bip = UPCOMING_CHARACTERS.find((c) => c.key === "bip")!;

@@ -183,7 +183,10 @@ function Index() {
         </div>
       )}
       {(legacy || nextMonth.length > 0) && (
-        <p className="mt-7 px-4 text-[11px] font-bold uppercase tracking-[0.2em] text-muted-foreground">{s("Çocuk animasyonları", "Kids' animations")}</p>
+        <div className="mt-7 px-4">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">{s("Büyümeyen çocuklar", "Kids at heart")}</p>
+          <p className="mt-0.5 text-xs text-muted-foreground">{s("Her yaşa uygun animasyonlar.", "Animations for every age.")}</p>
+        </div>
       )}
       {eps.length > 0 && (
         <section className="mt-5">

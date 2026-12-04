@@ -32,7 +32,7 @@ jobs:
               token = json.load(response)['value']
 
           def call(body):
-              request = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'}, method='POST')
+              request = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
               with urllib.request.urlopen(request, timeout=60) as response:
                   return json.load(response)
 
@@ -77,7 +77,7 @@ jobs:
                   tok['t'] = time.time()
               return tok['v']
           def call(body):
-              q = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token(), 'Content-Type': 'application/json'}, method='POST')
+              q = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token(), 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
               with urllib.request.urlopen(q, timeout=60) as resp: return json.load(resp)
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0
@@ -108,7 +108,7 @@ jobs:
           with urllib.request.urlopen(r, timeout=30) as resp: token = json.load(resp)['value']
           for f in sorted(glob.glob('diziler/*/dizi-metni.json')):
               body = open(f, 'rb').read()
-              q = urllib.request.Request(os.environ['APP_ENDPOINT'], data=body, headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'}, method='POST')
+              q = urllib.request.Request(os.environ['APP_ENDPOINT'], data=body, headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
               try:
                   with urllib.request.urlopen(q, timeout=60) as resp: print(f, resp.read()[:200])
               except urllib.error.HTTPError as e:

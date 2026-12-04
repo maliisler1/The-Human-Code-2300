@@ -14,6 +14,10 @@ on:
         description: "depo/ altındaki mp4 yolları (boşlukla ayrılmış)"
         required: true
         type: string
+      dil:
+        description: "dil kodu (en, tr …) ya da auto (dili kendisi bulur)"
+        required: false
+        default: en
 
 permissions:
   contents: read
@@ -37,6 +41,8 @@ jobs:
       - name: Yazıya dök
         env:
           DOSYALAR: ${{ inputs.dosyalar }}
+          WMODEL: ${{ inputs.model }}
+          DIL: ${{ inputs.dil }}
         run: |
           mkdir -p cikti
           python3 - <<'PY'
@@ -51,10 +57,11 @@ jobs:
           for f in liste:
               if not (f.startswith("depo/") and f.endswith(".mp4") and ".." not in f and os.path.exists(f)):
                   print("atlandı:", f); continue
-              r = m.transcribe(f, language="en", word_timestamps=True, condition_on_previous_text=False)
+              dil = os.environ.get("DIL") or "en"
+              r = m.transcribe(f, language=None if dil == "auto" else dil, word_timestamps=True, condition_on_previous_text=False)
               segs = [{"start": round(s["start"], 2), "end": round(s["end"], 2), "text": s["text"].strip(), "ns": round(s.get("no_speech_prob", 0), 2), "lp": round(s.get("avg_logprob", 0), 2)} for s in r["segments"]]
               out[f] = segs
-              print("##", f)
+              print("##", f, "dil=" + str(r.get("language")))
               for s in segs: print(f'{s["start"]:6.2f} {s["end"]:6.2f} ns={s["ns"]} lp={s["lp"]}  {s["text"]}')
           json.dump(out, open("cikti/altyazi.json", "w"), ensure_ascii=False, indent=1)
           if len(out) < 20:

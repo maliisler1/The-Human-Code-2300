@@ -23,7 +23,7 @@ jobs:
           APP_ENDPOINT: https://aimultiversecinema.com/api/public/github-episodes
         run: |
           python3 - <<'PY'
-          import glob, hashlib, json, os, re, subprocess, urllib.request
+          import glob, hashlib, json, os, re, subprocess, urllib.request, urllib.error, urllib.parse
 
           endpoint = os.environ['APP_ENDPOINT']
           oidc_url = os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=lovable-episode-import'
@@ -50,9 +50,13 @@ jobs:
               if prepared.get('skipped'):
                   print('Bölüm', match[1], 'zaten güncel')
                   continue
-              upload = urllib.request.Request(prepared['signedUrl'], data=content, headers={'Content-Type': 'video/mp4', 'x-upsert': 'true'}, method='PUT')
-              with urllib.request.urlopen(upload, timeout=300) as response:
-                  response.read()
+              upload = urllib.request.Request(prepared['signedUrl'], data=content, headers={'Content-Type': 'video/mp4', 'x-upsert': 'true', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)'}, method='PUT')
+              try:
+                  with urllib.request.urlopen(upload, timeout=300) as response:
+                      response.read()
+              except urllib.error.HTTPError as e:
+                  print('YUKLEME HATASI', e.code, urllib.parse.urlsplit(prepared['signedUrl']).netloc, e.read()[:300])
+                  raise
               result = call({**body, 'action': 'complete'})
               if not result.get('updated'):
                   raise RuntimeError('Bölüm kaydı güncellenemedi')
@@ -89,7 +93,7 @@ jobs:
               try:
                   p = call({**body, 'action': 'prepare'})
                   if p.get('skipped'): continue
-                  up = urllib.request.Request(p['signedUrl'], data=content, headers={'Content-Type': 'text/vtt', 'x-upsert': 'true'}, method='PUT')
+                  up = urllib.request.Request(p['signedUrl'], data=content, headers={'Content-Type': 'text/vtt', 'x-upsert': 'true', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)'}, method='PUT')
                   with urllib.request.urlopen(up, timeout=60) as resp: resp.read()
                   res = call({**body, 'action': 'complete'}); ok += 1
               except urllib.error.HTTPError as e:

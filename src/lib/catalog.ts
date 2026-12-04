@@ -35,7 +35,7 @@ export type EpisodeRow = {
   tracks: { kind: "audio" | "subs"; lang: string; status: TrackStatus; url: string | null }[];
 };
 
-const VIDEO_URL_ENDPOINT = "https://holo-heart-streams.lovable.app/api/public/mobile-video-url";
+const VIDEO_URL_ENDPOINT = "https://aimultiversecinema.com/api/public/mobile-video-url";
 
 async function mobileVideoUrl(path: string): Promise<string | null> {
   for (let attempt = 0; attempt < 2; attempt++) {

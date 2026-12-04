@@ -1,5 +1,5 @@
-/** Fragmanlar: video dosyaları web sitesinde (holo-heart-streams.lovable.app/trailers) barındırılır. */
-const BASE = "https://holo-heart-streams.lovable.app/trailers/";
+/** Fragmanlar: video dosyaları web sitesinde (aimultiversecinema.com/trailers) barındırılır. */
+const BASE = "https://aimultiversecinema.com/trailers/";
 
 /** Yayındaki dizilerin fragmanları (slug → video). */
 export const SERIES_TRAILERS: Record<string, { video: string; poster: string }> = {

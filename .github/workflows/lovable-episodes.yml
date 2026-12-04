@@ -20,7 +20,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Güncellenen bölümleri yükle
         env:
-          APP_ENDPOINT: https://holo-heart-streams.lovable.app/api/public/github-episodes
+          APP_ENDPOINT: https://aimultiversecinema.com/api/public/github-episodes
         run: |
           python3 - <<'PY'
           import glob, hashlib, json, os, re, subprocess, urllib.request
@@ -61,7 +61,7 @@ jobs:
 
       - name: Altyazıları yükle
         env:
-          APP_ENDPOINT: https://holo-heart-streams.lovable.app/api/public/github-subtitles
+          APP_ENDPOINT: https://aimultiversecinema.com/api/public/github-subtitles
         run: |
           python3 - <<'PY'
           import glob, hashlib, json, os, urllib.request, urllib.error
@@ -99,7 +99,7 @@ jobs:
 
       - name: Dizi metinlerini yükle
         env:
-          APP_ENDPOINT: https://holo-heart-streams.lovable.app/api/public/github-series-text
+          APP_ENDPOINT: https://aimultiversecinema.com/api/public/github-series-text
         run: |
           python3 - <<'PY'
           import glob, json, os, urllib.request, urllib.error

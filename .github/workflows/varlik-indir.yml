@@ -53,8 +53,10 @@ jobs:
             fi
             if [ -n "$video" ] && [ ! -f "depo/$hedef.mp4" ]; then
               curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 3 --max-time 300 -o "$tmp/v" -- "$video"
-              ffmpeg -loglevel error -y -i "$tmp/v" -vf "scale=480:-2" -c:v libx264 -crf 29 -preset slow \
-                -pix_fmt yuv420p -c:a aac -b:a 64k -movflags +faststart "depo/$hedef.mp4"
+              olcek=480; crf=29; ses=64k
+              case "$hedef" in *tmp-hd*) olcek=720; crf=20; ses=160k;; esac
+              ffmpeg -loglevel error -y -i "$tmp/v" -vf "scale=$olcek:-2" -c:v libx264 -crf $crf -preset slow \
+                -pix_fmt yuv420p -c:a aac -b:a $ses -movflags +faststart "depo/$hedef.mp4"
               echo "video: depo/$hedef.mp4 ($(stat -c %s "depo/$hedef.mp4") bayt)"
               ffmpeg -loglevel error -y -ss 4 -i "$tmp/v" -frames:v 1 -q:v 2 "depo/$hedef-k4.jpg" || true
               ffmpeg -loglevel error -y -ss 7.6 -i "$tmp/v" -frames:v 1 -q:v 2 "depo/$hedef-son.jpg" || true

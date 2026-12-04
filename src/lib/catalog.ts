@@ -3,6 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import type { Lang } from "@/lib/i18n";
 import { signMedia, snoozeEpisodePath } from "@/lib/media";
 import { getBundledVideo } from "@/lib/videos";
+import { applySeason } from "@/lib/seasonPlan";
 
 /** Bölüm videoları "animations" deposunda duran dizi. */
 const SNOOZE_SLUG = "snooze-with-tik";
@@ -102,7 +103,7 @@ export const episodeListQuery = (seriesId: string, slug: string) =>
       // Snooze with Tik bölümleri "animations" deposundadır; süreli bağlantıları burada alınır.
       const remote: Record<string, string> =
         slug === SNOOZE_SLUG ? await signMedia(rows.map((e) => snoozeEpisodePath(e.n))).catch(() => ({})) : {};
-      return rows.map((e) => {
+      const list = rows.map((e) => {
         const { episode_titles: titles, ...rest } = e;
         // Depodaki ya da örnek videolar yalnızca bölümün kendi videosu yokken kullanılır.
         const bundled = e.video_url ? null : (remote[snoozeEpisodePath(e.n)] ?? getBundledVideo(slug, e.n));
@@ -111,6 +112,7 @@ export const episodeListQuery = (seriesId: string, slug: string) =>
         }
         return { ...rest, titles: titles ?? [] };
       });
+      return applySeason(slug, list);
     },
   });
 

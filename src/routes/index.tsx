@@ -74,9 +74,10 @@ function Index() {
   if (!featured) return <AppShell><p className="px-5 pt-10 text-sm text-muted-foreground">{t("loading")}</p></AppShell>;
   const solo = featured.slug === SOLO_SLUG;
   const tr = lang === "tr";
-  const legacy = solo ? all.find((s) => s.slug === FEATURED_SLUG) : undefined;
   const nextMonthAll = useNextMonth();
-  const nextMonth = solo ? nextMonthAll : [];
+  // Devam edenler: bölümü yayında olan diziler. Bunlar "Vizyona girecekler"den düşer.
+  const going = solo ? all.filter((x) => x.status === "published" && x.slug !== SOLO_SLUG) : [];
+  const nextMonth = solo ? nextMonthAll.filter((u) => !going.some((g) => g.slug === u.key)) : [];
   const offline = () => toast.info(s("Video şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.", "The video could not be loaded. Check your connection and try again."));
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());
   const earlyAccess = (ch: UpcomingCharacter) =>
@@ -137,25 +138,26 @@ function Index() {
         lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
         afterHero={<>
       {/* Diziler: yetişkin dizileri çocuk animasyonlarından ayrı, en üstte durur. */}
-      {(legacy || nextMonth.length > 0) && (
+      {(going.length > 0 || nextMonth.length > 0) && (
         <div className="mx-3 mt-5 rounded-3xl border border-gold/30 bg-gradient-to-b from-primary/15 via-card/40 to-transparent pb-3">
           <p className="px-4 pt-4 text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">{s("Diziler", "Series")}</p>
       {/* Devam edenler: The Human Code: 2300 bölümleriyle yayında; kart dizi sayfasını açar. */}
-      {legacy && (
+      {going.length > 0 && (
         <section className="mt-3 px-4">
           <h2 className="font-display text-lg font-bold text-gold">{s("Devam edenler", "Ongoing series")}</h2>
           <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni bölümler geldikçe burada.", "New episodes arrive here.")}</p>
           <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
-            <Link to="/dizi/$slug" params={{ slug: legacy.slug }} className="relative w-28 shrink-0 text-start">
-              {BUNDLED_POSTERS[legacy.slug] ? (
-                <img src={BUNDLED_POSTERS[legacy.slug]} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl object-cover" />
-              ) : (
-                <div className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20" />
-              )}
-              <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Devam ediyor", "Ongoing")}</span>
-              <p className="mt-2 line-clamp-2 text-xs font-semibold">{legacy.title}</p>
-              <p className="text-[10px] text-muted-foreground">{s("Bölümleri izle", "Watch episodes")}</p>
-            </Link>
+            {going.map((g) => {
+              const nm = nextMonthAll.find((u) => u.key === g.slug);
+              return (
+                <Link key={g.slug} to="/dizi/$slug" params={{ slug: g.slug }} className="relative w-28 shrink-0 text-start">
+                  <img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
+                  <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Devam ediyor", "Ongoing")}</span>
+                  <p className="mt-2 line-clamp-2 text-xs font-semibold">{nm ? loc({ tr: nm.title, en: nm.titleEn, loc: nm.loc }) : g.title}</p>
+                  <p className="text-[10px] text-muted-foreground">{s("Bölümleri izle", "Watch episodes")}</p>
+                </Link>
+              );
+            })}
           </div>
         </section>
       )}
@@ -182,7 +184,7 @@ function Index() {
       )}
         </div>
       )}
-      {(legacy || nextMonth.length > 0) && (
+      {(going.length > 0 || nextMonth.length > 0) && (
         <div className="mt-7 px-4">
           <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">{s("Büyümeyen çocuklar", "Kids at heart")}</p>
           <p className="mt-0.5 text-xs text-muted-foreground">{s("Her yaşa uygun animasyonlar.", "Animations for every age.")}</p>

@@ -36,9 +36,13 @@ jobs:
               with urllib.request.urlopen(request, timeout=60) as response:
                   return json.load(response)
 
-          files = sorted(glob.glob('diziler/the-human-code-2300/assets/out/Bolum*.mp4'), key=lambda p: int(re.search(r'Bolum(\d+)', p).group(1)))
-          for file in files[:20]:
-              match = re.fullmatch(r'diziler/the-human-code-2300/assets/out/Bolum(\d+)_[^/]+\.mp4', file)
+          # Aktarılan diziler (yeni dizi eklenince buraya ve aşağıdaki altyazı adımına yazılır).
+          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi']
+          files = []
+          for slug in SERIES:
+              files += sorted(glob.glob('diziler/' + slug + '/assets/out/Bolum*.mp4'), key=lambda p: int(re.search(r'Bolum(\d+)', p).group(1)))[:20]
+          for file in files:
+              match = re.fullmatch(r'diziler/[a-z0-9-]+/assets/out/Bolum(\d+)_[^/]+\.mp4', file)
               if not match or not 1 <= int(match[1]) <= 20:
                   continue
               with open(file, 'rb') as handle:
@@ -48,7 +52,7 @@ jobs:
               body = {'file': file, 'sha': sha, 'duration': duration, 'size': len(content)}
               prepared = call({**body, 'action': 'prepare'})
               if prepared.get('skipped'):
-                  print('Bölüm', match[1], 'zaten güncel')
+                  print(file, 'zaten güncel')
                   continue
               upload = urllib.request.Request(prepared['signedUrl'], data=content, headers={'Content-Type': 'video/mp4', 'x-upsert': 'true', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)'}, method='PUT')
               try:
@@ -60,7 +64,7 @@ jobs:
               result = call({**body, 'action': 'complete'})
               if not result.get('updated'):
                   raise RuntimeError('Bölüm kaydı güncellenemedi')
-              print('Bölüm', match[1], 'uygulamada güncellendi')
+              print(file, 'uygulamada güncellendi')
           PY
 
       - name: Altyazıları yükle
@@ -85,7 +89,10 @@ jobs:
               with urllib.request.urlopen(q, timeout=60) as resp: return json.load(resp)
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0
-          for f in sorted(glob.glob('diziler/the-human-code-2300/assets/altyazi/bolum-*/*.vtt')):
+          vtts = []
+          for slug in ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi']:
+              vtts += sorted(glob.glob('diziler/' + slug + '/assets/altyazi/bolum-*/*.vtt'))
+          for f in vtts:
               if os.path.basename(f)[:-4] not in LANGS: continue
               content = open(f,'rb').read()
               sha = hashlib.sha1(('blob ' + str(len(content)) + '\0').encode() + content).hexdigest()

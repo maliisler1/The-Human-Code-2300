@@ -254,6 +254,56 @@
         "te": "జ్ఞాపకాల బజారు",
         "ta": "நினைவுகளின் சந்தை"
       }
+    },
+    {
+      "key": "fener-bekcisi",
+      "title": "Fener Bekçisi",
+      "titleEn": "The Lighthouse Keeper",
+      "loc": {
+        "de": "Der Leuchtturmwärter",
+        "fr": "Le Gardien du phare",
+        "es": "El Farero",
+        "pt": "O Faroleiro",
+        "it": "Il Guardiano del Faro",
+        "ru": "Смотритель маяка",
+        "ar": "حارس المنارة",
+        "hi": "प्रकाशस्तंभ का रखवाला",
+        "zh": "灯塔守护人",
+        "ja": "灯台守",
+        "ko": "등대지기",
+        "id": "Penjaga Mercusuar",
+        "vi": "Người gác hải đăng",
+        "bn": "বাতিঘরের প্রহরী",
+        "ur": "لائٹ ہاؤس کا نگہبان",
+        "mr": "दीपगृहाचा रखवालदार",
+        "te": "లైట్‌హౌస్ కాపలాదారు",
+        "ta": "கலங்கரை விளக்கக் காவலர்"
+      }
+    },
+    {
+      "key": "kum-saati-adasi",
+      "title": "Kum Saati Adası",
+      "titleEn": "Hourglass Island",
+      "loc": {
+        "de": "Die Sanduhrinsel",
+        "fr": "L'Île du sablier",
+        "es": "La Isla del Reloj de Arena",
+        "pt": "A Ilha da Ampulheta",
+        "it": "L'Isola della Clessidra",
+        "ru": "Остров песочных часов",
+        "ar": "جزيرة الساعة الرملية",
+        "hi": "रेतघड़ी द्वीप",
+        "zh": "沙漏岛",
+        "ja": "砂時計の島",
+        "ko": "모래시계 섬",
+        "id": "Pulau Jam Pasir",
+        "vi": "Đảo Đồng hồ cát",
+        "bn": "বালিঘড়ির দ্বীপ",
+        "ur": "ریت گھڑی کا جزیرہ",
+        "mr": "वाळूच्या घड्याळाचे बेट",
+        "te": "ఇసుక గడియారం ద్వీపం",
+        "ta": "மணல் கடிகாரத் தீவு"
+      }
     }
   ],
   "shelves": [

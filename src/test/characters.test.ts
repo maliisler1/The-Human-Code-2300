@@ -54,7 +54,7 @@ describe("parseNextMonth", () => {
     expect(parseNextMonth({})).toBeNull();
     expect(parseNextMonth({ nextMonth: [{ key: "../x", title: "a" }] })).toBeNull();
     expect(BUNDLED_NEXT_MONTH.map((s) => s.key).slice(0, 2)).toEqual(["ruya-arsivi", "kayip-tren"]);
-    expect(BUNDLED_NEXT_MONTH).toHaveLength(10);
+    expect(BUNDLED_NEXT_MONTH).toHaveLength(12);
   });
 });
 

@@ -77,6 +77,18 @@ jobs:
             ls -la depo/kare/surum.aab; sha256sum depo/kare/surum.aab
           fi
 
+      - name: Android paketini al (geçici)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f scripts/aab-run.txt ]; then
+            run=$(tr -cd '0-9' < scripts/aab-run.txt)
+            mkdir -p depo/tmp-aab
+            gh run download "$run" -R "$GITHUB_REPOSITORY" -D /tmp/aab
+            find /tmp/aab -name '*.aab' -exec cp {} depo/tmp-aab/ \;
+            ls -la depo/tmp-aab
+          fi
+
       - name: Depoya işle
         run: |
           set -euo pipefail

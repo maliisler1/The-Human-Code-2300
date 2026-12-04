@@ -136,6 +136,55 @@ function Index() {
         onPlay={setPlay}
         lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
         afterHero={<>
+      {/* Diziler: yetişkin dizileri çocuk animasyonlarından ayrı, en üstte durur. */}
+      {(legacy || nextMonth.length > 0) && (
+        <div className="mx-3 mt-5 rounded-3xl border border-gold/30 bg-gradient-to-b from-primary/15 via-card/40 to-transparent pb-3">
+          <p className="px-4 pt-4 text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">{s("Diziler", "Series")}</p>
+      {/* Devam edenler: The Human Code: 2300 bölümleriyle yayında; kart dizi sayfasını açar. */}
+      {legacy && (
+        <section className="mt-3 px-4">
+          <h2 className="font-display text-lg font-bold text-gold">{s("Devam edenler", "Ongoing series")}</h2>
+          <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni bölümler geldikçe burada.", "New episodes arrive here.")}</p>
+          <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
+            <Link to="/dizi/$slug" params={{ slug: legacy.slug }} className="relative w-28 shrink-0 text-start">
+              {BUNDLED_POSTERS[legacy.slug] ? (
+                <img src={BUNDLED_POSTERS[legacy.slug]} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl object-cover" />
+              ) : (
+                <div className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20" />
+              )}
+              <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Devam ediyor", "Ongoing")}</span>
+              <p className="mt-2 line-clamp-2 text-xs font-semibold">{legacy.title}</p>
+              <p className="text-[10px] text-muted-foreground">{s("Bölümleri izle", "Watch episodes")}</p>
+            </Link>
+          </div>
+        </section>
+      )}
+      {/* Vizyona girecekler: depodaki "nextMonth" listesindeki diziler yalnızca fragmanlarıyla durur. */}
+      {nextMonth.length > 0 && (
+        <section className="mt-3 px-4">
+          <h2 className="font-display text-lg font-bold text-gold">{s("Vizyona girecekler", "Coming soon")}</h2>
+          <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni diziler yolda. Fragmanlarını izle.", "New series are on the way. Watch the trailers.")}</p>
+          <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
+            {nextMonth.map((u) => (
+              <button
+                key={u.key}
+                onClick={() => setPlay({ src: trailerUrl(`${u.key}_720.mp4`), title: loc({ tr: u.title, en: u.titleEn, loc: u.loc }), poster: trailerUrl(`${u.key}_poster.jpg`), subsKey: u.key })}
+                className="relative w-28 shrink-0 text-start"
+              >
+                <img src={trailerUrl(`${u.key}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
+                <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Vizyona girecek", "Coming soon")}</span>
+                <p className="mt-2 line-clamp-2 text-xs font-semibold">{loc({ tr: u.title, en: u.titleEn, loc: u.loc })}</p>
+                <p className="text-[10px] text-muted-foreground">{s("Fragmanı izle", "Watch trailer")}</p>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
+        </div>
+      )}
+      {(legacy || nextMonth.length > 0) && (
+        <p className="mt-7 px-4 text-[11px] font-bold uppercase tracking-[0.2em] text-muted-foreground">{s("Çocuk animasyonları", "Kids' animations")}</p>
+      )}
       {eps.length > 0 && (
         <section className="mt-5">
           <h2 className="flex items-center gap-2 px-4 font-display text-lg font-bold text-gold">
@@ -154,48 +203,6 @@ function Index() {
                   {episodeTitle(e, lang) ?? `${t("episode")} ${e.n}`}
                 </span>
               </Link>
-            ))}
-          </div>
-        </section>
-      )}
-        </>}
-        middle={<>
-      {/* Köşe: The Human Code: 2300 ve depodaki "nextMonth" listesindeki diziler yalnızca fragmanlarıyla durur; dizi ve ödeme sayfasına yönlendirme yoktur. */}
-      {(legacy || nextMonth.length > 0) && (
-        <section className="mt-6 px-4">
-          <h2 className="font-display text-lg font-bold text-gold">{s("Önümüzdeki ay", "Next month")}</h2>
-          <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni diziler yolda. Fragmanlarını izle.", "New series are on the way. Watch the trailers.")}</p>
-          <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
-            {legacy && (
-              <button
-                onClick={() => {
-                  const lt = SERIES_TRAILERS[legacy.slug];
-                  if (lt?.video) setPlay({ src: lt.video, title: legacy.title, poster: lt.poster });
-                  else toast.info(t("trailer_soon"));
-                }}
-                className="relative w-28 shrink-0 text-start"
-              >
-                {BUNDLED_POSTERS[legacy.slug] ? (
-                  <img src={BUNDLED_POSTERS[legacy.slug]} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl object-cover" />
-                ) : (
-                  <div className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20" />
-                )}
-                <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Önümüzdeki ay", "Next month")}</span>
-                <p className="mt-2 line-clamp-2 text-xs font-semibold">{legacy.title}</p>
-                <p className="text-[10px] text-muted-foreground">{s("Fragmanı izle", "Watch trailer")}</p>
-              </button>
-            )}
-            {nextMonth.map((u) => (
-              <button
-                key={u.key}
-                onClick={() => setPlay({ src: trailerUrl(`${u.key}_720.mp4`), title: loc({ tr: u.title, en: u.titleEn, loc: u.loc }), poster: trailerUrl(`${u.key}_poster.jpg`), subsKey: u.key })}
-                className="relative w-28 shrink-0 text-start"
-              >
-                <img src={trailerUrl(`${u.key}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
-                <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Önümüzdeki ay", "Next month")}</span>
-                <p className="mt-2 line-clamp-2 text-xs font-semibold">{loc({ tr: u.title, en: u.titleEn, loc: u.loc })}</p>
-                <p className="text-[10px] text-muted-foreground">{s("Fragmanı izle", "Watch trailer")}</p>
-              </button>
             ))}
           </div>
         </section>

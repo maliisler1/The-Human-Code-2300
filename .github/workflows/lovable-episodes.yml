@@ -37,7 +37,7 @@ jobs:
                   return json.load(response)
 
           # Aktarılan diziler (yeni dizi eklenince buraya ve aşağıdaki altyazı adımına yazılır).
-          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile']
+          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu']
           files = []
           for slug in SERIES:
               files += sorted(glob.glob('diziler/' + slug + '/assets/out/Bolum*.mp4'), key=lambda p: int(re.search(r'Bolum(\d+)', p).group(1)))[:20]
@@ -90,7 +90,7 @@ jobs:
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0
           vtts = []
-          for slug in ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile']:
+          for slug in ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu']:
               vtts += sorted(glob.glob('diziler/' + slug + '/assets/altyazi/bolum-*/*.vtt'))
           for f in vtts:
               if os.path.basename(f)[:-4] not in LANGS: continue

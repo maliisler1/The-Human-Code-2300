@@ -15,7 +15,7 @@ const HC_HOOKS_TR: Record<number, string> = {
   5: "Kapüşonun ardındaki yüz",
   6: "Uyuyan yirmi iki yolcu",
   7: "Hain aramızda",
-  8: "Kılıç doğru tarafı seçer",
+  8: "Nyra seçimini yapıyor",
   9: "Elyra'nın eşiğinde",
   10: "Sezon finali",
 };

@@ -41,6 +41,12 @@ jobs:
             hedef="$(jq -r ".[$i].hedef" scripts/varliklar.json)"
             gorsel="$(jq -r ".[$i].gorsel // empty" scripts/varliklar.json)"
             video="$(jq -r ".[$i].video // empty" scripts/varliklar.json)"
+            sesurl="$(jq -r ".[$i].ses // empty" scripts/varliklar.json)"
+            if [ -n "$sesurl" ] && [ ! -f "depo/$hedef.mp3" ]; then
+              mkdir -p "depo/$(dirname "$hedef")"
+              curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 3 --max-time 300 -o "depo/$hedef.mp3" -- "$sesurl"
+              echo "ses: depo/$hedef.mp3 ($(stat -c %s "depo/$hedef.mp3") bayt)"
+            fi
             # Hedef yalnızca depo/ altında, harf-rakam-tire içeren bir yol olabilir.
             if ! printf '%s' "$hedef" | grep -Eq '^[a-z0-9-]+/[a-z0-9-]+$'; then
               echo "::error::Geçersiz hedef: $hedef"; exit 1

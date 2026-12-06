@@ -19,3 +19,16 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# --- AI Multiverse Cinema: R8 kuralları ---
+# Capacitor köprüsü eklentileri ve yöntemlerini yansıma (reflection) ile bulur; bu sınıflar adlarıyla kalmalı.
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod,SourceFile,LineNumberTable
+-keep class com.getcapacitor.** { *; }
+-keep class org.apache.cordova.** { *; }
+-keep class com.aimultiverse.cinema.** { *; }
+-keep class com.getcapacitor.community.admob.** { *; }
+-keep class com.capacitorjs.plugins.** { *; }
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
+-dontwarn org.apache.cordova.**

@@ -29,8 +29,8 @@ android {
         applicationId "com.aimultiverse.cinema"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 35
-        versionName "1.22.3"
+        versionCode 36
+        versionName "1.22.4"
         manifestPlaceholders = [admobAppId: releaseAdMobAppId ?: 'ca-app-pub-3940256099942544~3347511713']
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
@@ -53,8 +53,9 @@ android {
         release {
             manifestPlaceholders = [admobAppId: releaseAdMobAppId]
             signingConfig signingConfigs.release
-            minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            // Google Play "kod karartma" ölçütü: R8 ile küçültme + karartma açık.
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
 }

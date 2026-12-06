@@ -78,6 +78,9 @@ function Index() {
   // Devam edenler: bölümü yayında olan diziler. Bunlar "Vizyona girecekler"den düşer.
   const going = solo ? all.filter((x) => x.status === "published" && x.slug !== SOLO_SLUG) : [];
   const nextMonth = solo ? nextMonthAll.filter((u) => !going.some((g) => g.slug === u.key)) : [];
+  // En yeni çıkan dizi (sırası en büyük olan) ana ekranın en başında durur.
+  const newest = going.length > 1 ? [...going].sort((x, y) => y.sort - x.sort)[0] : undefined;
+  const newestText = newest ? seriesTextOf(newest, lang) : undefined;
   const offline = () => toast.info(s("Video şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.", "The video could not be loaded. Check your connection and try again."));
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());
   const earlyAccess = (ch: UpcomingCharacter) =>
@@ -132,6 +135,25 @@ function Index() {
 
       {/* Tek dizi modu: ana dizinin bölümleri yan yana, altında yakında gelecek karakterlerin fragmanları. */}
       {solo && (<>
+      {/* En başta: en yeni çıkan dizi; kart dizi sayfasını açar. */}
+      {newest && (
+        <section className="relative -mt-2 h-[60vh] min-h-[400px] w-full overflow-hidden">
+          <img src={BUNDLED_POSTERS[newest.slug] ?? trailerUrl(`${newest.slug}_poster.jpg`)} alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-black/20" />
+          <div className="absolute inset-x-0 bottom-0 px-5 pb-6">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-gold px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-black">
+              {s("Yeni dizi", "New series")}
+            </span>
+            <h1 className="mt-3 font-display text-4xl font-bold leading-none text-[#FFF4D6] [text-shadow:0_2px_12px_#000]">{newest.title}</h1>
+            {newestText?.tagline && <p className="mt-2 line-clamp-3 text-sm text-foreground/85">{newestText.tagline}</p>}
+            <div className="mt-4 flex gap-3">
+              <Link to="/dizi/$slug" params={{ slug: newest.slug }} className="flex flex-1 items-center justify-center gap-2 rounded-full bg-gold px-5 py-3 text-sm font-bold text-black">
+                <Play className="h-4 w-4 fill-black" /> {s("Bölümleri izle", "Watch episodes")}
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
       <FeaturedCharacters
         tr={tr}
         onPlay={setPlay}

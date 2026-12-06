@@ -3,14 +3,14 @@ import { s } from "@/lib/phrases";
 
 /**
  * Ebeveyn kontrolü: 13 yaş altı kullanıcıda satın alma ekranı açılmadan önce
- * bir yetişkinin çözebileceği basit bir çarpma sorusu sorar.
+ * çok basit bir toplama sorusu sorar.
  */
 export function ParentGate({ tr, onPass, onCancel }: { tr: boolean; onPass: () => void; onCancel: () => void }) {
-  const [a, b] = useMemo(() => [12 + Math.floor(Math.random() * 8), 6 + Math.floor(Math.random() * 4)] as const, []);
+  const [a, b] = useMemo(() => [2 + Math.floor(Math.random() * 4), 1 + Math.floor(Math.random() * 4)] as const, []);
   const [answer, setAnswer] = useState("");
   const [wrong, setWrong] = useState(false);
   const check = () => {
-    if (Number(answer) === a * b) onPass();
+    if (Number(answer) === a + b) onPass();
     else setWrong(true);
   };
   return (
@@ -21,7 +21,7 @@ export function ParentGate({ tr, onPass, onCancel }: { tr: boolean; onPass: () =
           {s("Satın alma için bir yetişkinin bu soruyu cevaplaması gerekir.", "A grown-up needs to answer this question to make a purchase.")}
         </p>
         <p className="mt-4 font-display text-3xl font-bold text-gold">
-          {a} × {b} = ?
+          {a} + {b} = ?
         </p>
         <input
           value={answer}

@@ -4739,5 +4739,17 @@
   {
     "hedef": "karakterler/tmp-yapay-tema1",
     "ses": "https://skillsrc.octask.ai/suno-d/7535337664482828288/f8ab1f63-6aea-3270-f359-d67ada1c4540_1_c59763.mp3"
+  },
+  {
+    "hedef": "karakterler/tmp-hdj1",
+    "video": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7535339472676265984/7535339472676265984_7645e7.mp4"
+  },
+  {
+    "hedef": "karakterler/tmp-hdj2",
+    "video": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7535339516039962624/7535339516039962624_49bc67.mp4"
+  },
+  {
+    "hedef": "karakterler/tmp-hdj3",
+    "video": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7535339569156628480/7535339569156628480_a4a5d3.mp4"
   }
 ]

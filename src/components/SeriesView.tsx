@@ -274,7 +274,7 @@ export function SeriesView({
                   className="relative block aspect-video w-full overflow-hidden rounded-2xl border border-primary/35 bg-card text-start shadow-[0_14px_34px_rgba(0,0,0,0.55)]"
                 >
                   {thumb ? (
-                    <img src={thumb} alt="" width={480} height={270} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+                    <img src={thumb} alt="" width={480} height={270} loading="lazy" onError={(ev) => { ev.currentTarget.style.display = "none"; }} className="absolute inset-0 h-full w-full object-cover" />
                   ) : (
                     <span className="absolute inset-0 bg-gradient-to-br from-secondary via-card to-accent/20" />
                   )}

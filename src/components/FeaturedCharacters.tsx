@@ -25,7 +25,7 @@ export function FeaturedCharacters({
   tr,
   onPlay,
   lead,
-  spot,
+  spots,
   afterHero,
   middle,
 }: {
@@ -34,8 +34,8 @@ export function FeaturedCharacters({
   /** Vitrinin ilk karesi: ana dizi. */
   lead?: Lead | undefined;
   /** Vitrinin hemen altında gösterilecek bölüm (ana dizinin bölümleri). */
-  /** Vitrinin en başına alınan dizi (yeni bölümü gelen dizi). */
-  spot?: { title: string; sub: string; poster: string; onOpen: () => void } | undefined;
+  /** Vitrinin en başına alınan diziler: en yeni dizi ilk karede, eskileri sırayla arkasında (kayarak diğer sıraya geçer). */
+  spots?: { key: string; title: string; sub: string; poster: string; onOpen: () => void }[] | undefined;
   afterHero?: ReactNode;
   /** İlk temalı raftan sonra gösterilecek bölüm ("Önümüzdeki ay"). */
   middle?: ReactNode;
@@ -128,7 +128,7 @@ export function FeaturedCharacters({
   // Vitrin: önce listenin ilk dizisi (Abram, Kiri & Kori), sonra ana dizi (Tik), sonra sıradaki karakterler döner.
   const charSlides = FEATURED_CHARACTERS.slice(0, 4).map((ch) => ({ key: ch.key, title: ch.name, sub: loc(ch.hook), poster: ch.poster, go: () => play(ch, 1) }));
   const slides = [
-    ...(spot ? [{ key: "spot", title: spot.title, sub: spot.sub, poster: spot.poster, go: spot.onOpen }] : []),
+    ...(spots ?? []).map((sp) => ({ key: `spot-${sp.key}`, title: sp.title, sub: sp.sub, poster: sp.poster, go: sp.onOpen })),
     ...charSlides.slice(0, 1),
     ...(lead ? [{ key: "lead", title: lead.title, sub: lead.sub, poster: lead.poster, go: lead.onOpen }] : []),
     ...charSlides.slice(1),

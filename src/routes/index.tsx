@@ -78,9 +78,8 @@ function Index() {
   // Devam edenler: bölümü yayında olan diziler. Bunlar "Vizyona girecekler"den düşer.
   const going = solo ? all.filter((x) => x.status === "published" && x.slug !== SOLO_SLUG) : [];
   const nextMonth = solo ? nextMonthAll.filter((u) => !going.some((g) => g.slug === u.key)) : [];
-  // En yeni çıkan dizi (sırası en büyük olan) kayan vitrinin ilk karesi olur.
-  const newest = going.length > 1 ? [...going].sort((x, y) => y.sort - x.sort)[0] : undefined;
-  const newestText = newest ? seriesTextOf(newest, lang) : undefined;
+  // Yeni çıkan diziler kayan vitrinin başına gelir: en yeni ilk karede, eskileri arkasında sırayla.
+  const spotList = going.length > 1 ? [...going].sort((x, y) => y.sort - x.sort) : [];
   const offline = () => toast.info(s("Video şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.", "The video could not be loaded. Check your connection and try again."));
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());
   const earlyAccess = (ch: UpcomingCharacter) =>
@@ -138,7 +137,7 @@ function Index() {
       <FeaturedCharacters
         tr={tr}
         onPlay={setPlay}
-        spot={newest ? { title: newest.title, sub: newestText?.tagline ?? "", poster: BUNDLED_POSTERS[newest.slug] ?? trailerUrl(`${newest.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: newest.slug } }) } : undefined}
+        spots={spotList.map((sp) => ({ key: sp.slug, title: sp.title, sub: seriesTextOf(sp, lang).tagline ?? "", poster: BUNDLED_POSTERS[sp.slug] ?? trailerUrl(`${sp.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: sp.slug } }) }))}
         lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
         afterHero={<>
       {/* Diziler: yetişkin dizileri çocuk animasyonlarından ayrı, en üstte durur. */}

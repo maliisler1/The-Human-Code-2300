@@ -29,8 +29,8 @@ android {
         applicationId "com.aimultiverse.cinema"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 41
-        versionName "1.22.9"
+        versionCode 42
+        versionName "1.23.0"
         manifestPlaceholders = [admobAppId: releaseAdMobAppId ?: 'ca-app-pub-3940256099942544~3347511713']
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {

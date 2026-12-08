@@ -6877,30 +6877,6 @@
     "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7535996754816311296/7535996754816311296_dfcd46.mp4"
   },
   {
-    "hedef": "karakterler/raw-wcity",
-    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002197885935616/7536002197885935616_cfb79d.mp4"
-  },
-  {
-    "hedef": "karakterler/raw-wcrystal",
-    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002177964711936/7536002177964711936_c8d614.mp4"
-  },
-  {
-    "hedef": "karakterler/raw-wvolcano",
-    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002157846867968/7536002157846867968_6ff800.mp4"
-  },
-  {
-    "hedef": "karakterler/raw-wvenus",
-    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002137916960768/7536002137916960768_e861d0.mp4"
-  },
-  {
-    "hedef": "karakterler/raw-winhole",
-    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002117675786240/7536002117675786240_4fe0c8.mp4"
-  },
-  {
-    "hedef": "karakterler/raw-wocean",
-    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002097740865536/7536002097740865536_c792b3.mp4"
-  },
-  {
     "hedef": "karakterler/raw-oh6",
     "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032174330691584/7536032174330691584_489620.mp4"
   },
@@ -7083,5 +7059,29 @@
   {
     "hedef": "karakterler/raw-ddcat-carpet",
     "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536056252517326848/7536056252517326848_cd84d8.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-wcity",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002197885935616/7536002197885935616_cfb79d.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-wcrystal",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002177964711936/7536002177964711936_c8d614.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-wvolcano",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002157846867968/7536002157846867968_6ff800.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-wvenus",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002137916960768/7536002137916960768_e861d0.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-winhole",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002117675786240/7536002117675786240_4fe0c8.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-wocean",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536002097740865536/7536002097740865536_c792b3.mp4"
   }
 ]

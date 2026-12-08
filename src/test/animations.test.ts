@@ -37,7 +37,7 @@ describe("animasyon bölümlerine erişim", () => {
   it("abonelik Snooze with Tik'i açar ama diğer dizileri açmaz", () => {
     expect(ownsSeries("snooze-with-tik", false, subscribed)).toBe(true);
     expect(ownsSeries("snooze-with-tik", false, none)).toBe(false);
-    expect(ownsSeries("the-human-code-2300", false, subscribed)).toBe(false);
+    expect(ownsSeries("the-human-code-2300", false, subscribed)).toBe(true);
     expect(ownsSeries("the-human-code-2300", true, none)).toBe(true);
   });
 });

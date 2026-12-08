@@ -101,7 +101,7 @@ export function AnimationSubscriptionCard({ tr }: { tr: boolean }) {
         <Crown className="h-4 w-4 text-gold" /> {s("Animasyon Aboneliği", "Animation Subscription")}
       </p>
       <p className="mt-1 text-xs text-muted-foreground">
-        {s("Snooze with Tik ve tüm animasyon dizileri: bütün bölümler açık, reklamsız.", "Snooze with Tik and every animated series: all episodes unlocked, no ads.")}
+        {s("Aylık abonelik: bütün diziler, animasyonlar ve oyunlar açık, reklamsız.", "Monthly subscription: every series, animation and game unlocked, no ads.")}
       </p>
       {access.owned ? (
         <>

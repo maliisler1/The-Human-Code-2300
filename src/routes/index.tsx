@@ -145,7 +145,7 @@ function Index() {
             <span>
               <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Games</span>
               <span className="text-lg font-extrabold">🚀 Wobbly Rocket</span>
-              <span className="block text-xs text-muted-foreground">Tap, hold &amp; fly!</span>
+              <span className="block text-xs text-muted-foreground">Fly from the cockpit!</span>
             </span>
             <span className="grid h-12 w-12 place-items-center rounded-full bg-neon text-primary-foreground shadow-neon"><Play className="h-6 w-6" /></span>
           </Link>

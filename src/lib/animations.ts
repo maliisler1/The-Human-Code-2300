@@ -75,7 +75,9 @@ export function hasCharacterAccess(key: string, n: number, access: AnimationAcce
 
 /** Bir dizinin tüm bölümleri açık mı? Animasyon dizilerinde abonelik de yeterlidir. */
 export function ownsSeries(slug: string, seasonOwned: boolean, access: AnimationAccess = getAnimationAccess()) {
-  return seasonOwned || (slug === SNOOZE_SLUG && access.owned);
+  // Aylık abonelik bütün dizileri (ve oyunları) açar; tek seferlik sezon alımı da geçerlidir.
+  void slug;
+  return seasonOwned || access.owned;
 }
 
 /** Android'de abonelik "1" durumundaysa geçerlidir; süresi biten ya da iade edilenler listeden düşer. */

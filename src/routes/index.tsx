@@ -140,6 +140,15 @@ function Index() {
         spots={spotList.map((sp) => ({ key: sp.slug, title: sp.title, sub: seriesTextOf(sp, lang).tagline ?? "", poster: BUNDLED_POSTERS[sp.slug] ?? trailerUrl(`${sp.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: sp.slug } }) }))}
         lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
         afterHero={<>
+          {/* Oyunlar: kayan vitrinin hemen altında. */}
+          <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
+            <span>
+              <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Games</span>
+              <span className="text-lg font-extrabold">🚀 Wobbly Rocket</span>
+              <span className="block text-xs text-muted-foreground">Tap, hold &amp; fly!</span>
+            </span>
+            <span className="grid h-12 w-12 place-items-center rounded-full bg-neon text-primary-foreground shadow-neon"><Play className="h-6 w-6" /></span>
+          </Link>
       {/* Diziler: yetişkin dizileri çocuk animasyonlarından ayrı, en üstte durur. */}
       {(going.length > 0 || nextMonth.length > 0) && (
         <div className="mx-3 mt-5 rounded-3xl border border-gold/30 bg-gradient-to-b from-primary/15 via-card/40 to-transparent pb-3">

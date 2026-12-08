@@ -4,7 +4,7 @@ import { push } from "@/lib/push";
 import { getAgeGroup, subscribeAgeGroup } from "@/lib/age";
 import { AgeGate } from "@/components/AgeGate";
 import { Link } from "@tanstack/react-router";
-import { Hop as Home, User, Crown, Languages, ShieldCheck } from "lucide-react";
+import { Hop as Home, User, Crown, Languages, ShieldCheck, Gamepad2 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { useAppState } from "@/lib/store";
 import { useT, detectDeviceLang, LANG_NAMES, RTL, translate, type Lang } from "@/lib/i18n";
@@ -94,6 +94,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   }, [lang]);
   const nav = [
     { to: "/", label: t("nav_home"), icon: Home },
+    { to: "/oyun", label: "Games", icon: Gamepad2 },
     { to: "/jeton", label: t("nav_season"), icon: Crown },
     { to: "/ayarlar", label: t("nav_settings"), icon: Languages },
   ] as const;
@@ -102,7 +103,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       {children}
       <AgeGate tr={lang === "tr"} />
       <nav className="fixed inset-x-0 bottom-0 z-50 mx-auto max-w-md glass border-t app-safe-bottom app-ad-nav">
-        <div className="grid grid-cols-3">
+        <div className="grid grid-cols-4">
           {nav.map(({ to, label, icon: Icon }) => (
             <Link
               key={to}

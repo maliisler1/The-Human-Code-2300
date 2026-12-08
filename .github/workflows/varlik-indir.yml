@@ -29,8 +29,7 @@ jobs:
 
       - name: ffmpeg kur
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg jq
+          which ffmpeg jq || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq)
 
       - name: İndir ve küçült
         run: |

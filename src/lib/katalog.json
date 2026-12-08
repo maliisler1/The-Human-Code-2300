@@ -451,7 +451,7 @@
       "name": "Leon",
       "tr": "Gerçek bir hikâye: Leon, dünyada gitmediği ülke kalmamış kurnaz ve gizemli bir tekir. Bir gün Abram'ın bahçesine çıkageldi. Kiri ile Kori'nin babası o mu?",
       "en": "A true story: Leon is a sly, mysterious tabby who has travelled all over the world. One day he showed up in Abram's garden. Is he Kiri and Kori's dad?",
-      "episodes": 2,
+      "episodes": 3,
       "loc": {
         "de": "Eine wahre Geschichte: Leon ist ein schlauer, geheimnisvoller Tigerkater, der schon die ganze Welt bereist hat. Eines Tages tauchte er in Abrams Garten auf. Ist er der Vater von Kiri und Kori?",
         "fr": "Une histoire vraie : Leon est un chat tigré rusé et mystérieux qui a parcouru le monde entier. Un jour, il est apparu dans le jardin d'Abram. Serait-il le papa de Kiri et Kori ?",
@@ -970,6 +970,268 @@
               "मी हे सगळीकडे सोबत नेलं.",
               "दोन पंजांचे ठसे. हे आपले आहेत का?",
               "त्यांना सांग, लिओन."
+            ]
+          }
+        },
+        "3": {
+          "cues": [
+            [
+              0.82,
+              2.76
+            ],
+            [
+              3.53,
+              4.79
+            ],
+            [
+              5.27,
+              6.69
+            ],
+            [
+              6.93,
+              8.13
+            ],
+            [
+              13.24,
+              15.04
+            ],
+            [
+              15.61,
+              17.43
+            ],
+            [
+              18.34,
+              23.24
+            ],
+            [
+              23.54,
+              25.4
+            ],
+            [
+              26.15,
+              28.73
+            ]
+          ],
+          "text": {
+            "en": [
+              "That is the night you left.",
+              "Is that you, Mom?",
+              "A long time ago.",
+              "Why did you leave?",
+              "I had no choice.",
+              "You never said goodbye.",
+              "I kept this every single day.",
+              "Then stay this time!",
+              "Let me tell you everything."
+            ],
+            "tr": [
+              "Bu, gittiğin gece.",
+              "Bu sen misin, anne?",
+              "Çok uzun zaman önce.",
+              "Neden gittin?",
+              "Başka seçeneğim yoktu.",
+              "Hiç veda etmedin.",
+              "Bunu her gün yanımda taşıdım.",
+              "O zaman bu sefer kal!",
+              "Size her şeyi anlatayım."
+            ],
+            "es": [
+              "Esa es la noche en que te fuiste.",
+              "¿Eres tú, mamá?",
+              "Hace mucho tiempo.",
+              "¿Por qué te fuiste?",
+              "No tenía otra opción.",
+              "Nunca te despediste.",
+              "Lo guardé cada día.",
+              "¡Entonces quédate esta vez!",
+              "Déjame contaros todo."
+            ],
+            "fr": [
+              "C'est la nuit où tu es parti.",
+              "C'est toi, maman ?",
+              "Il y a longtemps.",
+              "Pourquoi es-tu parti ?",
+              "Je n'avais pas le choix.",
+              "Tu n'as jamais dit au revoir.",
+              "Je l'ai gardée chaque jour.",
+              "Alors reste cette fois !",
+              "Laissez-moi tout vous raconter."
+            ],
+            "de": [
+              "Das ist die Nacht, in der du gegangen bist.",
+              "Bist du das, Mama?",
+              "Vor langer Zeit.",
+              "Warum bist du gegangen?",
+              "Ich hatte keine Wahl.",
+              "Du hast dich nie verabschiedet.",
+              "Ich habe es jeden Tag bei mir getragen.",
+              "Dann bleib diesmal!",
+              "Lasst mich euch alles erzählen."
+            ],
+            "it": [
+              "Quella è la notte in cui sei partito.",
+              "Sei tu, mamma?",
+              "Tanto tempo fa.",
+              "Perché te ne sei andato?",
+              "Non avevo scelta.",
+              "Non hai mai detto addio.",
+              "L'ho tenuta con me ogni giorno.",
+              "Allora resta questa volta!",
+              "Lasciate che vi racconti tutto."
+            ],
+            "pt": [
+              "Essa é a noite em que você partiu.",
+              "É você, mamãe?",
+              "Há muito tempo.",
+              "Por que você foi embora?",
+              "Eu não tive escolha.",
+              "Você nunca se despediu.",
+              "Guardei isto todos os dias.",
+              "Então fique desta vez!",
+              "Deixem-me contar tudo."
+            ],
+            "ru": [
+              "Это ночь, когда ты ушёл.",
+              "Это ты, мама?",
+              "Очень давно.",
+              "Почему ты ушёл?",
+              "У меня не было выбора.",
+              "Ты даже не попрощался.",
+              "Я хранил это каждый день.",
+              "Тогда останься в этот раз!",
+              "Позвольте мне рассказать вам всё."
+            ],
+            "ar": [
+              "هذه هي الليلة التي رحلت فيها.",
+              "هل هذه أنتِ يا أمي؟",
+              "منذ زمن بعيد.",
+              "لماذا رحلت؟",
+              "لم يكن لدي خيار.",
+              "لم تقل وداعًا أبدًا.",
+              "احتفظت بهذه كل يوم.",
+              "إذن ابقَ هذه المرة!",
+              "دعوني أخبركم بكل شيء."
+            ],
+            "hi": [
+              "यह वह रात है जब तुम चले गए थे।",
+              "क्या यह आप हो, माँ?",
+              "बहुत समय पहले।",
+              "आप क्यों चले गए?",
+              "मेरे पास कोई चारा नहीं था।",
+              "तुमने कभी अलविदा नहीं कहा।",
+              "मैंने इसे हर दिन संभाल कर रखा।",
+              "तो इस बार रुक जाइए!",
+              "मैं तुम्हें सब कुछ बताता हूँ।"
+            ],
+            "ja": [
+              "あなたが出ていった夜ね。",
+              "これ、ママなの？",
+              "ずっと昔のことよ。",
+              "どうして出ていったの？",
+              "そうするしかなかったんだ。",
+              "さよならも言わなかったわね。",
+              "毎日ずっと持っていたよ。",
+              "じゃあ今度はここにいて！",
+              "すべて話そう。"
+            ],
+            "ko": [
+              "당신이 떠난 그 밤이에요.",
+              "이거 엄마예요?",
+              "아주 오래전이란다.",
+              "왜 떠났어요?",
+              "어쩔 수 없었단다.",
+              "작별 인사도 안 했잖아요.",
+              "매일 이걸 간직했어.",
+              "그럼 이번엔 있어 줘요!",
+              "모든 걸 다 이야기해 줄게."
+            ],
+            "zh": [
+              "那是你离开的那一夜。",
+              "这是你吗，妈妈？",
+              "很久以前了。",
+              "你为什么离开？",
+              "我别无选择。",
+              "你从来没说过再见。",
+              "我每天都带着它。",
+              "那这次就留下来吧！",
+              "让我把一切都告诉你们。"
+            ],
+            "id": [
+              "Itu malam saat kau pergi.",
+              "Itu Ibu?",
+              "Sudah lama sekali.",
+              "Kenapa kau pergi?",
+              "Aku tidak punya pilihan.",
+              "Kau tak pernah berpamitan.",
+              "Aku menyimpannya setiap hari.",
+              "Kalau begitu, tinggallah kali ini!",
+              "Biar kuceritakan semuanya."
+            ],
+            "vi": [
+              "Đó là đêm anh ra đi.",
+              "Đó là mẹ ạ?",
+              "Lâu lắm rồi.",
+              "Sao bố lại đi?",
+              "Bố không có lựa chọn nào khác.",
+              "Anh chưa từng nói lời tạm biệt.",
+              "Ngày nào bố cũng giữ nó bên mình.",
+              "Vậy lần này bố ở lại nhé!",
+              "Để bố kể hết cho các con nghe."
+            ],
+            "bn": [
+              "এটা সেই রাত, যেদিন তুমি চলে গিয়েছিলে।",
+              "এটা কি তুমি, মা?",
+              "অনেক দিন আগের কথা।",
+              "তুমি কেন চলে গিয়েছিলে?",
+              "আমার কোনো উপায় ছিল না।",
+              "তুমি কখনো বিদায় বলোনি।",
+              "আমি প্রতিদিন এটা সাথে রেখেছি।",
+              "তাহলে এবার থেকে যাও!",
+              "আমি তোমাদের সব বলছি।"
+            ],
+            "ur": [
+              "یہ وہ رات ہے جب تم چلے گئے تھے۔",
+              "کیا یہ آپ ہیں، امی؟",
+              "بہت عرصہ پہلے۔",
+              "آپ کیوں چلے گئے؟",
+              "میرے پاس کوئی چارہ نہیں تھا۔",
+              "تم نے کبھی خدا حافظ نہیں کہا۔",
+              "میں نے اسے ہر دن سنبھال کر رکھا۔",
+              "تو اس بار رک جائیں!",
+              "میں تمہیں سب کچھ بتاتا ہوں۔"
+            ],
+            "ta": [
+              "நீ போன அந்த இரவு இது.",
+              "இது நீங்களா, அம்மா?",
+              "ரொம்ப நாளைக்கு முன்பு.",
+              "ஏன் போனீர்கள்?",
+              "எனக்கு வேறு வழி இல்லை.",
+              "நீ விடைபெறவே இல்லை.",
+              "நான் இதை ஒவ்வொரு நாளும் வைத்திருந்தேன்.",
+              "அப்போ இந்த முறை இருங்கள்!",
+              "உங்களுக்கு எல்லாவற்றையும் சொல்கிறேன்."
+            ],
+            "te": [
+              "నువ్వు వెళ్ళిపోయిన రాత్రి ఇదే.",
+              "ఇది నువ్వేనా, అమ్మా?",
+              "చాలా కాలం క్రితం.",
+              "ఎందుకు వెళ్ళిపోయారు?",
+              "నాకు వేరే దారి లేదు.",
+              "నువ్వు ఎప్పుడూ వీడ్కోలు చెప్పలేదు.",
+              "దీన్ని ప్రతి రోజూ దాచుకున్నాను.",
+              "అయితే ఈసారి ఉండిపోండి!",
+              "మీకు అంతా చెబుతాను."
+            ],
+            "mr": [
+              "हीच ती रात्र, जेव्हा तू निघून गेलास.",
+              "ही तू आहेस का, आई?",
+              "खूप वर्षांपूर्वी.",
+              "तुम्ही का निघून गेलात?",
+              "माझ्याकडे दुसरा पर्याय नव्हता.",
+              "तू कधीच निरोप घेतला नाहीस.",
+              "मी हे रोज जपून ठेवलं.",
+              "मग या वेळी थांबा!",
+              "मी तुम्हाला सगळं सांगतो."
             ]
           }
         }

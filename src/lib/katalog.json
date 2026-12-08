@@ -1010,6 +1010,18 @@
             [
               26.15,
               28.73
+            ],
+            [
+              29.8,
+              33.25
+            ],
+            [
+              34.06,
+              36.66
+            ],
+            [
+              37.83,
+              41.22
             ]
           ],
           "text": {
@@ -1022,7 +1034,10 @@
               "You never said goodbye.",
               "I kept this every single day.",
               "Then stay this time!",
-              "Let me tell you everything."
+              "Let me tell you everything.",
+              "It was the night of the big storm.",
+              "I waited by the gate until morning.",
+              "And I never stopped looking for the way home."
             ],
             "tr": [
               "Bu, gittiğin gece.",
@@ -1033,7 +1048,10 @@
               "Hiç veda etmedin.",
               "Bunu her gün yanımda taşıdım.",
               "O zaman bu sefer kal!",
-              "Size her şeyi anlatayım."
+              "Size her şeyi anlatayım.",
+              "Büyük fırtınanın olduğu geceydi.",
+              "Sabaha kadar kapının önünde bekledim.",
+              "Eve giden yolu aramaktan hiç vazgeçmedim."
             ],
             "es": [
               "Esa es la noche en que te fuiste.",
@@ -1044,7 +1062,10 @@
               "Nunca te despediste.",
               "Lo guardé cada día.",
               "¡Entonces quédate esta vez!",
-              "Déjame contaros todo."
+              "Déjame contaros todo.",
+              "Fue la noche de la gran tormenta.",
+              "Esperé junto a la puerta hasta la mañana.",
+              "Y nunca dejé de buscar el camino a casa."
             ],
             "fr": [
               "C'est la nuit où tu es parti.",
@@ -1055,7 +1076,10 @@
               "Tu n'as jamais dit au revoir.",
               "Je l'ai gardée chaque jour.",
               "Alors reste cette fois !",
-              "Laissez-moi tout vous raconter."
+              "Laissez-moi tout vous raconter.",
+              "C'était la nuit de la grande tempête.",
+              "J'ai attendu près du portail jusqu'au matin.",
+              "Et je n'ai jamais cessé de chercher le chemin de la maison."
             ],
             "de": [
               "Das ist die Nacht, in der du gegangen bist.",
@@ -1066,7 +1090,10 @@
               "Du hast dich nie verabschiedet.",
               "Ich habe es jeden Tag bei mir getragen.",
               "Dann bleib diesmal!",
-              "Lasst mich euch alles erzählen."
+              "Lasst mich euch alles erzählen.",
+              "Es war die Nacht des großen Sturms.",
+              "Ich wartete am Tor bis zum Morgen.",
+              "Und ich habe nie aufgehört, den Weg nach Hause zu suchen."
             ],
             "it": [
               "Quella è la notte in cui sei partito.",
@@ -1077,7 +1104,10 @@
               "Non hai mai detto addio.",
               "L'ho tenuta con me ogni giorno.",
               "Allora resta questa volta!",
-              "Lasciate che vi racconti tutto."
+              "Lasciate che vi racconti tutto.",
+              "Era la notte della grande tempesta.",
+              "Ho aspettato al cancello fino al mattino.",
+              "E non ho mai smesso di cercare la strada di casa."
             ],
             "pt": [
               "Essa é a noite em que você partiu.",
@@ -1088,7 +1118,10 @@
               "Você nunca se despediu.",
               "Guardei isto todos os dias.",
               "Então fique desta vez!",
-              "Deixem-me contar tudo."
+              "Deixem-me contar tudo.",
+              "Era a noite da grande tempestade.",
+              "Esperei junto ao portão até de manhã.",
+              "E nunca parei de procurar o caminho de casa."
             ],
             "ru": [
               "Это ночь, когда ты ушёл.",
@@ -1099,7 +1132,10 @@
               "Ты даже не попрощался.",
               "Я хранил это каждый день.",
               "Тогда останься в этот раз!",
-              "Позвольте мне рассказать вам всё."
+              "Позвольте мне рассказать вам всё.",
+              "Это была ночь большой бури.",
+              "Я ждал у ворот до самого утра.",
+              "И я никогда не переставал искать дорогу домой."
             ],
             "ar": [
               "هذه هي الليلة التي رحلت فيها.",
@@ -1110,7 +1146,10 @@
               "لم تقل وداعًا أبدًا.",
               "احتفظت بهذه كل يوم.",
               "إذن ابقَ هذه المرة!",
-              "دعوني أخبركم بكل شيء."
+              "دعوني أخبركم بكل شيء.",
+              "كانت ليلة العاصفة الكبرى.",
+              "انتظرت عند البوابة حتى الصباح.",
+              "ولم أتوقف يومًا عن البحث عن الطريق إلى البيت."
             ],
             "hi": [
               "यह वह रात है जब तुम चले गए थे।",
@@ -1121,7 +1160,10 @@
               "तुमने कभी अलविदा नहीं कहा।",
               "मैंने इसे हर दिन संभाल कर रखा।",
               "तो इस बार रुक जाइए!",
-              "मैं तुम्हें सब कुछ बताता हूँ।"
+              "मैं तुम्हें सब कुछ बताता हूँ।",
+              "वह बड़े तूफ़ान की रात थी।",
+              "मैं सुबह तक फाटक पर इंतज़ार करता रहा।",
+              "और मैंने घर का रास्ता खोजना कभी नहीं छोड़ा।"
             ],
             "ja": [
               "あなたが出ていった夜ね。",
@@ -1132,7 +1174,10 @@
               "さよならも言わなかったわね。",
               "毎日ずっと持っていたよ。",
               "じゃあ今度はここにいて！",
-              "すべて話そう。"
+              "すべて話そう。",
+              "それは大嵐の夜でした。",
+              "私は朝まで門のそばで待ちました。",
+              "そして、家への道を探すのをやめたことはありません。"
             ],
             "ko": [
               "당신이 떠난 그 밤이에요.",
@@ -1143,7 +1188,10 @@
               "작별 인사도 안 했잖아요.",
               "매일 이걸 간직했어.",
               "그럼 이번엔 있어 줘요!",
-              "모든 걸 다 이야기해 줄게."
+              "모든 걸 다 이야기해 줄게.",
+              "큰 폭풍이 몰아치던 밤이었어요.",
+              "저는 아침까지 문 앞에서 기다렸어요.",
+              "그리고 집으로 가는 길을 찾는 걸 멈춘 적이 없어요."
             ],
             "zh": [
               "那是你离开的那一夜。",
@@ -1154,7 +1202,10 @@
               "你从来没说过再见。",
               "我每天都带着它。",
               "那这次就留下来吧！",
-              "让我把一切都告诉你们。"
+              "让我把一切都告诉你们。",
+              "那是大风暴的夜晚。",
+              "我在门口一直等到天亮。",
+              "我从未停止寻找回家的路。"
             ],
             "id": [
               "Itu malam saat kau pergi.",
@@ -1165,7 +1216,10 @@
               "Kau tak pernah berpamitan.",
               "Aku menyimpannya setiap hari.",
               "Kalau begitu, tinggallah kali ini!",
-              "Biar kuceritakan semuanya."
+              "Biar kuceritakan semuanya.",
+              "Itu adalah malam badai besar.",
+              "Aku menunggu di gerbang sampai pagi.",
+              "Dan aku tidak pernah berhenti mencari jalan pulang."
             ],
             "vi": [
               "Đó là đêm anh ra đi.",
@@ -1176,7 +1230,10 @@
               "Anh chưa từng nói lời tạm biệt.",
               "Ngày nào bố cũng giữ nó bên mình.",
               "Vậy lần này bố ở lại nhé!",
-              "Để bố kể hết cho các con nghe."
+              "Để bố kể hết cho các con nghe.",
+              "Đó là đêm của trận bão lớn.",
+              "Tôi đã đợi ở cổng cho đến sáng.",
+              "Và tôi chưa bao giờ ngừng tìm đường về nhà."
             ],
             "bn": [
               "এটা সেই রাত, যেদিন তুমি চলে গিয়েছিলে।",
@@ -1187,7 +1244,10 @@
               "তুমি কখনো বিদায় বলোনি।",
               "আমি প্রতিদিন এটা সাথে রেখেছি।",
               "তাহলে এবার থেকে যাও!",
-              "আমি তোমাদের সব বলছি।"
+              "আমি তোমাদের সব বলছি।",
+              "সেটা ছিল বড় ঝড়ের রাত।",
+              "আমি ভোর পর্যন্ত ফটকের কাছে অপেক্ষা করেছিলাম।",
+              "আর বাড়ি ফেরার পথ খোঁজা আমি কখনো থামাইনি।"
             ],
             "ur": [
               "یہ وہ رات ہے جب تم چلے گئے تھے۔",
@@ -1198,7 +1258,10 @@
               "تم نے کبھی خدا حافظ نہیں کہا۔",
               "میں نے اسے ہر دن سنبھال کر رکھا۔",
               "تو اس بار رک جائیں!",
-              "میں تمہیں سب کچھ بتاتا ہوں۔"
+              "میں تمہیں سب کچھ بتاتا ہوں۔",
+              "وہ بڑے طوفان کی رات تھی۔",
+              "میں صبح تک پھاٹک پر انتظار کرتا رہا۔",
+              "اور میں نے گھر کا راستہ ڈھونڈنا کبھی نہیں چھوڑا۔"
             ],
             "ta": [
               "நீ போன அந்த இரவு இது.",
@@ -1209,7 +1272,10 @@
               "நீ விடைபெறவே இல்லை.",
               "நான் இதை ஒவ்வொரு நாளும் வைத்திருந்தேன்.",
               "அப்போ இந்த முறை இருங்கள்!",
-              "உங்களுக்கு எல்லாவற்றையும் சொல்கிறேன்."
+              "உங்களுக்கு எல்லாவற்றையும் சொல்கிறேன்.",
+              "அது பெரும் புயல் வீசிய இரவு.",
+              "காலை வரை வாசலில் காத்திருந்தேன்.",
+              "வீட்டுக்கான வழியைத் தேடுவதை நான் ஒருபோதும் நிறுத்தவில்லை."
             ],
             "te": [
               "నువ్వు వెళ్ళిపోయిన రాత్రి ఇదే.",
@@ -1220,7 +1286,10 @@
               "నువ్వు ఎప్పుడూ వీడ్కోలు చెప్పలేదు.",
               "దీన్ని ప్రతి రోజూ దాచుకున్నాను.",
               "అయితే ఈసారి ఉండిపోండి!",
-              "మీకు అంతా చెబుతాను."
+              "మీకు అంతా చెబుతాను.",
+              "అది పెద్ద తుఫాను రాత్రి.",
+              "ఉదయం వరకు గేటు దగ్గర వేచి ఉన్నాను.",
+              "ఇంటికి దారి వెతకడం నేను ఎప్పుడూ ఆపలేదు."
             ],
             "mr": [
               "हीच ती रात्र, जेव्हा तू निघून गेलास.",
@@ -1231,7 +1300,10 @@
               "तू कधीच निरोप घेतला नाहीस.",
               "मी हे रोज जपून ठेवलं.",
               "मग या वेळी थांबा!",
-              "मी तुम्हाला सगळं सांगतो."
+              "मी तुम्हाला सगळं सांगतो.",
+              "ती मोठ्या वादळाची रात्र होती.",
+              "मी सकाळपर्यंत फाटकाजवळ वाट पाहिली.",
+              "आणि घरचा रस्ता शोधणे मी कधीच थांबवले नाही."
             ]
           }
         }

@@ -14,6 +14,7 @@ import { Route as AyarlarRouteImport } from './routes/ayarlar'
 import { Route as GirisRouteImport } from './routes/giris'
 import { Route as JetonRouteImport } from './routes/jeton'
 import { Route as KapsulRouteImport } from './routes/kapsul'
+import { Route as OyunRouteImport } from './routes/oyun'
 import { Route as ProfilRouteImport } from './routes/profil'
 import { Route as YonetimRouteImport } from './routes/yonetim'
 import { Route as DiziSlugRouteImport } from './routes/dizi.$slug'
@@ -44,6 +45,11 @@ const KapsulRoute = KapsulRouteImport.update({
   path: '/kapsul',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OyunRoute = OyunRouteImport.update({
+  id: '/oyun',
+  path: '/oyun',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProfilRoute = ProfilRouteImport.update({
   id: '/profil',
   path: '/profil',
@@ -71,6 +77,7 @@ export interface FileRoutesByFullPath {
   '/giris': typeof GirisRoute
   '/jeton': typeof JetonRoute
   '/kapsul': typeof KapsulRoute
+  '/oyun': typeof OyunRoute
   '/profil': typeof ProfilRoute
   '/yonetim': typeof YonetimRoute
   '/dizi/$slug': typeof DiziSlugRoute
@@ -82,6 +89,7 @@ export interface FileRoutesByTo {
   '/giris': typeof GirisRoute
   '/jeton': typeof JetonRoute
   '/kapsul': typeof KapsulRoute
+  '/oyun': typeof OyunRoute
   '/profil': typeof ProfilRoute
   '/yonetim': typeof YonetimRoute
   '/dizi/$slug': typeof DiziSlugRoute
@@ -94,6 +102,7 @@ export interface FileRoutesById {
   '/giris': typeof GirisRoute
   '/jeton': typeof JetonRoute
   '/kapsul': typeof KapsulRoute
+  '/oyun': typeof OyunRoute
   '/profil': typeof ProfilRoute
   '/yonetim': typeof YonetimRoute
   '/dizi/$slug': typeof DiziSlugRoute
@@ -107,6 +116,7 @@ export interface FileRouteTypes {
     | '/giris'
     | '/jeton'
     | '/kapsul'
+    | '/oyun'
     | '/profil'
     | '/yonetim'
     | '/dizi/$slug'
@@ -118,6 +128,7 @@ export interface FileRouteTypes {
     | '/giris'
     | '/jeton'
     | '/kapsul'
+    | '/oyun'
     | '/profil'
     | '/yonetim'
     | '/dizi/$slug'
@@ -129,6 +140,7 @@ export interface FileRouteTypes {
     | '/giris'
     | '/jeton'
     | '/kapsul'
+    | '/oyun'
     | '/profil'
     | '/yonetim'
     | '/dizi/$slug'
@@ -141,6 +153,7 @@ export interface RootRouteChildren {
   GirisRoute: typeof GirisRoute
   JetonRoute: typeof JetonRoute
   KapsulRoute: typeof KapsulRoute
+  OyunRoute: typeof OyunRoute
   ProfilRoute: typeof ProfilRoute
   YonetimRoute: typeof YonetimRoute
   DiziSlugRoute: typeof DiziSlugRoute
@@ -184,6 +197,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KapsulRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/oyun': {
+      id: '/oyun'
+      path: '/oyun'
+      fullPath: '/oyun'
+      preLoaderRoute: typeof OyunRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/profil': {
       id: '/profil'
       path: '/profil'
@@ -221,6 +241,7 @@ const rootRouteChildren: RootRouteChildren = {
   GirisRoute: GirisRoute,
   JetonRoute: JetonRoute,
   KapsulRoute: KapsulRoute,
+  OyunRoute: OyunRoute,
   ProfilRoute: ProfilRoute,
   YonetimRoute: YonetimRoute,
   DiziSlugRoute: DiziSlugRoute,

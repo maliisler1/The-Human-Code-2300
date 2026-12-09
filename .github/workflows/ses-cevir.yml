@@ -1,0 +1,38 @@
+name: ses-cevir
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "ids or convert", default: convert}
+      jobs: {description: "space separated name:voice_id (input ses-in/<name>.wav)", default: ""}
+      search: {description: "voice names to look up, comma separated", default: ""}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: ref-gecici, fetch-depth: 1}
+      - name: ids
+        if: inputs.mode == 'ids'
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}", S: "${{ inputs.search }}"}
+        run: |
+          mkdir -p ses-out
+          IFS=','; for q in $S; do
+            curl -s -G "https://api.elevenlabs.io/v1/shared-voices" --data-urlencode "search=$q" --data-urlencode "page_size=5" -H "xi-api-key: $K" | jq -c '[.voices[]? | {name,voice_id,public_owner_id}]' >> ses-out/ids.txt
+            curl -s -G "https://api.elevenlabs.io/v2/voices" --data-urlencode "search=$q" -H "xi-api-key: $K" | jq -c '[.voices[]? | {name,voice_id}]' >> ses-out/ids.txt
+          done
+          cat ses-out/ids.txt
+      - name: convert
+        if: inputs.mode == 'convert'
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}", J: "${{ inputs.jobs }}"}
+        run: |
+          mkdir -p ses-out
+          for j in $J; do n=${j%%:*}; v=${j#*:}
+            code=$(curl -s -o ses-out/$n.mp3 -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/speech-to-speech/$v?output_format=mp3_44100_128" -H "xi-api-key: $K" -F "audio=@ses-in/$n.wav" -F "model_id=eleven_english_sts_v2")
+            echo "$n $code $(stat -c%s ses-out/$n.mp3)"; [ "$code" = 200 ] || { cat ses-out/$n.mp3; rm ses-out/$n.mp3; }
+          done
+      - name: commit
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add ses-out; git commit -qm "ses-cevir" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin ref-gecici && git push -q origin HEAD:ref-gecici && break; sleep 5; done

@@ -1,10 +1,8 @@
 name: ses-cevir
 on:
-  workflow_dispatch:
-    inputs:
-      mode: {description: "ids or convert", default: convert}
-      jobs: {description: "space separated name:voice_id (input ses-in/<name>.wav)", default: ""}
-      search: {description: "voice names to look up, comma separated", default: ""}
+  push:
+    branches: [ref-gecici]
+    paths: ['ses-in/jobs.txt']
 permissions: {contents: write}
 jobs:
   run:
@@ -12,9 +10,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: ref-gecici, fetch-depth: 1}
+      - id: cfg
+        run: |
+          echo "mode=$(sed -n 1p ses-in/jobs.txt)" >> $GITHUB_OUTPUT
+          echo "arg=$(sed -n 2p ses-in/jobs.txt)" >> $GITHUB_OUTPUT
       - name: ids
-        if: inputs.mode == 'ids'
-        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}", S: "${{ inputs.search }}"}
+        if: startsWith(steps.cfg.outputs.mode, 'ids')
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}", S: "${{ steps.cfg.outputs.arg }}"}
         run: |
           mkdir -p ses-out
           IFS=','; for q in $S; do
@@ -23,8 +25,8 @@ jobs:
           done
           cat ses-out/ids.txt
       - name: convert
-        if: inputs.mode == 'convert'
-        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}", J: "${{ inputs.jobs }}"}
+        if: startsWith(steps.cfg.outputs.mode, 'convert')
+        env: {K: "${{ secrets.ELEVENLABS_API_KEY }}", J: "${{ steps.cfg.outputs.arg }}"}
         run: |
           mkdir -p ses-out
           for j in $J; do n=${j%%:*}; v=${j#*:}

@@ -23,8 +23,8 @@ describe("animasyon kataloğu", () => {
   });
   it("depoda olması gereken dosyaları sayar", () => {
     // 29 fragman + karakter bölümleri + Dusty'nin 5 ek bölümü + Abram, Nova ve Leon (2 bölüm); afişler uygulamayla gelir (Mia'nın ve Zip Zap'inki depodan).
-    expect(catalogPaths(BUNDLED_CATALOG)).toHaveLength(30 + 535 + 5 + 4 + 7);
-    expect(catalogPaths(BUNDLED_CATALOG, true)).toHaveLength(30 + 535 + 5 + 4 + 35);
+    expect(catalogPaths(BUNDLED_CATALOG)).toHaveLength(30 + 542 + 5 + 4 + 7);
+    expect(catalogPaths(BUNDLED_CATALOG, true)).toHaveLength(30 + 542 + 5 + 4 + 35);
     expect(catalogPaths([{ key: "yeni", name: "Yeni", tr: "a", en: "b", episodes: 2 }])).toEqual([
       "karakterler/yeni.mp4",
       "karakterler/yeni.webp",

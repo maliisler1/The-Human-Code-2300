@@ -2,10 +2,10 @@ import { describe, expect, it } from "vitest";
 import { BUNDLED_CATALOG, BUNDLED_SPOTLIGHT, UPCOMING_CHARACTERS, catalogPaths, characterEpisode, parseCatalog, parseSpotlight, splitCharacters } from "@/lib/characters";
 
 describe("animasyon kataloğu", () => {
-  it("uygulamayla gelen katalogda 29 karakterin hepsi bölümlü", () => {
+  it("uygulamayla gelen katalogda 30 karakterin hepsi bölümlü", () => {
     const { featured, soon } = splitCharacters(UPCOMING_CHARACTERS);
     expect(featured.map((c) => c.key).slice(0, 5)).toEqual(["leon", "chicken-gang", "pim", "mia", "abram-hikayesi"]);
-    expect(featured).toHaveLength(29);
+    expect(featured).toHaveLength(30);
     expect(soon).toHaveLength(0);
   });
   it("vitrinin başına alınacak dizi katalogdan okunur", () => {
@@ -22,9 +22,9 @@ describe("animasyon kataloğu", () => {
     expect(characterEpisode(bip, 1)).toBe("");
   });
   it("depoda olması gereken dosyaları sayar", () => {
-    // 28 fragman + karakter bölümleri + Dusty'nin 5 ek bölümü + Abram, Nova ve Leon (2 bölüm); afişler uygulamayla gelir (Mia'nınki depodan).
-    expect(catalogPaths(BUNDLED_CATALOG)).toHaveLength(29 + 515 + 5 + 4 + 6);
-    expect(catalogPaths(BUNDLED_CATALOG, true)).toHaveLength(29 + 515 + 5 + 4 + 34);
+    // 29 fragman + karakter bölümleri + Dusty'nin 5 ek bölümü + Abram, Nova ve Leon (2 bölüm); afişler uygulamayla gelir (Mia'nın ve Zip Zap'inki depodan).
+    expect(catalogPaths(BUNDLED_CATALOG)).toHaveLength(30 + 535 + 5 + 4 + 7);
+    expect(catalogPaths(BUNDLED_CATALOG, true)).toHaveLength(30 + 535 + 5 + 4 + 35);
     expect(catalogPaths([{ key: "yeni", name: "Yeni", tr: "a", en: "b", episodes: 2 }])).toEqual([
       "karakterler/yeni.mp4",
       "karakterler/yeni.webp",

@@ -33,7 +33,7 @@ export type CatalogCharacter = { key: string; name: string; tr: string; en: stri
 
 /** Afişi uygulamayla birlikte gelen karakterler (public/karakterler/<key>.webp). */
 /** Kapağı siteden okunan karakterler: afiş değişince yeni sürüm gerekmesin. */
-const REMOTE_POSTERS = new Set(["mia"]);
+const REMOTE_POSTERS = new Set(["mia", "zip-zap"]);
 const BUNDLED_POSTERS = new Set(bundledCatalog.characters.map((c) => c.key).filter((k) => !REMOTE_POSTERS.has(k)));
 
 export const trailerPath = (key: string) => `karakterler/${key}.mp4`;

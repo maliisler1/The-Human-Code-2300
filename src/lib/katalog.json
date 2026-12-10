@@ -308,6 +308,34 @@
   ],
   "shelves": [
     {
+      "key": "yeni",
+      "tr": "Yeni",
+      "en": "New",
+      "members": [
+        "zip-zap"
+      ],
+      "loc": {
+        "de": "Neu",
+        "fr": "Nouveau",
+        "es": "Nuevo",
+        "pt": "Novo",
+        "it": "Nuovo",
+        "ru": "Новое",
+        "ar": "جديد",
+        "hi": "नया",
+        "zh": "新品",
+        "ja": "新着",
+        "ko": "신작",
+        "id": "Baru",
+        "vi": "Mới",
+        "bn": "নতুন",
+        "ur": "نیا",
+        "mr": "नवीन",
+        "te": "కొత్త",
+        "ta": "புதியது"
+      }
+    },
+    {
       "key": "ev",
       "tr": "Ev halleri",
       "en": "Home life",
@@ -417,7 +445,6 @@
       "tr": "Minik hayalperestler",
       "en": "Little dreamers",
       "members": [
-        "zip-zap",
         "nova",
         "lumo",
         "glim",

@@ -1,5 +1,6 @@
 (function(){
-const sl=ms=>new Promise(r=>setTimeout(r,ms));
+let sl=ms=>new Promise(r=>setTimeout(r,ms));
+try{ const wk=new Worker(URL.createObjectURL(new Blob(["onmessage=e=>setTimeout(()=>postMessage(e.data.id),e.data.ms)"],{type:'text/javascript'}))); const pend={}; let cnt=0; wk.onmessage=e=>{ const f=pend[e.data]; delete pend[e.data]; if(f) f(); }; sl=ms=>new Promise(r=>{ const id=++cnt; pend[id]=r; wk.postMessage({id,ms}); }); window.__wk=true; }catch(e){ window.__wk=false; }
 window.__net=window.__net||[]; window.__log3=window.__log3||[]; window.__fail=window.__fail||[];
 if(!window.__hook7){ window.__hook7=true;
  const of=window.fetch; window.fetch=async function(...a){ const u=(typeof a[0]==='string'?a[0]:a[0]&&a[0].url)||''; const r=await of.apply(this,a); if(/animated-image\/create/.test(u)){ try{ window.__net.push({s:r.status,b:(await r.clone().text()).slice(0,1500)}); }catch(e){} } return r; };

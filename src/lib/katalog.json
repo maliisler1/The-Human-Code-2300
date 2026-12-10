@@ -312,6 +312,7 @@
       "tr": "Yeni",
       "en": "New",
       "members": [
+        "leon",
         "zip-zap"
       ],
       "loc": {
@@ -475,38 +476,11 @@
   ],
   "characters": [
     {
-      "key": "zip-zap",
-      "name": "Zip Zap",
-      "tr": "Işıklı antenli minik bir yaratık. Konuşmaz, ama herkes anlar.",
-      "en": "A tiny creature with a glowing antenna. It never speaks, but everyone understands.",
-      "episodes": 20,
-      "loc": {
-        "de": "Ein winziges Wesen mit leuchtender Antenne. Es spricht nie, aber jeder versteht es.",
-        "fr": "Une minuscule créature à l'antenne lumineuse. Elle ne parle jamais, mais tout le monde la comprend.",
-        "es": "Una criaturita con antena luminosa. Nunca habla, pero todos la entienden.",
-        "pt": "Uma criaturinha com antena luminosa. Nunca fala, mas todos entendem.",
-        "it": "Una minuscola creatura con l'antenna luminosa. Non parla mai, ma tutti la capiscono.",
-        "ru": "Крошечное существо со светящейся антенной. Оно не говорит, но понятно всем.",
-        "ar": "مخلوق صغير بهوائي مضيء. لا يتكلم أبدًا، لكن الجميع يفهمه.",
-        "hi": "चमकते एंटीने वाला नन्हा जीव। वह बोलता नहीं, पर सब उसे समझते हैं।",
-        "zh": "头顶发光天线的小家伙。它从不说话，但人人都懂。",
-        "ja": "光るアンテナを持つ小さな生き物。しゃべらないけれど、みんなに伝わる。",
-        "ko": "빛나는 안테나를 가진 작은 생명체. 말은 없지만 누구나 알아듣는다.",
-        "id": "Makhluk mungil berantena bercahaya. Ia tak pernah bicara, tapi semua orang mengerti.",
-        "vi": "Sinh vật bé xíu có chiếc ăng-ten phát sáng. Nó không nói, nhưng ai cũng hiểu.",
-        "bn": "জ্বলজ্বলে অ্যান্টেনাওয়ালা ছোট্ট প্রাণী। সে কথা বলে না, তবু সবাই বোঝে।",
-        "ur": "چمکتے اینٹینا والی ننھی سی مخلوق۔ وہ بولتی نہیں، مگر سب سمجھ لیتے ہیں۔",
-        "mr": "चमकणाऱ्या अँटेनाचा छोटासा जीव. तो बोलत नाही, पण सगळ्यांना कळतं.",
-        "te": "మెరిసే యాంటెన్నా ఉన్న చిన్న జీవి. అది మాట్లాడదు, కానీ అందరికీ అర్థమవుతుంది.",
-        "ta": "ஒளிரும் ஆண்டெனா கொண்ட குட்டி உயிரினம். அது பேசாது, ஆனாலும் எல்லோருக்கும் புரியும்."
-      }
-    },
-    {
       "key": "leon",
       "name": "Leon",
       "tr": "Gerçek bir hikâye: Leon, dünyada gitmediği ülke kalmamış kurnaz ve gizemli bir tekir. Bir gün Abram'ın bahçesine çıkageldi. Kiri ile Kori'nin babası o mu?",
       "en": "A true story: Leon is a sly, mysterious tabby who has travelled all over the world. One day he showed up in Abram's garden. Is he Kiri and Kori's dad?",
-      "episodes": 3,
+      "episodes": 10,
       "loc": {
         "de": "Eine wahre Geschichte: Leon ist ein schlauer, geheimnisvoller Tigerkater, der schon die ganze Welt bereist hat. Eines Tages tauchte er in Abrams Garten auf. Ist er der Vater von Kiri und Kori?",
         "fr": "Une histoire vraie : Leon est un chat tigré rusé et mystérieux qui a parcouru le monde entier. Un jour, il est apparu dans le jardin d'Abram. Serait-il le papa de Kiri et Kori ?",
@@ -1361,7 +1335,2036 @@
               "आणि घरचा रस्ता शोधणे मी कधीच थांबवले नाही."
             ]
           }
+        },
+        "4": {
+          "cues": [
+            [
+              0.38,
+              5.11
+            ],
+            [
+              5.23,
+              10.33
+            ],
+            [
+              10.75,
+              15.46
+            ],
+            [
+              15.74,
+              20.33
+            ],
+            [
+              21.49,
+              25.32
+            ],
+            [
+              26.84,
+              29.86
+            ],
+            [
+              31.18,
+              36.11
+            ],
+            [
+              36.69,
+              41.1
+            ],
+            [
+              41.88,
+              46.21
+            ],
+            [
+              46.8,
+              51.17
+            ]
+          ],
+          "text": {
+            "en": [
+              "The night I left, a storm shook the whole sky.",
+              "Why did you go outside?",
+              "I heard a tiny cry beyond the wall.",
+              "Was somebody lost?",
+              "A little kitten, alone in the rain.",
+              "And you went to save her.",
+              "Yes. But the bridge washed away, and every road closed.",
+              "So you could not come home!",
+              "Then you never left us on purpose.",
+              "Never. Not for one single day."
+            ],
+            "tr": [
+              "Ayrıldığım gece, fırtına bütün gökyüzünü sarstı.",
+              "Neden dışarı çıktın?",
+              "Duvarın ötesinden minicik bir ses duydum.",
+              "Biri mi kayboldu?",
+              "Yağmurda yapayalnız küçük bir yavru kedi.",
+              "Ve onu kurtarmaya gittin.",
+              "Evet. Ama köprü yıkıldı ve bütün yollar kapandı.",
+              "Yani eve dönemedin!",
+              "Demek bizi bilerek bırakmadın.",
+              "Asla. Tek bir gün bile."
+            ],
+            "es": [
+              "La noche en que me fui, una tormenta sacudió todo el cielo.",
+              "¿Por qué saliste?",
+              "Oí un llanto diminuto al otro lado del muro.",
+              "¿Alguien se había perdido?",
+              "Un gatito, solo bajo la lluvia.",
+              "Y fuiste a salvarlo.",
+              "Sí. Pero el puente se derrumbó y todos los caminos se cerraron.",
+              "¡Entonces no pudiste volver a casa!",
+              "Entonces no nos dejaste a propósito.",
+              "Nunca. Ni un solo día."
+            ],
+            "fr": [
+              "La nuit où je suis parti, un orage a secoué tout le ciel.",
+              "Pourquoi es-tu sorti ?",
+              "J'ai entendu un tout petit cri au-delà du mur.",
+              "Quelqu'un s'était perdu ?",
+              "Un chaton, seul sous la pluie.",
+              "Et tu es allé le sauver.",
+              "Oui. Mais le pont s'est effondré et toutes les routes ont été coupées.",
+              "Alors tu n'as pas pu rentrer !",
+              "Donc tu ne nous as pas quittés exprès.",
+              "Jamais. Pas un seul jour."
+            ],
+            "de": [
+              "In der Nacht, als ich ging, erschütterte ein Sturm den ganzen Himmel.",
+              "Warum bist du rausgegangen?",
+              "Ich hörte einen winzigen Schrei hinter der Mauer.",
+              "Hatte sich jemand verirrt?",
+              "Ein kleines Kätzchen, allein im Regen.",
+              "Und du bist losgegangen, um es zu retten.",
+              "Ja. Aber die Brücke wurde weggespült, und alle Wege waren gesperrt.",
+              "Dann konntest du nicht nach Hause!",
+              "Dann hast du uns nie absichtlich verlassen.",
+              "Niemals. Nicht einen einzigen Tag."
+            ],
+            "it": [
+              "La notte in cui partii, una tempesta scosse tutto il cielo.",
+              "Perché sei uscito?",
+              "Ho sentito un piccolo grido oltre il muro.",
+              "Qualcuno si era perso?",
+              "Un gattino, solo sotto la pioggia.",
+              "E sei andato a salvarlo.",
+              "Sì. Ma il ponte è crollato e tutte le strade si sono chiuse.",
+              "Quindi non potevi tornare a casa!",
+              "Allora non ci hai lasciati di proposito.",
+              "Mai. Nemmeno per un giorno."
+            ],
+            "pt": [
+              "Na noite em que parti, uma tempestade sacudiu o céu inteiro.",
+              "Por que você saiu?",
+              "Ouvi um chorinho minúsculo do outro lado do muro.",
+              "Alguém tinha se perdido?",
+              "Um gatinho, sozinho na chuva.",
+              "E você foi salvá-lo.",
+              "Sim. Mas a ponte desabou e todas as estradas fecharam.",
+              "Então você não pôde voltar para casa!",
+              "Então você nunca nos deixou de propósito.",
+              "Nunca. Nem por um único dia."
+            ],
+            "ru": [
+              "В ночь, когда я ушёл, буря сотрясла всё небо.",
+              "Зачем ты вышел наружу?",
+              "Я услышал крошечный писк за стеной.",
+              "Кто-то потерялся?",
+              "Маленький котёнок, один под дождём.",
+              "И ты пошёл его спасать.",
+              "Да. Но мост смыло, и все дороги закрылись.",
+              "Значит, ты не смог вернуться домой!",
+              "Значит, ты не бросил нас нарочно.",
+              "Никогда. Ни на один день."
+            ],
+            "ar": [
+              "في الليلة التي رحلتُ فيها، هزّت عاصفةٌ السماء كلها.",
+              "لماذا خرجتَ؟",
+              "سمعتُ صرخة صغيرة خلف الجدار.",
+              "هل كان أحدٌ تائهًا؟",
+              "هرّة صغيرة وحيدة تحت المطر.",
+              "وذهبتَ لإنقاذها.",
+              "نعم. لكن الجسر جرفته المياه وأُغلقت كل الطرق.",
+              "إذن لم تستطع العودة إلى البيت!",
+              "إذن لم تتركنا عن قصد.",
+              "أبدًا. ولا يومًا واحدًا."
+            ],
+            "hi": [
+              "जिस रात मैं गया, एक तूफ़ान ने पूरे आसमान को हिला दिया।",
+              "आप बाहर क्यों गए?",
+              "मैंने दीवार के उस पार एक नन्ही सी पुकार सुनी।",
+              "क्या कोई खो गया था?",
+              "एक छोटा बिल्ली का बच्चा, बारिश में अकेला।",
+              "और आप उसे बचाने चले गए।",
+              "हाँ। लेकिन पुल बह गया और सारे रास्ते बंद हो गए।",
+              "तो आप घर नहीं लौट सके!",
+              "तो आपने हमें जानबूझकर नहीं छोड़ा।",
+              "कभी नहीं। एक दिन के लिए भी नहीं।"
+            ],
+            "ja": [
+              "私が出ていった夜、嵐が空いっぱいを揺らしていた。",
+              "どうして外に出たの？",
+              "壁の向こうから小さな鳴き声が聞こえたんだ。",
+              "誰か迷子になったの？",
+              "雨の中、ひとりぼっちの子猫がいた。",
+              "それで、助けに行ったのね。",
+              "ああ。でも橋が流され、道はすべて閉ざされた。",
+              "じゃあ、帰ってこられなかったんだ！",
+              "わざと私たちを置いていったんじゃないのね。",
+              "決してない。たったの一日だって。"
+            ],
+            "ko": [
+              "내가 떠난 그날 밤, 폭풍이 하늘 전체를 뒤흔들었어.",
+              "왜 밖에 나갔어요?",
+              "담장 너머에서 아주 작은 울음소리가 들렸단다.",
+              "누가 길을 잃었어요?",
+              "빗속에 혼자 있는 아기 고양이였지.",
+              "그래서 그 아이를 구하러 갔군요.",
+              "그래. 하지만 다리가 떠내려가고 모든 길이 막혔어.",
+              "그럼 집에 돌아올 수 없었던 거네요!",
+              "그럼 일부러 우릴 떠난 게 아니었군요.",
+              "절대 아니야. 단 하루도."
+            ],
+            "zh": [
+              "我离开的那个夜晚，风暴震动了整片天空。",
+              "你为什么出去？",
+              "我听到墙外有一声微弱的哭叫。",
+              "有人迷路了吗？",
+              "一只小猫，独自在雨中。",
+              "然后你去救它了。",
+              "是的。可是桥被冲垮了，所有的路都封了。",
+              "所以你回不了家！",
+              "那你不是故意离开我们的。",
+              "绝不是。一天都没有。"
+            ],
+            "id": [
+              "Malam aku pergi, badai mengguncang seluruh langit.",
+              "Kenapa kau pergi keluar?",
+              "Aku mendengar tangisan kecil di balik tembok.",
+              "Apakah ada yang tersesat?",
+              "Seekor anak kucing, sendirian di tengah hujan.",
+              "Dan kau pergi menyelamatkannya.",
+              "Ya. Tapi jembatan hanyut dan semua jalan tertutup.",
+              "Jadi kau tidak bisa pulang!",
+              "Berarti kau tidak sengaja meninggalkan kami.",
+              "Tidak pernah. Sehari pun tidak."
+            ],
+            "vi": [
+              "Đêm anh ra đi, một cơn bão làm rung chuyển cả bầu trời.",
+              "Sao bố lại đi ra ngoài?",
+              "Bố nghe một tiếng kêu bé xíu bên kia bức tường.",
+              "Có ai bị lạc sao?",
+              "Một chú mèo con, một mình dưới mưa.",
+              "Và anh đã đi cứu nó.",
+              "Đúng. Nhưng cây cầu bị cuốn trôi, mọi con đường đều bị chặn.",
+              "Vậy là anh không thể về nhà!",
+              "Vậy anh không cố ý bỏ chúng em.",
+              "Không bao giờ. Dù chỉ một ngày."
+            ],
+            "bn": [
+              "যে রাতে আমি চলে গিয়েছিলাম, ঝড় পুরো আকাশ কাঁপিয়ে দিয়েছিল।",
+              "তুমি বাইরে গেলে কেন?",
+              "দেয়ালের ওপাশ থেকে একটা ছোট্ট কান্না শুনলাম।",
+              "কেউ কি হারিয়ে গিয়েছিল?",
+              "একটা ছোট্ট বিড়ালছানা, বৃষ্টিতে একা।",
+              "আর তুমি তাকে বাঁচাতে গেলে।",
+              "হ্যাঁ। কিন্তু সেতু ভেসে গেল আর সব রাস্তা বন্ধ হয়ে গেল।",
+              "তাহলে তুমি বাড়ি ফিরতে পারোনি!",
+              "তাহলে তুমি ইচ্ছে করে আমাদের ছেড়ে যাওনি।",
+              "কখনোই না। একটি দিনের জন্যও না।"
+            ],
+            "ur": [
+              "جس رات میں گیا، ایک طوفان نے پورے آسمان کو ہلا دیا۔",
+              "آپ باہر کیوں گئے؟",
+              "میں نے دیوار کے پار ایک ننھی سی چیخ سنی۔",
+              "کیا کوئی کھو گیا تھا؟",
+              "ایک چھوٹا سا بلی کا بچہ، بارش میں اکیلا۔",
+              "اور آپ اسے بچانے گئے۔",
+              "ہاں۔ لیکن پل بہہ گیا اور سب راستے بند ہو گئے۔",
+              "تو آپ گھر واپس نہ آ سکے!",
+              "تو آپ نے ہمیں جان بوجھ کر نہیں چھوڑا۔",
+              "کبھی نہیں۔ ایک دن کے لیے بھی نہیں۔"
+            ],
+            "ta": [
+              "நான் போன இரவு, புயல் வானம் முழுவதையும் அதிரவைத்தது.",
+              "ஏன் வெளியே போனீர்கள்?",
+              "சுவருக்கு அப்பால் ஒரு சின்னக் கதறல் கேட்டேன்.",
+              "யாராவது தொலைந்து போனார்களா?",
+              "மழையில் தனியாக ஒரு குட்டிப் பூனை.",
+              "நீங்கள் அதைக் காப்பாற்றப் போனீர்கள்.",
+              "ஆமாம். ஆனால் பாலம் அடித்துச் செல்லப்பட்டது, எல்லா சாலைகளும் மூடப்பட்டன.",
+              "அப்போ உங்களால் வீடு திரும்ப முடியவில்லை!",
+              "அப்போ நீங்கள் வேண்டுமென்றே எங்களை விட்டுப் போகவில்லை.",
+              "ஒருபோதும் இல்லை. ஒரு நாள் கூட இல்லை."
+            ],
+            "te": [
+              "నేను వెళ్ళిపోయిన రాత్రి, తుఫాను ఆకాశమంతా కుదిపేసింది.",
+              "ఎందుకు బయటికి వెళ్ళారు?",
+              "గోడ అవతల నుంచి చిన్న ఏడుపు వినిపించింది.",
+              "ఎవరైనా తప్పిపోయారా?",
+              "వర్షంలో ఒంటరిగా ఉన్న చిన్న పిల్లి పిల్ల.",
+              "మీరు దాన్ని కాపాడటానికి వెళ్ళారు.",
+              "అవును. కానీ వంతెన కొట్టుకుపోయింది, దారులన్నీ మూసుకుపోయాయి.",
+              "అయితే మీరు ఇంటికి రాలేకపోయారు!",
+              "అయితే మీరు కావాలని మమ్మల్ని వదిలి వెళ్ళలేదు.",
+              "ఎప్పటికీ లేదు. ఒక్క రోజు కూడా కాదు."
+            ],
+            "mr": [
+              "ज्या रात्री मी गेलो, वादळाने सारं आकाश हादरवलं.",
+              "तुम्ही बाहेर का गेलात?",
+              "भिंतीपलीकडून मला एक लहानसा आवाज ऐकू आला.",
+              "कोणी हरवलं होतं का?",
+              "पावसात एकटं पडलेलं एक लहान मांजराचं पिल्लू.",
+              "आणि तुम्ही तिला वाचवायला गेलात.",
+              "हो. पण पूल वाहून गेला आणि सगळे रस्ते बंद झाले.",
+              "म्हणजे तुम्हाला घरी परतता आलं नाही!",
+              "म्हणजे तुम्ही आम्हाला मुद्दाम सोडून गेला नाहीत.",
+              "कधीच नाही. एकही दिवस नाही."
+            ]
+          }
+        },
+        "5": {
+          "cues": [
+            [
+              0.22,
+              5.17
+            ],
+            [
+              5.53,
+              9.9
+            ],
+            [
+              10.57,
+              14.88
+            ],
+            [
+              15.64,
+              20.55
+            ],
+            [
+              20.73,
+              25.82
+            ],
+            [
+              25.84,
+              30.56
+            ],
+            [
+              31.26,
+              35.93
+            ],
+            [
+              36.31,
+              41.14
+            ],
+            [
+              41.7,
+              46.35
+            ],
+            [
+              46.6,
+              51.41
+            ]
+          ],
+          "text": {
+            "en": [
+              "Look. This old map carried me home.",
+              "What are all these little marks?",
+              "Every place where I stopped to rest.",
+              "Show me the farthest one!",
+              "Here. The edge of the great blue sea.",
+              "Did you see big ships?",
+              "Hundreds of them, with white sails.",
+              "And this red line is your way back.",
+              "Yes. It led me straight to this garden.",
+              "Then the map was right!"
+            ],
+            "tr": [
+              "Bak. Bu eski harita beni eve getirdi.",
+              "Bu küçük işaretler de ne?",
+              "Dinlenmek için durduğum her yer.",
+              "En uzaktakini göster!",
+              "İşte burası. Büyük mavi denizin kıyısı.",
+              "Büyük gemiler gördün mü?",
+              "Yüzlercesini, beyaz yelkenli.",
+              "Bu kırmızı çizgi de senin dönüş yolun.",
+              "Evet. Beni doğruca bu bahçeye getirdi.",
+              "Demek harita haklıymış!"
+            ],
+            "es": [
+              "Mira. Este viejo mapa me trajo a casa.",
+              "¿Qué son todas estas marquitas?",
+              "Cada lugar donde me paré a descansar.",
+              "¡Enséñame el más lejano!",
+              "Aquí. El borde del gran mar azul.",
+              "¿Viste barcos grandes?",
+              "Cientos de ellos, con velas blancas.",
+              "Y esta línea roja es tu camino de vuelta.",
+              "Sí. Me llevó directo a este jardín.",
+              "¡Entonces el mapa tenía razón!"
+            ],
+            "fr": [
+              "Regardez. Cette vieille carte m'a ramené à la maison.",
+              "C'est quoi, tous ces petits signes ?",
+              "Chaque endroit où je me suis arrêté pour me reposer.",
+              "Montre-moi le plus lointain !",
+              "Ici. Au bord de la grande mer bleue.",
+              "Tu as vu de grands bateaux ?",
+              "Des centaines, avec des voiles blanches.",
+              "Et cette ligne rouge, c'est ton chemin du retour.",
+              "Oui. Elle m'a mené droit à ce jardin.",
+              "Alors la carte avait raison !"
+            ],
+            "de": [
+              "Schau. Diese alte Karte hat mich nach Hause gebracht.",
+              "Was sind all diese kleinen Zeichen?",
+              "Jeder Ort, an dem ich zum Ausruhen anhielt.",
+              "Zeig mir den weitesten!",
+              "Hier. Der Rand des großen blauen Meeres.",
+              "Hast du große Schiffe gesehen?",
+              "Hunderte, mit weißen Segeln.",
+              "Und diese rote Linie ist dein Weg zurück.",
+              "Ja. Sie führte mich direkt in diesen Garten.",
+              "Dann hatte die Karte recht!"
+            ],
+            "it": [
+              "Guarda. Questa vecchia mappa mi ha portato a casa.",
+              "Cosa sono tutti questi segnetti?",
+              "Ogni posto dove mi sono fermato a riposare.",
+              "Fammi vedere il più lontano!",
+              "Qui. Il confine del grande mare azzurro.",
+              "Hai visto navi enormi?",
+              "Centinaia, con le vele bianche.",
+              "E questa linea rossa è la tua strada di ritorno.",
+              "Sì. Mi ha portato dritto in questo giardino.",
+              "Allora la mappa aveva ragione!"
+            ],
+            "pt": [
+              "Olhe. Este velho mapa me trouxe para casa.",
+              "O que são todas essas marquinhas?",
+              "Cada lugar onde parei para descansar.",
+              "Mostre o mais distante!",
+              "Aqui. A beira do grande mar azul.",
+              "Você viu navios grandes?",
+              "Centenas deles, com velas brancas.",
+              "E esta linha vermelha é o seu caminho de volta.",
+              "Sim. Ele me levou direto a este jardim.",
+              "Então o mapa estava certo!"
+            ],
+            "ru": [
+              "Смотрите. Эта старая карта привела меня домой.",
+              "А что это за маленькие значки?",
+              "Каждое место, где я останавливался отдохнуть.",
+              "Покажи самое далёкое!",
+              "Вот здесь. Край великого синего моря.",
+              "Ты видел большие корабли?",
+              "Сотни, с белыми парусами.",
+              "А эта красная линия — твой путь обратно.",
+              "Да. Она привела меня прямо в этот сад.",
+              "Значит, карта не ошиблась!"
+            ],
+            "ar": [
+              "انظروا. هذه الخريطة القديمة أعادتني إلى البيت.",
+              "ما كل هذه العلامات الصغيرة؟",
+              "كل مكان توقفتُ فيه لأرتاح.",
+              "أرني أبعد مكان!",
+              "هنا. حافة البحر الأزرق العظيم.",
+              "هل رأيتَ سفنًا كبيرة؟",
+              "مئاتٍ منها، بأشرعة بيضاء.",
+              "وهذا الخط الأحمر هو طريق عودتك.",
+              "نعم. لقد قادني مباشرة إلى هذه الحديقة.",
+              "إذن الخريطة كانت على حق!"
+            ],
+            "hi": [
+              "देखो। इस पुराने नक्शे ने मुझे घर पहुँचाया।",
+              "ये सारे छोटे निशान क्या हैं?",
+              "हर वह जगह जहाँ मैं आराम करने रुका।",
+              "सबसे दूर वाली जगह दिखाइए!",
+              "यह रही। बड़े नीले समुद्र का किनारा।",
+              "क्या आपने बड़े जहाज़ देखे?",
+              "सैकड़ों, सफ़ेद पालों वाले।",
+              "और यह लाल रेखा आपकी वापसी का रास्ता है।",
+              "हाँ। इसने मुझे सीधे इस बगीचे तक पहुँचाया।",
+              "तो नक्शा सही था!"
+            ],
+            "ja": [
+              "見て。この古い地図が僕を家まで連れてきてくれた。",
+              "この小さな印は何？",
+              "休むために立ち止まった場所だよ。",
+              "いちばん遠いところを見せて！",
+              "ここだ。青い大海原の果てだよ。",
+              "大きな船は見た？",
+              "何百隻もね、白い帆をつけて。",
+              "そして、この赤い線があなたの帰り道ね。",
+              "ああ。まっすぐこの庭に導いてくれた。",
+              "じゃあ、地図は正しかったんだ！"
+            ],
+            "ko": [
+              "봐. 이 낡은 지도가 나를 집으로 데려다줬단다.",
+              "이 작은 표시들은 다 뭐예요?",
+              "쉬려고 멈춘 곳마다 표시한 거야.",
+              "가장 먼 곳을 보여 주세요!",
+              "여기야. 넓고 푸른 바다의 끝이지.",
+              "큰 배도 봤어요?",
+              "수백 척이나, 하얀 돛을 달고 있었지.",
+              "그리고 이 빨간 선이 당신의 돌아오는 길이군요.",
+              "그래. 이 정원으로 곧장 이끌어 줬어.",
+              "그럼 지도가 맞았네요!"
+            ],
+            "zh": [
+              "看。这张旧地图把我带回了家。",
+              "这些小标记都是什么？",
+              "我停下来歇脚的每一个地方。",
+              "给我看最远的那个！",
+              "这里。蓝色大海的尽头。",
+              "你见过大船吗？",
+              "成百上千艘，挂着白帆。",
+              "这条红线就是你回来的路。",
+              "是的。它一路把我带到了这座花园。",
+              "那地图没有错！"
+            ],
+            "id": [
+              "Lihat. Peta tua ini membawaku pulang.",
+              "Tanda-tanda kecil ini apa?",
+              "Setiap tempat aku berhenti untuk beristirahat.",
+              "Tunjukkan yang paling jauh!",
+              "Di sini. Tepi lautan biru yang luas.",
+              "Apakah kau melihat kapal-kapal besar?",
+              "Ratusan, dengan layar putih.",
+              "Dan garis merah ini jalan pulangmu.",
+              "Ya. Garis itu membawaku langsung ke taman ini.",
+              "Berarti petanya benar!"
+            ],
+            "vi": [
+              "Nhìn này. Tấm bản đồ cũ này đã đưa bố về nhà.",
+              "Những dấu nhỏ này là gì vậy?",
+              "Mỗi nơi bố đã dừng lại nghỉ chân.",
+              "Chỉ chỗ xa nhất cho con xem!",
+              "Đây. Bờ của biển xanh bao la.",
+              "Bố có thấy tàu lớn không?",
+              "Hàng trăm chiếc, buồm trắng.",
+              "Còn đường đỏ này là lối về của anh.",
+              "Đúng. Nó đưa bố thẳng đến khu vườn này.",
+              "Vậy là bản đồ đã đúng!"
+            ],
+            "bn": [
+              "দেখো। এই পুরোনো মানচিত্র আমাকে বাড়ি পৌঁছে দিয়েছে।",
+              "এই ছোট ছোট চিহ্নগুলো কী?",
+              "প্রতিটি জায়গা, যেখানে আমি বিশ্রাম নিতে থেমেছিলাম।",
+              "সবচেয়ে দূরেরটা দেখাও!",
+              "এই যে। বিশাল নীল সাগরের কিনারা।",
+              "তুমি কি বড় জাহাজ দেখেছ?",
+              "শত শত, সাদা পাল তোলা।",
+              "আর এই লাল দাগটাই তোমার ফেরার পথ।",
+              "হ্যাঁ। এটাই আমাকে সোজা এই বাগানে নিয়ে এসেছে।",
+              "তাহলে মানচিত্রটা ঠিকই ছিল!"
+            ],
+            "ur": [
+              "دیکھو۔ اس پرانے نقشے نے مجھے گھر پہنچایا۔",
+              "یہ سب چھوٹے نشان کیا ہیں؟",
+              "ہر وہ جگہ جہاں میں آرام کے لیے رُکا۔",
+              "سب سے دور والی جگہ دکھائیں!",
+              "یہ رہی۔ بڑے نیلے سمندر کا کنارہ۔",
+              "کیا آپ نے بڑے جہاز دیکھے؟",
+              "سینکڑوں، سفید بادبانوں والے۔",
+              "اور یہ سرخ لکیر آپ کی واپسی کا راستہ ہے۔",
+              "ہاں۔ اس نے مجھے سیدھا اس باغ تک پہنچایا۔",
+              "تو نقشہ ٹھیک تھا!"
+            ],
+            "ta": [
+              "பாருங்கள். இந்தப் பழைய வரைபடம் என்னை வீட்டுக்குக் கொண்டு வந்தது.",
+              "இந்தச் சின்ன அடையாளங்கள் எல்லாம் என்ன?",
+              "நான் ஓய்வெடுக்க நின்ற ஒவ்வொரு இடமும்.",
+              "தொலைவில் உள்ளதைக் காட்டுங்கள்!",
+              "இதோ. பெரிய நீலக் கடலின் விளிம்பு.",
+              "பெரிய கப்பல்களைப் பார்த்தீர்களா?",
+              "நூற்றுக்கணக்கானவை, வெள்ளைப் பாய்களுடன்.",
+              "இந்தச் சிவப்புக் கோடு உங்கள் திரும்பும் வழி.",
+              "ஆமாம். இது என்னை நேராக இந்தத் தோட்டத்துக்கு அழைத்து வந்தது.",
+              "அப்போ வரைபடம் சரிதான்!"
+            ],
+            "te": [
+              "చూడండి. ఈ పాత మ్యాప్ నన్ను ఇంటికి చేర్చింది.",
+              "ఈ చిన్న గుర్తులన్నీ ఏమిటి?",
+              "నేను విశ్రాంతి కోసం ఆగిన ప్రతి చోటు.",
+              "అన్నిటికన్నా దూరంది చూపించండి!",
+              "ఇదే. గొప్ప నీలి సముద్రం అంచు.",
+              "పెద్ద ఓడలు చూశారా?",
+              "వందలాది, తెల్ల తెరచాపలతో.",
+              "ఈ ఎరుపు గీతే మీ తిరిగి వచ్చే దారి.",
+              "అవును. అది నన్ను నేరుగా ఈ తోటకే తీసుకొచ్చింది.",
+              "అయితే మ్యాప్ సరైనదే!"
+            ],
+            "mr": [
+              "बघा. या जुन्या नकाशाने मला घरी आणलं.",
+              "या सगळ्या लहान खुणा काय आहेत?",
+              "विश्रांतीसाठी मी जिथे जिथे थांबलो ती प्रत्येक जागा.",
+              "सगळ्यात दूरचं ठिकाण दाखवा!",
+              "हे इथे. मोठ्या निळ्या समुद्राचा किनारा.",
+              "तुम्ही मोठी जहाजं पाहिलीत का?",
+              "शेकडो, पांढऱ्या शिडांची.",
+              "आणि ही लाल रेषा तुमचा परतीचा रस्ता आहे.",
+              "हो. तिने मला थेट या बागेत आणलं.",
+              "म्हणजे नकाशा बरोबर होता!"
+            ]
+          }
+        },
+        "6": {
+          "cues": [
+            [
+              0.16,
+              5.01
+            ],
+            [
+              5.57,
+              10.33
+            ],
+            [
+              11.19,
+              15.5
+            ],
+            [
+              15.68,
+              20.37
+            ],
+            [
+              21.21,
+              25.5
+            ],
+            [
+              26.1,
+              30.76
+            ],
+            [
+              31.48,
+              35.91
+            ],
+            [
+              36.69,
+              41.14
+            ],
+            [
+              41.66,
+              46.25
+            ],
+            [
+              47.04,
+              51.47
+            ]
+          ],
+          "text": {
+            "en": [
+              "One night, I reached a city full of lights.",
+              "What was its name?",
+              "Paris. A great iron tower sparkled there.",
+              "Did it touch the sky?",
+              "Almost. It twinkled like a thousand stars.",
+              "You promised to show me one day.",
+              "Tonight, I will show you all.",
+              "It is so beautiful!",
+              "Do it again, please!",
+              "Anytime. Paris lives in my heart."
+            ],
+            "tr": [
+              "Bir gece, ışıklarla dolu bir şehre vardım.",
+              "Adı neydi?",
+              "Paris. Orada koca bir demir kule parıldıyordu.",
+              "Gökyüzüne değiyor muydu?",
+              "Neredeyse. Bin yıldız gibi göz kırpıyordu.",
+              "Bana bir gün göstereceğine söz vermiştin.",
+              "Bu gece hepinize göstereceğim.",
+              "Çok güzel!",
+              "Lütfen bir daha yap!",
+              "Her zaman. Paris kalbimde yaşıyor."
+            ],
+            "es": [
+              "Una noche llegué a una ciudad llena de luces.",
+              "¿Cómo se llamaba?",
+              "París. Allí brillaba una gran torre de hierro.",
+              "¿Tocaba el cielo?",
+              "Casi. Titilaba como mil estrellas.",
+              "Me prometiste enseñármela algún día.",
+              "Esta noche os la mostraré a todos.",
+              "¡Qué bonito!",
+              "¡Hazlo otra vez, por favor!",
+              "Cuando quieras. París vive en mi corazón."
+            ],
+            "fr": [
+              "Une nuit, j'ai atteint une ville pleine de lumières.",
+              "Comment s'appelait-elle ?",
+              "Paris. Une grande tour de fer y scintillait.",
+              "Elle touchait le ciel ?",
+              "Presque. Elle scintillait comme mille étoiles.",
+              "Tu m'avais promis de me la montrer un jour.",
+              "Ce soir, je vous la montrerai à tous.",
+              "Que c'est beau !",
+              "Refais-le, s'il te plaît !",
+              "Quand tu veux. Paris vit dans mon cœur."
+            ],
+            "de": [
+              "Eines Nachts erreichte ich eine Stadt voller Lichter.",
+              "Wie hieß sie?",
+              "Paris. Dort funkelte ein großer eiserner Turm.",
+              "Hat er den Himmel berührt?",
+              "Fast. Er funkelte wie tausend Sterne.",
+              "Du hast versprochen, es mir eines Tages zu zeigen.",
+              "Heute Nacht zeige ich es euch allen.",
+              "Es ist so schön!",
+              "Mach es noch einmal, bitte!",
+              "Jederzeit. Paris lebt in meinem Herzen."
+            ],
+            "it": [
+              "Una notte arrivai in una città piena di luci.",
+              "Come si chiamava?",
+              "Parigi. Là scintillava una grande torre di ferro.",
+              "Toccava il cielo?",
+              "Quasi. Brillava come mille stelle.",
+              "Mi avevi promesso di mostrarmela un giorno.",
+              "Stanotte la mostrerò a tutti voi.",
+              "È bellissimo!",
+              "Fallo ancora, per favore!",
+              "Quando vuoi. Parigi vive nel mio cuore."
+            ],
+            "pt": [
+              "Uma noite, cheguei a uma cidade cheia de luzes.",
+              "Qual era o nome dela?",
+              "Paris. Lá brilhava uma grande torre de ferro.",
+              "Ela tocava o céu?",
+              "Quase. Cintilava como mil estrelas.",
+              "Você prometeu me mostrar um dia.",
+              "Esta noite, vou mostrar a todos vocês.",
+              "Que lindo!",
+              "Faça de novo, por favor!",
+              "Quando quiser. Paris vive no meu coração."
+            ],
+            "ru": [
+              "Однажды ночью я добрался до города, полного огней.",
+              "Как он назывался?",
+              "Париж. Там сверкала огромная железная башня.",
+              "Она касалась неба?",
+              "Почти. Она мерцала, как тысяча звёзд.",
+              "Ты обещал показать мне это когда-нибудь.",
+              "Сегодня ночью я покажу всем вам.",
+              "Как красиво!",
+              "Сделай ещё раз, пожалуйста!",
+              "Когда пожелаете. Париж живёт в моём сердце."
+            ],
+            "ar": [
+              "في ليلةٍ وصلتُ إلى مدينة مليئة بالأضواء.",
+              "ما اسمها؟",
+              "باريس. كان هناك برجٌ حديديٌّ عظيم يتلألأ.",
+              "هل كان يلامس السماء؟",
+              "تقريبًا. كان يلمع كألف نجمة.",
+              "لقد وعدتني أن تُريني إياها يومًا ما.",
+              "الليلة سأُريكم جميعًا.",
+              "ما أجملها!",
+              "افعلها مرة أخرى، من فضلك!",
+              "في أي وقت. باريس تعيش في قلبي."
+            ],
+            "hi": [
+              "एक रात मैं रोशनियों से भरे एक शहर में पहुँचा।",
+              "उसका नाम क्या था?",
+              "पेरिस। वहाँ एक विशाल लोहे की मीनार जगमगाती थी।",
+              "क्या वह आसमान को छूती थी?",
+              "लगभग। वह हज़ार सितारों की तरह टिमटिमाती थी।",
+              "आपने वादा किया था कि कभी मुझे दिखाएँगे।",
+              "आज रात मैं आप सबको दिखाऊँगा।",
+              "यह कितना सुंदर है!",
+              "कृपया फिर से कीजिए!",
+              "जब चाहो। पेरिस मेरे दिल में बसता है।"
+            ],
+            "ja": [
+              "ある夜、光あふれる街にたどり着いたんだ。",
+              "なんていう名前の街？",
+              "パリだよ。そこに大きな鉄の塔がきらめいていた。",
+              "空に届いてた？",
+              "ほとんどね。千の星のようにまたたいていた。",
+              "いつか見せてくれるって約束したわね。",
+              "今夜、みんなに見せてあげよう。",
+              "とってもきれい！",
+              "もう一回やって、お願い！",
+              "いつでもいいよ。パリは僕の心の中にあるから。"
+            ],
+            "ko": [
+              "어느 밤, 불빛으로 가득한 도시에 도착했단다.",
+              "이름이 뭐였어요?",
+              "파리야. 거기에 커다란 철탑이 반짝이고 있었지.",
+              "하늘에 닿았어요?",
+              "거의 그랬지. 천 개의 별처럼 반짝였어.",
+              "언젠가 보여 주겠다고 약속했잖아요.",
+              "오늘 밤, 모두에게 보여 줄게.",
+              "정말 아름다워요!",
+              "한 번 더 해 주세요!",
+              "언제든지. 파리는 내 마음속에 살아 있단다."
+            ],
+            "zh": [
+              "有一天夜里，我来到一座灯火辉煌的城市。",
+              "它叫什么名字？",
+              "巴黎。那里有一座闪闪发光的大铁塔。",
+              "它碰到天空了吗？",
+              "差不多。它像千万颗星星一样闪烁。",
+              "你答应过总有一天带我去看。",
+              "今晚，我给你们大家看。",
+              "太美了！",
+              "请再来一次！",
+              "随时都行。巴黎就住在我心里。"
+            ],
+            "id": [
+              "Suatu malam, aku tiba di kota yang penuh cahaya.",
+              "Apa namanya?",
+              "Paris. Di sana sebuah menara besi besar berkilauan.",
+              "Apakah menara itu menyentuh langit?",
+              "Hampir. Ia berkelip seperti seribu bintang.",
+              "Kau berjanji akan menunjukkannya padaku suatu hari.",
+              "Malam ini, aku akan menunjukkannya pada kalian semua.",
+              "Indah sekali!",
+              "Lakukan lagi, tolong!",
+              "Kapan saja. Paris hidup di hatiku."
+            ],
+            "vi": [
+              "Một đêm, bố đến một thành phố đầy ánh đèn.",
+              "Tên nó là gì ạ?",
+              "Paris. Ở đó có một tòa tháp sắt lớn lấp lánh.",
+              "Nó có chạm tới bầu trời không ạ?",
+              "Gần như vậy. Nó nhấp nháy như ngàn vì sao.",
+              "Anh đã hứa sẽ cho em xem vào một ngày nào đó.",
+              "Tối nay, bố sẽ cho tất cả cùng xem.",
+              "Đẹp quá!",
+              "Làm lại lần nữa đi ạ!",
+              "Lúc nào cũng được. Paris sống mãi trong tim bố."
+            ],
+            "bn": [
+              "এক রাতে আমি আলোয় ভরা এক শহরে পৌঁছলাম।",
+              "তার নাম কী ছিল?",
+              "প্যারিস। সেখানে একটা বিশাল লোহার মিনার ঝলমল করত।",
+              "সেটা কি আকাশ ছুঁয়েছিল?",
+              "প্রায়। সেটা হাজার তারার মতো জ্বলজ্বল করত।",
+              "তুমি কথা দিয়েছিলে একদিন আমাকে দেখাবে।",
+              "আজ রাতে আমি তোমাদের সবাইকে দেখাব।",
+              "কী সুন্দর!",
+              "আবার করো, প্লিজ!",
+              "যখন খুশি। প্যারিস আমার হৃদয়ে বেঁচে আছে।"
+            ],
+            "ur": [
+              "ایک رات میں روشنیوں سے بھرے شہر میں پہنچا۔",
+              "اس کا نام کیا تھا؟",
+              "پیرس۔ وہاں ایک بڑا لوہے کا مینار جگمگاتا تھا۔",
+              "کیا وہ آسمان کو چھوتا تھا؟",
+              "تقریباً۔ وہ ہزار ستاروں کی طرح ٹمٹماتا تھا۔",
+              "آپ نے وعدہ کیا تھا کہ ایک دن مجھے دکھائیں گے۔",
+              "آج رات میں آپ سب کو دکھاؤں گا۔",
+              "کتنا خوبصورت ہے!",
+              "پلیز، دوبارہ کریں!",
+              "جب چاہو۔ پیرس میرے دل میں بستا ہے۔"
+            ],
+            "ta": [
+              "ஒரு இரவு, ஒளி நிறைந்த ஒரு நகரத்தை அடைந்தேன்.",
+              "அதன் பெயர் என்ன?",
+              "பாரிஸ். அங்கே ஒரு பெரிய இரும்புக் கோபுரம் மின்னியது.",
+              "அது வானத்தைத் தொட்டதா?",
+              "கிட்டத்தட்ட. ஆயிரம் நட்சத்திரங்கள் போல் மின்னியது.",
+              "ஒரு நாள் எனக்குக் காட்டுவதாக நீங்கள் வாக்களித்தீர்கள்.",
+              "இன்றிரவு உங்கள் எல்லோருக்கும் காட்டுகிறேன்.",
+              "எவ்வளவு அழகு!",
+              "மீண்டும் செய்யுங்கள், ப்ளீஸ்!",
+              "எப்போது வேண்டுமானாலும். பாரிஸ் என் இதயத்தில் வாழ்கிறது."
+            ],
+            "te": [
+              "ఒక రాత్రి, వెలుగులతో నిండిన నగరానికి చేరుకున్నాను.",
+              "దాని పేరు ఏమిటి?",
+              "పారిస్. అక్కడ ఒక పెద్ద ఇనుప టవర్ మెరిసింది.",
+              "అది ఆకాశాన్ని తాకిందా?",
+              "దాదాపు. వేల నక్షత్రాల్లా మిణుకుమిణుకుమంది.",
+              "ఒకరోజు నాకు చూపిస్తానని మాట ఇచ్చారు.",
+              "ఈ రాత్రి మీ అందరికీ చూపిస్తాను.",
+              "ఎంత అందంగా ఉంది!",
+              "దయచేసి మళ్ళీ చేయండి!",
+              "ఎప్పుడైనా. పారిస్ నా హృదయంలో జీవిస్తుంది."
+            ],
+            "mr": [
+              "एका रात्री मी दिव्यांनी भरलेल्या शहरात पोहोचलो.",
+              "त्याचं नाव काय होतं?",
+              "पॅरिस. तिथे एक मोठा लोखंडी मनोरा चमकत होता.",
+              "तो आकाशाला भिडला होता का?",
+              "जवळजवळ. तो हजार ताऱ्यांसारखा लुकलुकत होता.",
+              "तुम्ही मला एक दिवस दाखवण्याचं वचन दिलं होतं.",
+              "आज रात्री मी तुम्हा सर्वांना दाखवतो.",
+              "किती सुंदर आहे!",
+              "कृपया पुन्हा करा!",
+              "केव्हाही. पॅरिस माझ्या हृदयात राहतं."
+            ]
+          }
+        },
+        "7": {
+          "cues": [
+            [
+              0.58,
+              4.77
+            ],
+            [
+              5.45,
+              10.26
+            ],
+            [
+              10.55,
+              15.42
+            ],
+            [
+              15.76,
+              20.59
+            ],
+            [
+              21.03,
+              25.62
+            ],
+            [
+              26.54,
+              30.88
+            ],
+            [
+              31.5,
+              36.05
+            ],
+            [
+              36.41,
+              41.22
+            ],
+            [
+              41.56,
+              46.31
+            ],
+            [
+              46.68,
+              51.67
+            ]
+          ],
+          "text": {
+            "en": [
+              "The sky is turning dark.",
+              "A storm is coming. Come close!",
+              "I am a little scared.",
+              "Stay close to me. I will protect you.",
+              "The wind is so strong!",
+              "Hold on to each other!",
+              "Into the little house, quickly!",
+              "It is warm in here.",
+              "The storm will pass. I promise.",
+              "You kept us safe, Leon."
+            ],
+            "tr": [
+              "Gökyüzü kararıyor.",
+              "Fırtına geliyor. Yaklaşın!",
+              "Biraz korkuyorum.",
+              "Yanımda kal. Seni koruyacağım.",
+              "Rüzgâr çok güçlü!",
+              "Birbirinize tutunun!",
+              "Küçük eve, çabuk!",
+              "Burası sıcacık.",
+              "Fırtına geçecek. Söz veriyorum.",
+              "Bizi güvende tuttun, Leon."
+            ],
+            "es": [
+              "El cielo se está oscureciendo.",
+              "Viene una tormenta. ¡Acercaos!",
+              "Tengo un poco de miedo.",
+              "Quédate cerca de mí. Yo te protegeré.",
+              "¡El viento es muy fuerte!",
+              "¡Agarraos unos a otros!",
+              "¡A la casita, rápido!",
+              "Aquí dentro hace calor.",
+              "La tormenta pasará. Te lo prometo.",
+              "Nos has mantenido a salvo, Leon."
+            ],
+            "fr": [
+              "Le ciel s'assombrit.",
+              "Un orage arrive. Venez près de moi !",
+              "J'ai un peu peur.",
+              "Reste près de moi. Je te protégerai.",
+              "Le vent est si fort !",
+              "Accrochez-vous les uns aux autres !",
+              "Dans la petite maison, vite !",
+              "Il fait chaud ici.",
+              "L'orage va passer. Je te le promets.",
+              "Tu nous as protégés, Leon."
+            ],
+            "de": [
+              "Der Himmel wird dunkel.",
+              "Ein Sturm zieht auf. Kommt näher!",
+              "Ich habe ein bisschen Angst.",
+              "Bleib dicht bei mir. Ich beschütze dich.",
+              "Der Wind ist so stark!",
+              "Haltet euch aneinander fest!",
+              "Schnell ins Häuschen!",
+              "Hier drin ist es warm.",
+              "Der Sturm zieht vorbei. Ich verspreche es.",
+              "Du hast uns beschützt, Leon."
+            ],
+            "it": [
+              "Il cielo si sta facendo buio.",
+              "Sta arrivando una tempesta. Venite vicino!",
+              "Ho un po' di paura.",
+              "Stammi vicina. Ti proteggerò.",
+              "Il vento è fortissimo!",
+              "Tenetevi stretti l'un l'altro!",
+              "Nella casetta, presto!",
+              "Qui dentro fa caldo.",
+              "La tempesta passerà. Lo prometto.",
+              "Ci hai tenuti al sicuro, Leon."
+            ],
+            "pt": [
+              "O céu está escurecendo.",
+              "Uma tempestade está chegando. Cheguem perto!",
+              "Estou com um pouco de medo.",
+              "Fique perto de mim. Eu vou te proteger.",
+              "O vento está muito forte!",
+              "Segurem-se uns nos outros!",
+              "Para a casinha, rápido!",
+              "Aqui dentro está quentinho.",
+              "A tempestade vai passar. Eu prometo.",
+              "Você nos manteve a salvo, Leon."
+            ],
+            "ru": [
+              "Небо темнеет.",
+              "Идёт буря. Идите ко мне!",
+              "Мне немного страшно.",
+              "Держись ближе ко мне. Я тебя защищу.",
+              "Ветер такой сильный!",
+              "Держитесь друг за друга!",
+              "В домик, скорее!",
+              "Здесь тепло.",
+              "Буря пройдёт. Обещаю.",
+              "Ты нас уберёг, Леон."
+            ],
+            "ar": [
+              "السماء تُظلم.",
+              "عاصفة قادمة. اقتربوا!",
+              "أنا خائفة قليلًا.",
+              "ابقَي قريبة مني. سأحميكِ.",
+              "الريح قوية جدًا!",
+              "تمسّكوا ببعضكم!",
+              "إلى البيت الصغير، بسرعة!",
+              "الجو دافئ هنا.",
+              "العاصفة ستمرّ. أعدكم.",
+              "لقد حميتنا يا ليون."
+            ],
+            "hi": [
+              "आसमान काला पड़ रहा है।",
+              "तूफ़ान आ रहा है। पास आ जाओ!",
+              "मुझे थोड़ा डर लग रहा है।",
+              "मेरे पास रहो। मैं तुम्हारी रक्षा करूँगा।",
+              "हवा बहुत तेज़ है!",
+              "एक-दूसरे को पकड़े रहो!",
+              "छोटे घर में, जल्दी!",
+              "यहाँ अंदर गर्मी है।",
+              "तूफ़ान गुज़र जाएगा। मैं वादा करता हूँ।",
+              "आपने हमें सुरक्षित रखा, लियोन।"
+            ],
+            "ja": [
+              "空が暗くなってきたわ。",
+              "嵐が来る。みんな、そばに来て！",
+              "ちょっとこわい。",
+              "僕のそばにいて。守ってあげるよ。",
+              "風がすごく強い！",
+              "みんな、しっかりつかまって！",
+              "小さなおうちへ、急いで！",
+              "ここはあったかい。",
+              "嵐は過ぎ去るよ。約束する。",
+              "守ってくれたのね、レオン。"
+            ],
+            "ko": [
+              "하늘이 어두워지고 있어요.",
+              "폭풍이 오고 있어. 가까이 와!",
+              "조금 무서워요.",
+              "내 곁에 있어. 내가 지켜 줄게.",
+              "바람이 너무 세요!",
+              "서로 꼭 붙잡아요!",
+              "작은 집으로, 어서!",
+              "여기는 따뜻해요.",
+              "폭풍은 지나갈 거야. 약속할게.",
+              "우리를 지켜 줬군요, 레온."
+            ],
+            "zh": [
+              "天空渐渐暗下来了。",
+              "暴风雨要来了。都过来！",
+              "我有一点害怕。",
+              "靠近我。我会保护你。",
+              "风好大！",
+              "互相抱紧！",
+              "快进小屋！",
+              "这里面好暖和。",
+              "风暴会过去的。我保证。",
+              "是你保护了我们，莱昂。"
+            ],
+            "id": [
+              "Langit mulai gelap.",
+              "Badai akan datang. Mendekatlah!",
+              "Aku sedikit takut.",
+              "Tetaplah dekat denganku. Aku akan melindungimu.",
+              "Anginnya kencang sekali!",
+              "Berpegangan satu sama lain!",
+              "Ke rumah kecil, cepat!",
+              "Di sini hangat.",
+              "Badai akan berlalu. Aku berjanji.",
+              "Kau menjaga kami tetap aman, Leon."
+            ],
+            "vi": [
+              "Bầu trời đang tối dần.",
+              "Bão sắp đến. Lại gần đây!",
+              "Con hơi sợ.",
+              "Ở gần bố nhé. Bố sẽ bảo vệ con.",
+              "Gió mạnh quá!",
+              "Ôm chặt lấy nhau nào!",
+              "Vào căn nhà nhỏ, nhanh lên!",
+              "Trong này ấm quá.",
+              "Cơn bão sẽ qua thôi. Bố hứa.",
+              "Bố đã giữ cho chúng con an toàn, Leon."
+            ],
+            "bn": [
+              "আকাশ অন্ধকার হয়ে আসছে।",
+              "ঝড় আসছে। কাছে এসো!",
+              "আমার একটু ভয় করছে।",
+              "আমার কাছে থাকো। আমি তোমাকে রক্ষা করব।",
+              "বাতাস কী ভীষণ জোরে!",
+              "একে অপরকে ধরে থাকো!",
+              "ছোট্ট ঘরে, তাড়াতাড়ি!",
+              "এখানে ভেতরটা গরম।",
+              "ঝড় কেটে যাবে। আমি কথা দিচ্ছি।",
+              "তুমি আমাদের নিরাপদ রেখেছ, লিয়ন।"
+            ],
+            "ur": [
+              "آسمان تاریک ہو رہا ہے۔",
+              "طوفان آ رہا ہے۔ پاس آ جاؤ!",
+              "مجھے تھوڑا ڈر لگ رہا ہے۔",
+              "میرے پاس رہو۔ میں تمہاری حفاظت کروں گا۔",
+              "ہوا بہت تیز ہے!",
+              "ایک دوسرے کو تھام لو!",
+              "چھوٹے گھر میں، جلدی!",
+              "یہاں اندر گرمی ہے۔",
+              "طوفان گزر جائے گا۔ میں وعدہ کرتا ہوں۔",
+              "آپ نے ہمیں محفوظ رکھا، لیون۔"
+            ],
+            "ta": [
+              "வானம் இருண்டு வருகிறது.",
+              "புயல் வருகிறது. அருகில் வாருங்கள்!",
+              "எனக்குக் கொஞ்சம் பயமாக இருக்கிறது.",
+              "என் அருகிலேயே இரு. நான் உன்னைக் காப்பேன்.",
+              "காற்று ரொம்ப பலமாக இருக்கிறது!",
+              "ஒருவரை ஒருவர் பிடித்துக் கொள்ளுங்கள்!",
+              "சின்ன வீட்டுக்குள், சீக்கிரம்!",
+              "இங்கே சூடாக இருக்கிறது.",
+              "புயல் கடந்து போகும். சத்தியம்.",
+              "நீங்கள் எங்களைப் பாதுகாத்தீர்கள், லியோன்."
+            ],
+            "te": [
+              "ఆకాశం చీకటి పడుతోంది.",
+              "తుఫాను వస్తోంది. దగ్గరికి రండి!",
+              "నాకు కొంచెం భయంగా ఉంది.",
+              "నా దగ్గరే ఉండు. నేను నిన్ను కాపాడతాను.",
+              "గాలి చాలా బలంగా ఉంది!",
+              "ఒకరినొకరు గట్టిగా పట్టుకోండి!",
+              "చిన్న ఇంట్లోకి, త్వరగా!",
+              "ఇక్కడ వెచ్చగా ఉంది.",
+              "తుఫాను వెళ్ళిపోతుంది. నేను మాట ఇస్తున్నాను.",
+              "మీరు మమ్మల్ని సురక్షితంగా ఉంచారు, లియోన్."
+            ],
+            "mr": [
+              "आकाश काळवंडतंय.",
+              "वादळ येतंय. जवळ या!",
+              "मला थोडी भीती वाटतेय.",
+              "माझ्या जवळ राहा. मी तुझं रक्षण करीन.",
+              "वारा खूप जोरात आहे!",
+              "एकमेकांना घट्ट धरून ठेवा!",
+              "छोट्या घरात, लवकर!",
+              "इथे आत उबदार आहे.",
+              "वादळ निघून जाईल. मी वचन देतो.",
+              "तुम्ही आम्हाला सुरक्षित ठेवलंत, लिओन."
+            ]
+          }
+        },
+        "8": {
+          "cues": [
+            [
+              0.58,
+              5.05
+            ],
+            [
+              5.23,
+              10.18
+            ],
+            [
+              10.43,
+              15.34
+            ],
+            [
+              15.94,
+              20.25
+            ],
+            [
+              20.85,
+              25.84
+            ],
+            [
+              26.1,
+              30.34
+            ],
+            [
+              31.48,
+              35.95
+            ],
+            [
+              36.45,
+              41.34
+            ],
+            [
+              42.04,
+              46.5
+            ],
+            [
+              46.6,
+              51.65
+            ]
+          ],
+          "text": {
+            "en": [
+              "Do you remember these two little paw prints?",
+              "I do. We made them together.",
+              "Whose paw prints are they?",
+              "Yours and your sister's.",
+              "We were that tiny?",
+              "You were born on a night full of stars.",
+              "Leon pressed your paws here himself.",
+              "Then you were here at the beginning!",
+              "I was. And I never forgot you.",
+              "Now our paws are big!"
+            ],
+            "tr": [
+              "Bu iki küçük pati izini hatırlıyor musun?",
+              "Hatırlıyorum. Onları birlikte yaptık.",
+              "Bunlar kimin pati izleri?",
+              "Seninki ve kardeşinin.",
+              "O kadar küçük müydük?",
+              "Yıldızlarla dolu bir gecede doğdunuz.",
+              "Leon patilerinizi buraya kendi eliyle bastı.",
+              "Demek en başından beri buradaydın!",
+              "Buradaydım. Ve sizi hiç unutmadım.",
+              "Şimdi patilerimiz büyük!"
+            ],
+            "es": [
+              "¿Recuerdas estas dos huellitas?",
+              "Sí. Las hicimos juntos.",
+              "¿De quién son las huellas?",
+              "Tuyas y de tu hermana.",
+              "¿Éramos así de pequeños?",
+              "Naciste en una noche llena de estrellas.",
+              "Leon mismo apretó aquí vuestras patitas.",
+              "¡Entonces estabas aquí desde el principio!",
+              "Así es. Y nunca os olvidé.",
+              "¡Ahora nuestras patas son grandes!"
+            ],
+            "fr": [
+              "Tu te souviens de ces deux petites empreintes ?",
+              "Oui. Nous les avons faites ensemble.",
+              "À qui sont ces empreintes ?",
+              "À toi et à ta sœur.",
+              "Nous étions si petits ?",
+              "Vous êtes nés une nuit pleine d'étoiles.",
+              "Leon a pressé vos pattes ici lui-même.",
+              "Alors tu étais là depuis le début !",
+              "Oui. Et je ne vous ai jamais oubliés.",
+              "Maintenant nos pattes sont grandes !"
+            ],
+            "de": [
+              "Erinnerst du dich an diese zwei kleinen Pfotenabdrücke?",
+              "Ja. Wir haben sie zusammen gemacht.",
+              "Wessen Pfotenabdrücke sind das?",
+              "Deine und die deiner Schwester.",
+              "So winzig waren wir?",
+              "Ihr wurdet in einer Nacht voller Sterne geboren.",
+              "Leon hat eure Pfoten selbst hier hineingedrückt.",
+              "Dann warst du von Anfang an hier!",
+              "Ja. Und ich habe euch nie vergessen.",
+              "Jetzt sind unsere Pfoten groß!"
+            ],
+            "it": [
+              "Ricordi queste due piccole impronte?",
+              "Sì. Le abbiamo fatte insieme.",
+              "Di chi sono le impronte?",
+              "Tue e di tua sorella.",
+              "Eravamo così piccoli?",
+              "Siete nati in una notte piena di stelle.",
+              "Leon vi ha premuto le zampe qui di persona.",
+              "Allora eri qui fin dall'inizio!",
+              "Sì. E non vi ho mai dimenticati.",
+              "Ora le nostre zampe sono grandi!"
+            ],
+            "pt": [
+              "Você se lembra destas duas pequenas patinhas?",
+              "Lembro. Nós as fizemos juntos.",
+              "De quem são essas patinhas?",
+              "Suas e da sua irmã.",
+              "Nós éramos tão pequenos assim?",
+              "Vocês nasceram numa noite cheia de estrelas.",
+              "O próprio Leon apertou suas patinhas aqui.",
+              "Então você estava aqui desde o começo!",
+              "Estava. E nunca me esqueci de vocês.",
+              "Agora as nossas patas estão grandes!"
+            ],
+            "ru": [
+              "Помнишь эти два маленьких следа от лапок?",
+              "Помню. Мы сделали их вместе.",
+              "Чьи это следы?",
+              "Твои и твоей сестрички.",
+              "Мы были такими крошечными?",
+              "Вы родились в ночь, полную звёзд.",
+              "Леон сам прижал ваши лапки сюда.",
+              "Значит, ты был здесь с самого начала!",
+              "Был. И я никогда вас не забывал.",
+              "Теперь наши лапы большие!"
+            ],
+            "ar": [
+              "هل تتذكر هذين الأثرين الصغيرين للمخالب؟",
+              "أتذكر. صنعناهما معًا.",
+              "لمن هذان الأثران؟",
+              "أثرك وأثر أختك.",
+              "هل كنا بهذا الصغر؟",
+              "وُلدتما في ليلة مليئة بالنجوم.",
+              "ليون نفسه ضغط على كفوفكما هنا.",
+              "إذن كنتَ هنا منذ البداية!",
+              "كنتُ هنا. ولم أنسكما أبدًا.",
+              "الآن أصبحت كفوفنا كبيرة!"
+            ],
+            "hi": [
+              "क्या तुम्हें ये दो छोटे पंजों के निशान याद हैं?",
+              "हाँ, याद हैं। हमने इन्हें साथ बनाया था।",
+              "ये किसके पंजों के निशान हैं?",
+              "तुम्हारे और तुम्हारी बहन के।",
+              "हम इतने छोटे थे?",
+              "तुम तारों से भरी रात में पैदा हुए थे।",
+              "लियोन ने तुम्हारे पंजे खुद यहाँ दबाए थे।",
+              "तो आप शुरू से यहाँ थे!",
+              "हाँ। और मैंने तुम्हें कभी नहीं भुलाया।",
+              "अब हमारे पंजे बड़े हैं!"
+            ],
+            "ja": [
+              "この小さな足あとふたつ、覚えてる？",
+              "覚えてるよ。いっしょに作ったんだ。",
+              "これ、だれの足あと？",
+              "あなたと、あなたの妹のよ。",
+              "わたしたち、そんなに小さかったの？",
+              "星がいっぱいの夜に生まれたんだよ。",
+              "レオンが自分でここにお手てを押したのよ。",
+              "じゃあ、最初からここにいたんだね！",
+              "そうだよ。君たちを一度も忘れなかった。",
+              "今はぼくたちの足、大きいね！"
+            ],
+            "ko": [
+              "이 작은 발자국 두 개 기억나요?",
+              "기억하지. 우리가 함께 찍었어.",
+              "누구 발자국이에요?",
+              "너와 네 동생의 것이란다.",
+              "우리가 그렇게 작았어요?",
+              "너희는 별이 가득한 밤에 태어났단다.",
+              "레온이 직접 여기에 너희 발을 눌러 줬어.",
+              "그럼 처음부터 여기 계셨네요!",
+              "그래. 그리고 너희를 한 번도 잊지 않았단다.",
+              "이제 우리 발은 커요!"
+            ],
+            "zh": [
+              "你还记得这两个小小的爪印吗？",
+              "记得。我们一起留下的。",
+              "这是谁的爪印？",
+              "是你和你妹妹的。",
+              "我们那时候这么小吗？",
+              "你们出生在一个星光满天的夜晚。",
+              "莱昂亲自把你们的小爪子按在这里。",
+              "那你从一开始就在这里！",
+              "是的。我从来没有忘记过你们。",
+              "现在我们的爪子都变大了！"
+            ],
+            "id": [
+              "Apakah kau ingat dua jejak kaki kecil ini?",
+              "Aku ingat. Kita membuatnya bersama.",
+              "Ini jejak kaki siapa?",
+              "Jejakmu dan jejak adikmu.",
+              "Dulu kita sekecil itu?",
+              "Kalian lahir pada malam yang penuh bintang.",
+              "Leon sendiri yang menekan kaki kalian di sini.",
+              "Jadi Ayah sudah ada di sini sejak awal!",
+              "Benar. Dan aku tak pernah melupakan kalian.",
+              "Sekarang kaki kita sudah besar!"
+            ],
+            "vi": [
+              "Em còn nhớ hai dấu chân nhỏ xíu này không?",
+              "Anh nhớ. Chúng ta đã cùng làm nên chúng.",
+              "Dấu chân của ai vậy ạ?",
+              "Của con và của em gái con.",
+              "Hồi đó tụi con bé xíu vậy sao?",
+              "Các con chào đời vào một đêm đầy sao.",
+              "Chính Leon đã ấn chân các con ở đây.",
+              "Vậy là bố ở đây ngay từ đầu!",
+              "Đúng vậy. Và bố chưa bao giờ quên các con.",
+              "Giờ chân tụi con lớn rồi!"
+            ],
+            "bn": [
+              "এই ছোট্ট দুটো থাবার ছাপ মনে আছে?",
+              "মনে আছে। আমরা একসঙ্গে বানিয়েছিলাম।",
+              "এগুলো কার থাবার ছাপ?",
+              "তোমার আর তোমার বোনের।",
+              "আমরা এত ছোট ছিলাম?",
+              "তোমরা তারায় ভরা এক রাতে জন্মেছিলে।",
+              "লিয়ন নিজেই তোমাদের থাবা এখানে চেপে দিয়েছিল।",
+              "তাহলে তুমি শুরু থেকেই এখানে ছিলে!",
+              "ছিলাম। আর তোমাদের কখনো ভুলিনি।",
+              "এখন আমাদের থাবা বড়!"
+            ],
+            "ur": [
+              "کیا آپ کو یہ دو چھوٹے پنجوں کے نشان یاد ہیں؟",
+              "ہاں، یاد ہیں۔ ہم نے انہیں مل کر بنایا تھا۔",
+              "یہ کس کے پنجوں کے نشان ہیں؟",
+              "تمہارے اور تمہاری بہن کے۔",
+              "ہم اتنے چھوٹے تھے؟",
+              "تم ستاروں سے بھری رات میں پیدا ہوئے تھے۔",
+              "لیون نے خود تمہارے پنجے یہاں دبائے تھے۔",
+              "تو آپ شروع سے یہاں تھے!",
+              "ہاں۔ اور میں نے تمہیں کبھی نہیں بھلایا۔",
+              "اب ہمارے پنجے بڑے ہیں!"
+            ],
+            "ta": [
+              "இந்த இரண்டு சின்ன பாத அச்சுகள் நினைவிருக்கிறதா?",
+              "நினைவிருக்கிறது. நாம் சேர்ந்து செய்தோம்.",
+              "இவை யாருடைய பாத அச்சுகள்?",
+              "உன்னுடையதும் உன் தங்கையுடையதும்.",
+              "நாங்கள் அவ்வளவு சின்னவர்களா?",
+              "நட்சத்திரங்கள் நிறைந்த இரவில் நீங்கள் பிறந்தீர்கள்.",
+              "லியோன் தானே உங்கள் பாதங்களை இங்கே அழுத்தினான்.",
+              "அப்படியானால் நீங்கள் ஆரம்பத்திலிருந்தே இங்கே இருந்தீர்கள்!",
+              "ஆமாம். உங்களை நான் ஒருபோதும் மறக்கவில்லை.",
+              "இப்போது எங்கள் பாதங்கள் பெரிதாகிவிட்டன!"
+            ],
+            "te": [
+              "ఈ రెండు చిన్న పాదముద్రలు గుర్తున్నాయా?",
+              "గుర్తున్నాయి. మనం కలిసి వేశాం.",
+              "ఇవి ఎవరి పాదముద్రలు?",
+              "నీవి, నీ చెల్లెలివి.",
+              "మనం అంత చిన్నగా ఉండేవాళ్లమా?",
+              "నక్షత్రాలతో నిండిన రాత్రి మీరు పుట్టారు.",
+              "లియోన్ స్వయంగా మీ పాదాలను ఇక్కడ నొక్కాడు.",
+              "అంటే మీరు మొదటినుంచీ ఇక్కడే ఉన్నారు!",
+              "అవును. మిమ్మల్ని నేను ఎప్పుడూ మరచిపోలేదు.",
+              "ఇప్పుడు మా పాదాలు పెద్దవి!"
+            ],
+            "mr": [
+              "हे दोन छोटे पायांचे ठसे आठवतात का?",
+              "आठवतात. आपण ते एकत्र केले होते.",
+              "हे कोणाच्या पायांचे ठसे आहेत?",
+              "तुझे आणि तुझ्या बहिणीचे.",
+              "आम्ही इतके लहान होतो?",
+              "तुम्ही ताऱ्यांनी भरलेल्या रात्री जन्मलात.",
+              "लिओनने स्वतः तुमचे पंजे इथे दाबले.",
+              "म्हणजे तुम्ही सुरुवातीपासून इथेच होतात!",
+              "होतो. आणि मी तुम्हाला कधीच विसरलो नाही.",
+              "आता आमचे पंजे मोठे झाले आहेत!"
+            ]
+          }
+        },
+        "9": {
+          "cues": [
+            [
+              0.52,
+              4.55
+            ],
+            [
+              5.49,
+              10.18
+            ],
+            [
+              10.73,
+              13.16
+            ],
+            [
+              13.34,
+              17.87
+            ],
+            [
+              19.27,
+              23.2
+            ],
+            [
+              23.88,
+              28.72
+            ],
+            [
+              29.02,
+              33.89
+            ],
+            [
+              34.29,
+              39.04
+            ],
+            [
+              39.16,
+              44.22
+            ],
+            [
+              44.62,
+              48.67
+            ]
+          ],
+          "text": {
+            "en": [
+              "The old road is calling me again.",
+              "Are you leaving us again?",
+              "I do not know how to stay.",
+              "Quick, hide his backpack!",
+              "I will carry it behind the house!",
+              "Where is my backpack?",
+              "We hid it so you cannot go!",
+              "You hid it for me?",
+              "Please stay, please!",
+              "This is your home, Leon."
+            ],
+            "tr": [
+              "Eski yol beni yine çağırıyor.",
+              "Yine bizi bırakıp mı gidiyorsun?",
+              "Kalmayı bilmiyorum.",
+              "Çabuk, sırt çantasını sakla!",
+              "Ben evin arkasına götüreyim!",
+              "Sırt çantam nerede?",
+              "Gidemeyesin diye sakladık!",
+              "Benim için mi sakladınız?",
+              "Lütfen kal, lütfen!",
+              "Burası senin evin, Leon."
+            ],
+            "es": [
+              "El viejo camino me llama otra vez.",
+              "¿Nos vas a dejar otra vez?",
+              "No sé cómo quedarme.",
+              "¡Rápido, escondamos su mochila!",
+              "¡Yo la llevaré detrás de la casa!",
+              "¿Dónde está mi mochila?",
+              "¡La escondimos para que no te vayas!",
+              "¿La escondisteis por mí?",
+              "¡Quédate, por favor!",
+              "Esta es tu casa, Leon."
+            ],
+            "fr": [
+              "Le vieux chemin m'appelle encore.",
+              "Tu vas encore nous quitter ?",
+              "Je ne sais pas comment rester.",
+              "Vite, cachons son sac à dos !",
+              "Je vais le porter derrière la maison !",
+              "Où est mon sac à dos ?",
+              "On l'a caché pour que tu ne partes pas !",
+              "Vous l'avez caché pour moi ?",
+              "Reste, s'il te plaît !",
+              "C'est ta maison, Leon."
+            ],
+            "de": [
+              "Die alte Straße ruft mich wieder.",
+              "Verlässt du uns schon wieder?",
+              "Ich weiß nicht, wie man bleibt.",
+              "Schnell, versteck seinen Rucksack!",
+              "Ich trage ihn hinters Haus!",
+              "Wo ist mein Rucksack?",
+              "Wir haben ihn versteckt, damit du nicht gehst!",
+              "Ihr habt ihn für mich versteckt?",
+              "Bitte bleib, bitte!",
+              "Das ist dein Zuhause, Leon."
+            ],
+            "it": [
+              "La vecchia strada mi chiama ancora.",
+              "Ci lasci di nuovo?",
+              "Non so come si faccia a restare.",
+              "Presto, nascondiamo il suo zaino!",
+              "Lo porto io dietro la casa!",
+              "Dov'è il mio zaino?",
+              "Lo abbiamo nascosto perché tu non parta!",
+              "L'avete nascosto per me?",
+              "Resta, ti prego!",
+              "Questa è casa tua, Leon."
+            ],
+            "pt": [
+              "A velha estrada está me chamando de novo.",
+              "Você vai nos deixar de novo?",
+              "Eu não sei como ficar.",
+              "Rápido, escondam a mochila dele!",
+              "Eu levo para trás da casa!",
+              "Onde está a minha mochila?",
+              "Nós a escondemos para você não ir!",
+              "Vocês a esconderam por mim?",
+              "Fique, por favor!",
+              "Esta é a sua casa, Leon."
+            ],
+            "ru": [
+              "Старая дорога снова зовёт меня.",
+              "Ты опять нас покидаешь?",
+              "Я не умею оставаться.",
+              "Быстро, спрячем его рюкзак!",
+              "Я унесу его за дом!",
+              "Где мой рюкзак?",
+              "Мы спрятали его, чтобы ты не ушёл!",
+              "Вы спрятали его ради меня?",
+              "Пожалуйста, останься!",
+              "Это твой дом, Леон."
+            ],
+            "ar": [
+              "الطريق القديم يناديني من جديد.",
+              "هل ستتركنا مرة أخرى؟",
+              "لا أعرف كيف أبقى.",
+              "بسرعة، أخفوا حقيبته!",
+              "سأحملها خلف البيت!",
+              "أين حقيبتي؟",
+              "أخفيناها كي لا تذهب!",
+              "أخفيتماها من أجلي؟",
+              "أرجوك ابقَ، أرجوك!",
+              "هذا بيتك يا ليون."
+            ],
+            "hi": [
+              "पुरानी राह मुझे फिर बुला रही है।",
+              "क्या तुम हमें फिर छोड़कर जा रहे हो?",
+              "मुझे रुकना आता ही नहीं।",
+              "जल्दी, उनका बस्ता छिपा दो!",
+              "मैं इसे घर के पीछे ले जाऊँगा!",
+              "मेरा बस्ता कहाँ है?",
+              "हमने इसे छिपा दिया ताकि आप जा न सकें!",
+              "तुमने इसे मेरे लिए छिपाया?",
+              "प्लीज़ रुक जाओ, प्लीज़!",
+              "यह तुम्हारा घर है, लियोन।"
+            ],
+            "ja": [
+              "古い道がまた僕を呼んでいる。",
+              "また私たちを置いていくの？",
+              "どうやって留まればいいのか、わからないんだ。",
+              "早く、リュックを隠して！",
+              "ぼくが家のうしろに持っていく！",
+              "ぼくのリュックはどこだ？",
+              "行けないように隠したの！",
+              "ぼくのために隠してくれたのかい？",
+              "お願い、いて、お願い！",
+              "ここがあなたの家よ、レオン。"
+            ],
+            "ko": [
+              "옛길이 또 나를 부르는구나.",
+              "또 우리를 떠나는 거예요?",
+              "어떻게 머무는지 모르겠구나.",
+              "빨리, 아빠 배낭을 숨겨!",
+              "내가 집 뒤로 가져갈게!",
+              "내 배낭이 어디 있지?",
+              "아빠가 못 가시게 숨겼어요!",
+              "나를 위해 숨겨 준 거니?",
+              "제발 있어 주세요, 제발!",
+              "여기가 당신의 집이에요, 레온."
+            ],
+            "zh": [
+              "那条老路又在召唤我了。",
+              "你又要离开我们吗？",
+              "我不知道该怎么留下来。",
+              "快，把他的背包藏起来！",
+              "我把它搬到房子后面去！",
+              "我的背包在哪儿？",
+              "我们把它藏起来，这样你就走不了啦！",
+              "你们是为我藏的吗？",
+              "求你留下来，求你了！",
+              "这里就是你的家，莱昂。"
+            ],
+            "id": [
+              "Jalan tua itu memanggilku lagi.",
+              "Apakah kau akan meninggalkan kami lagi?",
+              "Aku tidak tahu bagaimana caranya tinggal.",
+              "Cepat, sembunyikan ranselnya!",
+              "Aku akan membawanya ke belakang rumah!",
+              "Di mana ranselku?",
+              "Kami menyembunyikannya supaya Ayah tidak pergi!",
+              "Kalian menyembunyikannya untukku?",
+              "Tolong tinggallah, kumohon!",
+              "Ini rumahmu, Leon."
+            ],
+            "vi": [
+              "Con đường cũ lại gọi bố rồi.",
+              "Bố lại bỏ chúng con đi sao?",
+              "Bố không biết cách ở lại.",
+              "Nhanh lên, giấu ba lô của bố đi!",
+              "Con sẽ mang nó ra sau nhà!",
+              "Ba lô của bố đâu rồi?",
+              "Tụi con giấu để bố không đi được!",
+              "Các con giấu vì bố sao?",
+              "Xin bố ở lại, xin bố!",
+              "Đây là nhà của anh, Leon."
+            ],
+            "bn": [
+              "পুরনো পথ আবার আমাকে ডাকছে।",
+              "তুমি কি আবার আমাদের ছেড়ে যাচ্ছ?",
+              "আমি থাকতে জানি না।",
+              "তাড়াতাড়ি, ওর ব্যাগটা লুকিয়ে ফেলো!",
+              "আমি ওটা বাড়ির পেছনে নিয়ে যাব!",
+              "আমার ব্যাগ কোথায়?",
+              "আমরা ওটা লুকিয়েছি যাতে তুমি যেতে না পারো!",
+              "তোমরা আমার জন্য লুকিয়েছ?",
+              "প্লিজ থাকো, প্লিজ!",
+              "এটাই তোমার বাড়ি, লিয়ন।"
+            ],
+            "ur": [
+              "پرانی راہ مجھے پھر بلا رہی ہے۔",
+              "کیا آپ ہمیں پھر چھوڑ کر جا رہے ہیں؟",
+              "مجھے رکنا آتا ہی نہیں۔",
+              "جلدی، ان کا بستہ چھپا دو!",
+              "میں اسے گھر کے پیچھے لے جاؤں گا!",
+              "میرا بستہ کہاں ہے؟",
+              "ہم نے اسے چھپا دیا تاکہ آپ جا نہ سکیں!",
+              "تم نے میرے لیے چھپایا؟",
+              "پلیز رک جائیں، پلیز!",
+              "یہ آپ کا گھر ہے، لیون۔"
+            ],
+            "ta": [
+              "பழைய பாதை என்னை மீண்டும் அழைக்கிறது.",
+              "மறுபடியும் எங்களை விட்டுப் போகிறீர்களா?",
+              "தங்குவது எப்படி என்று எனக்குத் தெரியாது.",
+              "சீக்கிரம், அவருடைய பையை ஒளித்து வையுங்கள்!",
+              "நான் அதை வீட்டுக்குப் பின்னால் எடுத்துப் போகிறேன்!",
+              "என் பை எங்கே?",
+              "நீங்கள் போகக் கூடாது என்று அதை ஒளித்து வைத்தோம்!",
+              "எனக்காகவா ஒளித்து வைத்தீர்கள்?",
+              "தயவுசெய்து தங்குங்கள், தயவுசெய்து!",
+              "இது உங்கள் வீடு, லியோன்."
+            ],
+            "te": [
+              "పాత దారి నన్ను మళ్ళీ పిలుస్తోంది.",
+              "మళ్ళీ మమ్మల్ని వదిలి వెళ్తున్నారా?",
+              "ఉండడం ఎలాగో నాకు తెలియదు.",
+              "త్వరగా, ఆయన బ్యాగ్ దాచేయండి!",
+              "నేను దాన్ని ఇంటి వెనక్కి తీసుకెళ్తాను!",
+              "నా బ్యాగ్ ఎక్కడ?",
+              "మీరు వెళ్లకుండా ఉండాలని దాచేశాం!",
+              "నా కోసమే దాచారా?",
+              "దయచేసి ఉండండి, దయచేసి!",
+              "ఇదే మీ ఇల్లు, లియోన్."
+            ],
+            "mr": [
+              "जुना रस्ता मला पुन्हा बोलावतोय.",
+              "तुम्ही पुन्हा आम्हाला सोडून जाताय का?",
+              "मला थांबायचं कसं ते माहीत नाही.",
+              "लवकर, त्यांची बॅग लपवा!",
+              "मी ती घराच्या मागे नेतो!",
+              "माझी बॅग कुठे आहे?",
+              "तुम्ही जाऊ नये म्हणून आम्ही ती लपवली!",
+              "माझ्यासाठी लपवलीत?",
+              "प्लीज थांबा, प्लीज!",
+              "हे तुमचं घर आहे, लिओन."
+            ]
+          }
+        },
+        "10": {
+          "cues": [
+            [
+              0.3,
+              5.07
+            ],
+            [
+              5.87,
+              10.08
+            ],
+            [
+              10.73,
+              14.24
+            ],
+            [
+              15.0,
+              19.65
+            ],
+            [
+              20.07,
+              24.72
+            ],
+            [
+              25.12,
+              29.98
+            ],
+            [
+              30.74,
+              34.93
+            ],
+            [
+              35.37,
+              40.1
+            ],
+            [
+              40.52,
+              45.35
+            ],
+            [
+              45.82,
+              50.59
+            ]
+          ],
+          "text": {
+            "en": [
+              "I walked so far to find my way back.",
+              "And now you are finally here.",
+              "I will not leave again. I promise.",
+              "Really? Forever?",
+              "Forever, my little star.",
+              "Then we need a big family hug!",
+              "Come here, all of you.",
+              "Welcome home, Dad!",
+              "Welcome home, Dad!",
+              "I am finally home."
+            ],
+            "tr": [
+              "Geri dönüş yolunu bulmak için çok uzaklara yürüdüm.",
+              "Ve sonunda buradasın.",
+              "Bir daha gitmeyeceğim. Söz veriyorum.",
+              "Gerçekten mi? Sonsuza kadar mı?",
+              "Sonsuza kadar, küçük yıldızım.",
+              "O zaman koca bir aile sarılması lazım!",
+              "Gelin buraya, hepiniz.",
+              "Evine hoş geldin, baba!",
+              "Evine hoş geldin, baba!",
+              "Sonunda eve döndüm."
+            ],
+            "es": [
+              "Caminé muy lejos para encontrar el camino de vuelta.",
+              "Y ahora por fin estás aquí.",
+              "No volveré a irme. Te lo prometo.",
+              "¿De verdad? ¿Para siempre?",
+              "Para siempre, mi pequeña estrella.",
+              "¡Entonces necesitamos un gran abrazo familiar!",
+              "Venid aquí, todos.",
+              "¡Bienvenido a casa, papá!",
+              "¡Bienvenido a casa, papá!",
+              "Por fin estoy en casa."
+            ],
+            "fr": [
+              "J'ai marché si loin pour retrouver mon chemin.",
+              "Et maintenant tu es enfin là.",
+              "Je ne repartirai plus. Je te le promets.",
+              "Vraiment ? Pour toujours ?",
+              "Pour toujours, ma petite étoile.",
+              "Alors il nous faut un grand câlin en famille !",
+              "Venez ici, tous.",
+              "Bienvenue à la maison, papa !",
+              "Bienvenue à la maison, papa !",
+              "Je suis enfin chez moi."
+            ],
+            "de": [
+              "Ich bin so weit gelaufen, um den Weg zurück zu finden.",
+              "Und jetzt bist du endlich hier.",
+              "Ich gehe nie wieder fort. Ich verspreche es.",
+              "Wirklich? Für immer?",
+              "Für immer, mein kleiner Stern.",
+              "Dann brauchen wir eine große Familienumarmung!",
+              "Kommt her, ihr alle.",
+              "Willkommen zu Hause, Papa!",
+              "Willkommen zu Hause, Papa!",
+              "Ich bin endlich zu Hause."
+            ],
+            "it": [
+              "Ho camminato così lontano per ritrovare la strada di casa.",
+              "E ora finalmente sei qui.",
+              "Non partirò più. Lo prometto.",
+              "Davvero? Per sempre?",
+              "Per sempre, mia piccola stella.",
+              "Allora ci serve un grande abbraccio di famiglia!",
+              "Venite qui, tutti.",
+              "Bentornato a casa, papà!",
+              "Bentornato a casa, papà!",
+              "Finalmente sono a casa."
+            ],
+            "pt": [
+              "Caminhei tão longe para encontrar o caminho de volta.",
+              "E agora você finalmente está aqui.",
+              "Não vou partir de novo. Eu prometo.",
+              "De verdade? Para sempre?",
+              "Para sempre, minha pequena estrela.",
+              "Então precisamos de um grande abraço em família!",
+              "Venham aqui, todos vocês.",
+              "Bem-vindo ao lar, papai!",
+              "Bem-vindo ao lar, papai!",
+              "Finalmente estou em casa."
+            ],
+            "ru": [
+              "Я так далеко шёл, чтобы найти дорогу назад.",
+              "И теперь ты наконец здесь.",
+              "Я больше не уйду. Обещаю.",
+              "Правда? Навсегда?",
+              "Навсегда, моя маленькая звёздочка.",
+              "Тогда нам нужны большие семейные объятия!",
+              "Идите сюда, все.",
+              "С возвращением домой, папа!",
+              "С возвращением домой, папа!",
+              "Я наконец-то дома."
+            ],
+            "ar": [
+              "مشيتُ بعيدًا جدًا لأجد طريق العودة.",
+              "والآن أنتَ هنا أخيرًا.",
+              "لن أرحل مرة أخرى. أعدك.",
+              "حقًا؟ إلى الأبد؟",
+              "إلى الأبد يا نجمتي الصغيرة.",
+              "إذن نحتاج إلى عناق عائلي كبير!",
+              "تعالوا إلى هنا جميعًا.",
+              "أهلًا بعودتك إلى البيت يا أبي!",
+              "أهلًا بعودتك إلى البيت يا أبي!",
+              "أخيرًا أنا في البيت."
+            ],
+            "hi": [
+              "वापसी की राह खोजने के लिए मैं बहुत दूर तक चला।",
+              "और अब आप आख़िरकार यहाँ हैं।",
+              "मैं फिर कभी नहीं जाऊँगा। वादा करता हूँ।",
+              "सच में? हमेशा के लिए?",
+              "हमेशा के लिए, मेरे छोटे सितारे।",
+              "तो हमें एक बड़ी पारिवारिक झप्पी चाहिए!",
+              "यहाँ आओ, तुम सब।",
+              "घर में स्वागत है, पापा!",
+              "घर में स्वागत है, पापा!",
+              "मैं आख़िरकार घर आ गया हूँ।"
+            ],
+            "ja": [
+              "帰り道を探して、ずいぶん遠くまで歩いたんだ。",
+              "そして今、あなたはやっとここにいる。",
+              "もうどこにも行かない。約束するよ。",
+              "ほんとう？ ずっと？",
+              "ずっとだよ、ぼくの小さな星。",
+              "じゃあ、みんなで大きなハグをしなきゃ！",
+              "みんな、こっちへおいで。",
+              "おかえり、パパ！",
+              "おかえり、パパ！",
+              "やっと、帰ってこれた。"
+            ],
+            "ko": [
+              "돌아오는 길을 찾으려고 정말 멀리 걸었단다.",
+              "그리고 이제 드디어 당신이 여기 있네요.",
+              "다시는 떠나지 않을 거야. 약속할게.",
+              "정말요? 영원히요?",
+              "영원히, 나의 작은 별.",
+              "그럼 온 가족이 크게 안아야 해요!",
+              "모두 이리 오렴.",
+              "어서 오세요, 아빠!",
+              "어서 오세요, 아빠!",
+              "드디어 집에 왔구나."
+            ],
+            "zh": [
+              "我走了好远好远，才找到回家的路。",
+              "现在你终于回来了。",
+              "我不会再离开了。我保证。",
+              "真的吗？永远吗？",
+              "永远，我的小星星。",
+              "那我们需要一个大大的全家拥抱！",
+              "你们都过来。",
+              "欢迎回家，爸爸！",
+              "欢迎回家，爸爸！",
+              "我终于回家了。"
+            ],
+            "id": [
+              "Aku berjalan sangat jauh untuk menemukan jalan pulang.",
+              "Dan sekarang kau akhirnya ada di sini.",
+              "Aku tidak akan pergi lagi. Aku berjanji.",
+              "Sungguh? Selamanya?",
+              "Selamanya, bintang kecilku.",
+              "Kalau begitu kita butuh pelukan keluarga yang besar!",
+              "Kemarilah, kalian semua.",
+              "Selamat datang di rumah, Ayah!",
+              "Selamat datang di rumah, Ayah!",
+              "Akhirnya aku pulang."
+            ],
+            "vi": [
+              "Bố đã đi thật xa để tìm đường trở về.",
+              "Và giờ anh cuối cùng cũng ở đây.",
+              "Bố sẽ không đi nữa. Bố hứa.",
+              "Thật ạ? Mãi mãi ạ?",
+              "Mãi mãi, ngôi sao nhỏ của bố.",
+              "Vậy mình cần một cái ôm gia đình thật lớn!",
+              "Lại đây nào, tất cả các con.",
+              "Chào mừng bố về nhà!",
+              "Chào mừng bố về nhà!",
+              "Cuối cùng bố cũng về đến nhà."
+            ],
+            "bn": [
+              "ফেরার পথ খুঁজতে আমি অনেক দূর হেঁটেছি।",
+              "আর এখন তুমি অবশেষে এখানে।",
+              "আমি আর কখনো যাব না। কথা দিচ্ছি।",
+              "সত্যি? চিরকালের জন্য?",
+              "চিরকাল, আমার ছোট্ট তারা।",
+              "তাহলে আমাদের একটা বড় পারিবারিক আলিঙ্গন চাই!",
+              "এসো, তোমরা সবাই।",
+              "বাড়িতে স্বাগতম, বাবা!",
+              "বাড়িতে স্বাগতম, বাবা!",
+              "অবশেষে আমি বাড়ি ফিরলাম।"
+            ],
+            "ur": [
+              "واپسی کی راہ ڈھونڈنے کے لیے میں بہت دور تک چلا۔",
+              "اور اب آپ آخرکار یہاں ہیں۔",
+              "میں پھر کبھی نہیں جاؤں گا۔ وعدہ کرتا ہوں۔",
+              "سچ میں؟ ہمیشہ کے لیے؟",
+              "ہمیشہ کے لیے، میرے چھوٹے ستارے۔",
+              "تو ہمیں ایک بڑا خاندانی گلے ملنا چاہیے!",
+              "یہاں آؤ، تم سب۔",
+              "گھر میں خوش آمدید، ابو!",
+              "گھر میں خوش آمدید، ابو!",
+              "آخرکار میں گھر آ گیا ہوں۔"
+            ],
+            "ta": [
+              "திரும்பி வரும் வழியைத் தேட நான் வெகு தூரம் நடந்தேன்.",
+              "இப்போது நீங்கள் கடைசியில் இங்கே இருக்கிறீர்கள்.",
+              "இனி நான் போக மாட்டேன். சத்தியம்.",
+              "உண்மையாகவா? எப்போதும்?",
+              "எப்போதும், என் குட்டி நட்சத்திரமே.",
+              "அப்படியானால் நமக்கு ஒரு பெரிய குடும்பக் கட்டிப்பிடி வேண்டும்!",
+              "எல்லோரும் இங்கே வாருங்கள்.",
+              "வீட்டுக்கு வரவேற்கிறோம், அப்பா!",
+              "வீட்டுக்கு வரவேற்கிறோம், அப்பா!",
+              "கடைசியில் நான் வீட்டுக்கு வந்துவிட்டேன்."
+            ],
+            "te": [
+              "తిరిగి వచ్చే దారి కోసం చాలా దూరం నడిచాను.",
+              "ఇప్పుడు మీరు చివరికి ఇక్కడ ఉన్నారు.",
+              "నేను మళ్ళీ వెళ్ళను. మాట ఇస్తున్నాను.",
+              "నిజంగానా? ఎప్పటికీనా?",
+              "ఎప్పటికీ, నా చిన్ని నక్షత్రమా.",
+              "అయితే మనకు పెద్ద కుటుంబ కౌగిలింత కావాలి!",
+              "అందరూ ఇక్కడికి రండి.",
+              "ఇంటికి స్వాగతం, నాన్నా!",
+              "ఇంటికి స్వాగతం, నాన్నా!",
+              "చివరికి నేను ఇంటికి చేరుకున్నాను."
+            ],
+            "mr": [
+              "परतीचा रस्ता शोधण्यासाठी मी खूप दूर चालत आलो.",
+              "आणि आता तुम्ही शेवटी इथे आहात.",
+              "मी पुन्हा कधी जाणार नाही. मी वचन देतो.",
+              "खरंच? कायमचं?",
+              "कायमचं, माझ्या छोट्या ताऱ्या.",
+              "मग आपल्याला एक मोठी कौटुंबिक मिठी हवी!",
+              "इकडे या, तुम्ही सगळे.",
+              "घरी स्वागत आहे, बाबा!",
+              "घरी स्वागत आहे, बाबा!",
+              "शेवटी मी घरी आलो आहे."
+            ]
+          }
         }
+      }
+    },
+    {
+      "key": "zip-zap",
+      "name": "Zip Zap",
+      "tr": "Işıklı antenli minik bir yaratık. Konuşmaz, ama herkes anlar.",
+      "en": "A tiny creature with a glowing antenna. It never speaks, but everyone understands.",
+      "episodes": 20,
+      "loc": {
+        "de": "Ein winziges Wesen mit leuchtender Antenne. Es spricht nie, aber jeder versteht es.",
+        "fr": "Une minuscule créature à l'antenne lumineuse. Elle ne parle jamais, mais tout le monde la comprend.",
+        "es": "Una criaturita con antena luminosa. Nunca habla, pero todos la entienden.",
+        "pt": "Uma criaturinha com antena luminosa. Nunca fala, mas todos entendem.",
+        "it": "Una minuscola creatura con l'antenna luminosa. Non parla mai, ma tutti la capiscono.",
+        "ru": "Крошечное существо со светящейся антенной. Оно не говорит, но понятно всем.",
+        "ar": "مخلوق صغير بهوائي مضيء. لا يتكلم أبدًا، لكن الجميع يفهمه.",
+        "hi": "चमकते एंटीने वाला नन्हा जीव। वह बोलता नहीं, पर सब उसे समझते हैं।",
+        "zh": "头顶发光天线的小家伙。它从不说话，但人人都懂。",
+        "ja": "光るアンテナを持つ小さな生き物。しゃべらないけれど、みんなに伝わる。",
+        "ko": "빛나는 안테나를 가진 작은 생명체. 말은 없지만 누구나 알아듣는다.",
+        "id": "Makhluk mungil berantena bercahaya. Ia tak pernah bicara, tapi semua orang mengerti.",
+        "vi": "Sinh vật bé xíu có chiếc ăng-ten phát sáng. Nó không nói, nhưng ai cũng hiểu.",
+        "bn": "জ্বলজ্বলে অ্যান্টেনাওয়ালা ছোট্ট প্রাণী। সে কথা বলে না, তবু সবাই বোঝে।",
+        "ur": "چمکتے اینٹینا والی ننھی سی مخلوق۔ وہ بولتی نہیں، مگر سب سمجھ لیتے ہیں۔",
+        "mr": "चमकणाऱ्या अँटेनाचा छोटासा जीव. तो बोलत नाही, पण सगळ्यांना कळतं.",
+        "te": "మెరిసే యాంటెన్నా ఉన్న చిన్న జీవి. అది మాట్లాడదు, కానీ అందరికీ అర్థమవుతుంది.",
+        "ta": "ஒளிரும் ஆண்டெனா கொண்ட குட்டி உயிரினம். அது பேசாது, ஆனாலும் எல்லோருக்கும் புரியும்."
       }
     },
     {

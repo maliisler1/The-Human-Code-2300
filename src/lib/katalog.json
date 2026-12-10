@@ -417,12 +417,12 @@
       "tr": "Minik hayalperestler",
       "en": "Little dreamers",
       "members": [
+        "zip-zap",
         "nova",
         "lumo",
         "glim",
         "boon",
-        "sprout",
-        "zip-zap"
+        "sprout"
       ],
       "loc": {
         "de": "Kleine Träumer",
@@ -447,6 +447,33 @@
     }
   ],
   "characters": [
+    {
+      "key": "zip-zap",
+      "name": "Zip Zap",
+      "tr": "Işıklı antenli minik bir yaratık. Konuşmaz, ama herkes anlar.",
+      "en": "A tiny creature with a glowing antenna. It never speaks, but everyone understands.",
+      "episodes": 20,
+      "loc": {
+        "de": "Ein winziges Wesen mit leuchtender Antenne. Es spricht nie, aber jeder versteht es.",
+        "fr": "Une minuscule créature à l'antenne lumineuse. Elle ne parle jamais, mais tout le monde la comprend.",
+        "es": "Una criaturita con antena luminosa. Nunca habla, pero todos la entienden.",
+        "pt": "Uma criaturinha com antena luminosa. Nunca fala, mas todos entendem.",
+        "it": "Una minuscola creatura con l'antenna luminosa. Non parla mai, ma tutti la capiscono.",
+        "ru": "Крошечное существо со светящейся антенной. Оно не говорит, но понятно всем.",
+        "ar": "مخلوق صغير بهوائي مضيء. لا يتكلم أبدًا، لكن الجميع يفهمه.",
+        "hi": "चमकते एंटीने वाला नन्हा जीव। वह बोलता नहीं, पर सब उसे समझते हैं।",
+        "zh": "头顶发光天线的小家伙。它从不说话，但人人都懂。",
+        "ja": "光るアンテナを持つ小さな生き物。しゃべらないけれど、みんなに伝わる。",
+        "ko": "빛나는 안테나를 가진 작은 생명체. 말은 없지만 누구나 알아듣는다.",
+        "id": "Makhluk mungil berantena bercahaya. Ia tak pernah bicara, tapi semua orang mengerti.",
+        "vi": "Sinh vật bé xíu có chiếc ăng-ten phát sáng. Nó không nói, nhưng ai cũng hiểu.",
+        "bn": "জ্বলজ্বলে অ্যান্টেনাওয়ালা ছোট্ট প্রাণী। সে কথা বলে না, তবু সবাই বোঝে।",
+        "ur": "چمکتے اینٹینا والی ننھی سی مخلوق۔ وہ بولتی نہیں، مگر سب سمجھ لیتے ہیں۔",
+        "mr": "चमकणाऱ्या अँटेनाचा छोटासा जीव. तो बोलत नाही, पण सगळ्यांना कळतं.",
+        "te": "మెరిసే యాంటెన్నా ఉన్న చిన్న జీవి. అది మాట్లాడదు, కానీ అందరికీ అర్థమవుతుంది.",
+        "ta": "ஒளிரும் ஆண்டெனா கொண்ட குட்டி உயிரினம். அது பேசாது, ஆனாலும் எல்லோருக்கும் புரியும்."
+      }
+    },
     {
       "key": "leon",
       "name": "Leon",
@@ -18924,33 +18951,6 @@
         "mr": "फ्रिजच्या मागे विसरलेलं लिंबू.",
         "te": "ఫ్రిజ్ వెనుక మరచిపోయిన నిమ్మకాయ.",
         "ta": "ஃப்ரிட்ஜின் பின்புறம் மறக்கப்பட்ட எலுமிச்சை."
-      }
-    },
-    {
-      "key": "zip-zap",
-      "name": "Zip Zap",
-      "tr": "Işıklı antenli minik bir yaratık. Konuşmaz, ama herkes anlar.",
-      "en": "A tiny creature with a glowing antenna. It never speaks, but everyone understands.",
-      "episodes": 20,
-      "loc": {
-        "de": "Ein winziges Wesen mit leuchtender Antenne. Es spricht nie, aber jeder versteht es.",
-        "fr": "Une minuscule créature à l'antenne lumineuse. Elle ne parle jamais, mais tout le monde la comprend.",
-        "es": "Una criaturita con antena luminosa. Nunca habla, pero todos la entienden.",
-        "pt": "Uma criaturinha com antena luminosa. Nunca fala, mas todos entendem.",
-        "it": "Una minuscola creatura con l'antenna luminosa. Non parla mai, ma tutti la capiscono.",
-        "ru": "Крошечное существо со светящейся антенной. Оно не говорит, но понятно всем.",
-        "ar": "مخلوق صغير بهوائي مضيء. لا يتكلم أبدًا، لكن الجميع يفهمه.",
-        "hi": "चमकते एंटीने वाला नन्हा जीव। वह बोलता नहीं, पर सब उसे समझते हैं।",
-        "zh": "头顶发光天线的小家伙。它从不说话，但人人都懂。",
-        "ja": "光るアンテナを持つ小さな生き物。しゃべらないけれど、みんなに伝わる。",
-        "ko": "빛나는 안테나를 가진 작은 생명체. 말은 없지만 누구나 알아듣는다.",
-        "id": "Makhluk mungil berantena bercahaya. Ia tak pernah bicara, tapi semua orang mengerti.",
-        "vi": "Sinh vật bé xíu có chiếc ăng-ten phát sáng. Nó không nói, nhưng ai cũng hiểu.",
-        "bn": "জ্বলজ্বলে অ্যান্টেনাওয়ালা ছোট্ট প্রাণী। সে কথা বলে না, তবু সবাই বোঝে।",
-        "ur": "چمکتے اینٹینا والی ننھی سی مخلوق۔ وہ بولتی نہیں، مگر سب سمجھ لیتے ہیں۔",
-        "mr": "चमकणाऱ्या अँटेनाचा छोटासा जीव. तो बोलत नाही, पण सगळ्यांना कळतं.",
-        "te": "మెరిసే యాంటెన్నా ఉన్న చిన్న జీవి. అది మాట్లాడదు, కానీ అందరికీ అర్థమవుతుంది.",
-        "ta": "ஒளிரும் ஆண்டெனா கொண்ட குட்டி உயிரினம். அது பேசாது, ஆனாலும் எல்லோருக்கும் புரியும்."
       }
     }
   ]

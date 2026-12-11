@@ -126,8 +126,13 @@ export function FeaturedCharacters({
   const openCard = (ch: UpcomingCharacter) => (ch.episodes ? setOpen(ch) : trailer(ch));
 
   // Vitrin: önce listenin ilk dizisi (Abram, Kiri & Kori), sonra ana dizi (Tik), sonra sıradaki karakterler döner.
-  const charSlides = FEATURED_CHARACTERS.slice(0, 4).map((ch) => ({ key: ch.key, title: ch.name, sub: loc(ch.hook), poster: ch.poster, go: () => play(ch, 1) }));
+  const toSlide = (ch: UpcomingCharacter) => ({ key: ch.key, title: ch.name, sub: loc(ch.hook), poster: ch.poster, go: () => play(ch, 1) });
+  // Her yeni olan başta: katalogdaki "yeni" rafında duran karakterler vitrinin ilk karesidir.
+  const freshKeys = new Set(shelves.find((sh) => sh.key === "yeni")?.members ?? []);
+  const freshSlides = FEATURED_CHARACTERS.filter((ch) => freshKeys.has(ch.key)).map(toSlide);
+  const charSlides = FEATURED_CHARACTERS.slice(0, 4).filter((ch) => !freshKeys.has(ch.key)).map(toSlide);
   const slides = [
+    ...freshSlides,
     ...(spots ?? []).map((sp) => ({ key: `spot-${sp.key}`, title: sp.title, sub: sp.sub, poster: sp.poster, go: sp.onOpen })),
     ...charSlides.slice(0, 1),
     ...(lead ? [{ key: "lead", title: lead.title, sub: lead.sub, poster: lead.poster, go: lead.onOpen }] : []),

@@ -312,6 +312,7 @@
       "tr": "Yeni",
       "en": "New",
       "members": [
+        "kacaklar",
         "bobolar",
         "leon",
         "zip-zap"
@@ -342,6 +343,7 @@
       "tr": "Ev halleri",
       "en": "Home life",
       "members": [
+        "kacaklar",
         "chicken-gang",
         "pim",
         "mia",
@@ -477,6 +479,33 @@
     }
   ],
   "characters": [
+    {
+      "key": "kacaklar",
+      "name": "Kaçaklar",
+      "tr": "Barınaktan kaçmaya çalışan üç hamur kafadar: bir köpek, bir kedi ve minik bir yavru. Her plan komik biçimde ters gider.",
+      "en": "Three clay pals trying to sneak out of the shelter: a dog, a cat and a tiny puppy. Every plan goes hilariously wrong.",
+      "episodes": 20,
+      "loc": {
+        "de": "Drei Knetfreunde wollen aus dem Tierheim ausbüxen: ein Hund, eine Katze und ein winziger Welpe. Jeder Plan geht herrlich schief.",
+        "fr": "Trois copains en pâte à modeler tentent de filer du refuge : un chien, une chatte et un tout petit chiot. Chaque plan tourne à la catastrophe comique.",
+        "es": "Tres amigos de plastilina intentan escaparse del refugio: un perro, una gata y un cachorrito. Cada plan sale divertidísimamente mal.",
+        "pt": "Três amigos de plasticina tentam escapar do abrigo: um cão, uma gata e um cachorrinho. Cada plano corre hilariantemente mal.",
+        "it": "Tre amici di plastilina cercano di svignarsela dal rifugio: un cane, una gatta e un cucciolo minuscolo. Ogni piano finisce in modo esilarante.",
+        "ru": "Трое пластилиновых друзей пытаются улизнуть из приюта: пёс, кошка и крошечный щенок. Каждый план смешно проваливается.",
+        "ar": "ثلاثة أصدقاء من الصلصال يحاولون التسلل من الملجأ: كلب وقطة وجرو صغير. كل خطة تفشل بطريقة مضحكة.",
+        "hi": "मिट्टी के तीन दोस्त शेल्टर से चुपके से निकलने की कोशिश करते हैं: एक कुत्ता, एक बिल्ली और एक नन्हा पिल्ला। हर योजना मज़ेदार ढंग से उलटी पड़ जाती है।",
+        "zh": "三个黏土小伙伴想溜出收容所：一只狗、一只猫和一只小奶狗。每个计划都搞笑地失败。",
+        "ja": "保護施設から抜け出そうとする粘土の3匹組。犬と猫と小さな子犬。どの作戦もゆかいに大失敗。",
+        "ko": "보호소를 빠져나가려는 점토 삼총사: 개, 고양이, 그리고 아기 강아지. 계획은 매번 우스꽝스럽게 실패해요.",
+        "id": "Tiga sahabat dari tanah liat mencoba kabur dari penampungan: seekor anjing, kucing, dan anak anjing mungil. Setiap rencana gagal dengan kocak.",
+        "vi": "Ba người bạn đất sét tìm cách lẻn khỏi trạm cứu hộ: một chú chó, một cô mèo và một cún con tí hon. Kế hoạch nào cũng thất bại thật hài hước.",
+        "bn": "মাটির তিন বন্ধু আশ্রয়কেন্দ্র থেকে পালাতে চায়: একটি কুকুর, একটি বিড়াল আর একটি ছোট্ট ছানা। প্রতিটি পরিকল্পনা মজার ভাবে ভেস্তে যায়।",
+        "ur": "مٹی کے تین دوست پناہ گاہ سے چپکے سے نکلنے کی کوشش کرتے ہیں: ایک کتا، ایک بلی اور ایک ننھا پِلّا۔ ہر منصوبہ مزے دار انداز میں الٹا پڑ جاتا ہے۔",
+        "mr": "मातीचे तीन मित्र निवाऱ्यातून निसटण्याचा प्रयत्न करतात: एक कुत्रा, एक मांजर आणि एक चिमुकले पिल्लू. प्रत्येक योजना गमतीशीरपणे फसते.",
+        "te": "మట్టి ముగ్గురు స్నేహితులు షెల్టర్ నుంచి జారుకోవాలని చూస్తారు: ఒక కుక్క, ఒక పిల్లి, ఒక చిన్న కుక్కపిల్ల. ప్రతి ప్లాన్ నవ్వు తెప్పించేలా తలకిందులవుతుంది.",
+        "ta": "களிமண் நண்பர்கள் மூவர் காப்பகத்திலிருந்து நழுவ முயல்கிறார்கள்: ஒரு நாய், ஒரு பூனை, ஒரு குட்டி நாய்க்குட்டி. ஒவ்வொரு திட்டமும் வேடிக்கையாகத் தோற்கிறது."
+      }
+    },
     {
       "key": "bobolar",
       "name": "Bobolar",

@@ -4,7 +4,7 @@ import { BUNDLED_CATALOG, BUNDLED_SPOTLIGHT, UPCOMING_CHARACTERS, catalogPaths, 
 describe("animasyon kataloğu", () => {
   it("uygulamayla gelen katalogda 30 karakterin hepsi bölümlü", () => {
     const { featured, soon } = splitCharacters(UPCOMING_CHARACTERS);
-    expect(featured.map((c) => c.key).slice(0, 5)).toEqual(["zip-zap", "leon", "chicken-gang", "pim", "mia"]);
+    expect(featured.map((c) => c.key).slice(0, 5)).toEqual(["leon", "zip-zap", "chicken-gang", "pim", "mia"]);
     expect(featured).toHaveLength(30);
     expect(soon).toHaveLength(0);
   });

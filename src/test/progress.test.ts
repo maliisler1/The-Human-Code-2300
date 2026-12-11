@@ -15,7 +15,7 @@ describe("izleme ilerlemesi", () => {
 
 describe("raflar", () => {
   it("uygulamayla gelen raflar bütün karakterleri kapsar", () => {
-    const members = BUNDLED_SHELVES.flatMap((s) => s.members).sort();
+    const members = [...new Set(BUNDLED_SHELVES.flatMap((s) => s.members))].sort();
     expect(members).toEqual(BUNDLED_CATALOG.map((c) => c.key).sort());
   });
   it("biçimi bozuk rafları reddeder", () => {

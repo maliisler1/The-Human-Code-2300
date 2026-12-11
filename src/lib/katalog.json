@@ -312,6 +312,7 @@
       "tr": "Yeni",
       "en": "New",
       "members": [
+        "bobolar",
         "leon",
         "zip-zap"
       ],
@@ -381,6 +382,7 @@
       "tr": "Mutfak kahramanları",
       "en": "Kitchen heroes",
       "members": [
+        "bobolar",
         "lemi",
         "pizzo",
         "pop",
@@ -475,6 +477,33 @@
     }
   ],
   "characters": [
+    {
+      "key": "bobolar",
+      "name": "Bobolar",
+      "tr": "Dört minik jöle yaratık. Kendi dillerinde konuşurlar, herkes anlar.",
+      "en": "Four tiny jelly creatures. They speak their own language, and everyone understands.",
+      "episodes": 20,
+      "loc": {
+        "de": "Vier winzige Gelee-Wesen. Sie sprechen ihre eigene Sprache, und jeder versteht sie.",
+        "fr": "Quatre minuscules créatures en gelée. Elles parlent leur propre langue, et tout le monde les comprend.",
+        "es": "Cuatro criaturitas de gelatina. Hablan su propio idioma y todos las entienden.",
+        "pt": "Quatro criaturinhas de gelatina. Falam a sua própria língua e todos entendem.",
+        "it": "Quattro minuscole creature di gelatina. Parlano la loro lingua e tutti le capiscono.",
+        "ru": "Четыре крошечных желейных существа. Они говорят на своём языке, и все их понимают.",
+        "ar": "أربعة مخلوقات هلامية صغيرة. تتحدث بلغتها الخاصة ويفهمها الجميع.",
+        "hi": "चार नन्हे जेली जीव। वे अपनी ही भाषा बोलते हैं और सब समझ जाते हैं।",
+        "zh": "四个小小的果冻精灵。它们说着自己的语言，人人都能懂。",
+        "ja": "4匹の小さなゼリーの生きもの。自分たちの言葉で話すけれど、みんなに伝わります。",
+        "ko": "네 마리의 작은 젤리 친구들. 자기들만의 말로 이야기하지만 누구나 알아들어요.",
+        "id": "Empat makhluk jeli mungil. Mereka berbicara dengan bahasa sendiri, dan semua orang mengerti.",
+        "vi": "Bốn sinh vật thạch tí hon. Chúng nói ngôn ngữ riêng và ai cũng hiểu.",
+        "bn": "চারটি ছোট্ট জেলি প্রাণী। তারা নিজেদের ভাষায় কথা বলে, আর সবাই বুঝতে পারে।",
+        "ur": "چار ننھے جیلی جاندار۔ وہ اپنی ہی زبان بولتے ہیں اور سب سمجھ جاتے ہیں۔",
+        "mr": "चार चिमुकले जेली जीव. ते स्वतःच्याच भाषेत बोलतात आणि सगळ्यांना समजते.",
+        "te": "నాలుగు చిన్న జెల్లీ జీవులు. అవి తమ సొంత భాషలో మాట్లాడతాయి, అందరికీ అర్థమవుతుంది.",
+        "ta": "நான்கு குட்டி ஜெல்லி உயிரினங்கள். அவை தங்கள் சொந்த மொழியில் பேசுகின்றன, எல்லோருக்கும் புரியும்."
+      }
+    },
     {
       "key": "leon",
       "name": "Leon",

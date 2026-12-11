@@ -15,7 +15,7 @@ for(const n of names){let ok=false;
 for(let t=1;t<=3&&!ok;t++){const s=st();if(!/H3 Fast/.test(s.m)){window.__log.push('ABORT model '+n+' '+s.m);return false}
 const rm=document.querySelector('.toolbox-video-frame-remove');if(rm){rm.click();await sl(800)}
 window.__fi=null;const ub=document.querySelector('button.toolbox-video-frame-upload');if(!ub){window.__log.push('NOUB '+n);await sl(1500);continue}ub.click();await sl(600);if(!window.__fi){window.__log.push('NOFI '+n);continue}
-const bl=await (await fetch(R+'refs/'+M[n]+'.jpg')).blob();const dt=new DataTransfer();dt.items.add(new File([bl],M[n]+'.jpg',{type:'image/jpeg'}));window.__fi.files=dt.files;window.__fi.dispatchEvent(new Event('change',{bubbles:true}));
+const bl=await (await fetch(R+M[n]+'.jpg')).blob();const dt=new DataTransfer();dt.items.add(new File([bl],M[n]+'.jpg',{type:'image/jpeg'}));window.__fi.files=dt.files;window.__fi.dispatchEvent(new Event('change',{bubbles:true}));
 let att=false;for(let i=0;i<24;i++){await sl(500);if(document.querySelector('.toolbox-video-frame-remove')&&!hasAdd()){att=true;break}}
 if(!att){window.__log.push('NOATT '+n+' t'+t+' rm'+!!document.querySelector('.toolbox-video-frame-remove')+' add'+hasAdd()+' bl'+bl.size);continue}
 const ta=document.querySelector('textarea');Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value').set.call(ta,P[n]);ta.dispatchEvent(new Event('input',{bubbles:true}));await sl(900);

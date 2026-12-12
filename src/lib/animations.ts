@@ -9,7 +9,7 @@ import { billingQueue } from "./billing-queue";
  * Sonraki bölümler ya reklam izleyerek tek tek açılır ya da aylık "Animasyon Aboneliği"
  * ile hepsi açılır ve reklamlar kalkar.
  */
-export const FREE_CHARACTER_EPISODES = 10;
+export const FREE_CHARACTER_EPISODES = 5;
 /** Bölümleri dakikalar süren konuşmalı diziler için ücretsiz bölüm sayısı. */
 export const FREE_LONG_EPISODES = 2;
 export const LONG_CHARACTER_KEYS: readonly string[] = ["abram-hikayesi", "bulut-okulu", "pim"];

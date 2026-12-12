@@ -11671,5 +11671,13 @@
   {
     "hedef": "karakterler/raw-s1-12b",
     "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537431900524703744/7537431900524703744_fad537.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-d1",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537436509590843392/7537436509590843392_9a2b88.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-d2",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537436478944702464/7537436478944702464_37e768.mp4"
   }
 ]

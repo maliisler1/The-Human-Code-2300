@@ -15,9 +15,10 @@ const subscribed = { unlocked: [], owned: true };
 
 describe("animasyon bölümlerine erişim", () => {
   it("ilk 2 bölüm ücretsiz, 3. bölümden itibaren kilitli", () => {
-    expect(FREE_CHARACTER_EPISODES).toBe(10);
+    expect(FREE_CHARACTER_EPISODES).toBe(5);
     expect(hasCharacterAccess("bip", 1, none)).toBe(true);
-    expect(hasCharacterAccess("bip", 10, none)).toBe(true);
+    expect(hasCharacterAccess("bip", 5, none)).toBe(true);
+    expect(hasCharacterAccess("bip", 6, none)).toBe(false);
     expect(hasCharacterAccess("bip", 11, none)).toBe(false);
     expect(hasCharacterAccess("bip", 15, none)).toBe(false);
     // Konuşmalı uzun dizide (Abram) yalnızca ilk 2 bölüm ücretsiz.

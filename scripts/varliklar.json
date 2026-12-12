@@ -11799,5 +11799,77 @@
   {
     "hedef": "karakterler/raw-t1-12b",
     "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537444210401734656/7537444210401734656_3981b2.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-egb",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455074571841536/7537455074571841536_f150e9.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-caa",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455104309456896/7537455104309456896_788d42.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-cab",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455137009885184/7537455137009885184_2d87ce.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-pia",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455173396393984/7537455173396393984_65f9af.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-pib",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455210977357824/7537455210977357824_87b1ea.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-wwa",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455248732192768/7537455248732192768_31abea.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-wwb",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455286542254080/7537455286542254080_f9c336.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-dia",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455324281364480/7537455324281364480_29c6b5.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-dib",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455362000277504/7537455362000277504_639eab.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-moa",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455399853285376/7537455399853285376_df10cd.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-mob",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537455724937011200/7537455724937011200_7fe9ca.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-roa",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537456226567966720/7537456226567966720_db07a8.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-rob",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537456730139394048/7537456730139394048_4b15b9.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-fua",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537457233179369472/7537457233179369472_234332.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-fub",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537457380569497600/7537457380569497600_b3eb39.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-pra",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537457412969259008/7537457412969259008_ddcb91.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-prb",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537457445454143488/7537457445454143488_1a0384.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-pl-hoa",
+    "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537457484646957056/7537457484646957056_c8d5b0.mp4"
   }
 ]

@@ -5,6 +5,7 @@ import { Sparkles, Orbit, Play, Film, CalendarDays } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { episodeListQuery, episodeTitle, seriesListQuery, seriesTextOf, type SeriesRow } from "@/lib/catalog";
 import { useCharacters, useNextMonth, useSpotlight, type UpcomingCharacter } from "@/lib/characters";
+import { DailyReward } from "@/components/DailyReward";
 import { FeaturedCharacters } from "@/components/FeaturedCharacters";
 import { FEATURED_SLUG, SOLO_SLUG } from "@/lib/data";
 import { BUNDLED_POSTERS } from "@/lib/posters";
@@ -140,6 +141,8 @@ function Index() {
         spots={spotList.map((sp) => ({ key: sp.slug, title: sp.title, sub: seriesTextOf(sp, lang).tagline ?? "", poster: BUNDLED_POSTERS[sp.slug] ?? trailerUrl(`${sp.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: sp.slug } }) }))}
         lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
         afterHero={<>
+          {/* Günlük giriş ödülü: her gün yıldız, yıldızla kilitli bölüm. */}
+          <DailyReward />
           {/* Oyunlar: kayan vitrinin hemen altında. */}
           <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
             <span>

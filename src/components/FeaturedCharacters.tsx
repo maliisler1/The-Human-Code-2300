@@ -1,8 +1,10 @@
-import { Lock, Play, Search, Tv, X, Zap } from "lucide-react";
+import { Lock, Play, Search, Star, Tv, X, Zap } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { toast } from "sonner";
 import { AnimationSubscribeButton, useAnimationAccess, useSubscriptionOffer } from "@/components/AnimationSubscribe";
+import { useRewards } from "@/components/DailyReward";
 import { ads } from "@/lib/ads";
+import { UNLOCK_COST, spendForUnlock, unlocksLeft } from "@/lib/rewards";
 import { FREE_CHARACTER_EPISODES, characterEpisodeId, getAnimationAccess, hasCharacterAccess, setAnimationAccess, type AnimationAccess } from "@/lib/animations";
 import { characterEpisode, useCharacters, useShelves, type UpcomingCharacter } from "@/lib/characters";
 import { countWatch } from "@/lib/watchCount";
@@ -44,6 +46,7 @@ export function FeaturedCharacters({
   const { featured: FEATURED_CHARACTERS, soon: SOON_CHARACTERS } = useCharacters();
   const access = useAnimationAccess();
   const offer = useSubscriptionOffer();
+  const rewards = useRewards();
   const [locked, setLocked] = useState<{ ch: UpcomingCharacter; n: number } | null>(null);
   const [busy, setBusy] = useState(false);
   const [open, setOpen] = useState<UpcomingCharacter | null>(null);
@@ -110,6 +113,22 @@ export function FeaturedCharacters({
         ? s("Şu an reklam yok. {n}. bölüm sana hediye!", "No ad right now. Episode {n} is on us!", { n: locked.n })
         : s("{n}. bölüm açıldı!", "Episode {n} unlocked!", { n: locked.n }),
     );
+    openAfter({ ...access, unlocked: [...access.unlocked, characterEpisodeId(locked.ch.key, locked.n)] });
+  };
+
+  // Günlük ödül yıldızlarıyla bölüm açma: haftada sınırlı sayıda.
+  const unlockWithStars = () => {
+    if (!locked || busy) return;
+    const result = spendForUnlock();
+    if (result === "limit") {
+      toast.info(s("Bu haftaki yıldızla açma hakkın doldu. Pazartesi yenilenir.", "You used this week's star unlocks. They reset on Monday."));
+      return;
+    }
+    if (result === "stars") {
+      toast.info(s("Yeterli yıldızın yok. Her gün girerek yıldız kazan.", "Not enough stars yet. Come back daily to earn more."));
+      return;
+    }
+    toast.success(s("{n}. bölüm açıldı!", "Episode {n} unlocked!", { n: locked.n }));
     openAfter({ ...access, unlocked: [...access.unlocked, characterEpisodeId(locked.ch.key, locked.n)] });
   };
 
@@ -347,6 +366,17 @@ export function FeaturedCharacters({
                 <Tv className="h-4 w-4" /> {busy ? "…" : s("Reklam izle, bu bölümü aç", "Watch an ad to unlock this episode")}
               </button>
             )}
+            <button
+              onClick={unlockWithStars}
+              disabled={busy}
+              data-testid="unlock-stars"
+              className={`mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-gold/50 py-3 text-sm font-semibold text-gold disabled:opacity-60 ${rewards.stars >= UNLOCK_COST && unlocksLeft(rewards) > 0 ? "" : "opacity-60"}`}
+            >
+              <Star className="h-4 w-4 fill-gold" /> {s("{n} yıldızla aç", "Unlock with {n} stars", { n: UNLOCK_COST })}
+            </button>
+            <p className="mt-1.5 text-center text-[11px] text-muted-foreground">
+              {s("Yıldızın: {n}", "Your stars: {n}", { n: rewards.stars })} · {s("Bu hafta kalan: {n}", "Left this week: {n}", { n: unlocksLeft(rewards) })}
+            </p>
             <AnimationSubscribeButton tr={tr} offer={offer} onSubscribed={() => openAfter({ ...getAnimationAccess(), owned: true })} />
           </div>
         </div>

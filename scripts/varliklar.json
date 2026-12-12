@@ -12779,5 +12779,53 @@
   {
     "hedef": "karakterler/raw-t10-12b",
     "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7537485695261794304/7537485695261794304_7bd0bf.mp4"
+  },
+  {
+    "hedef": "karakterler/raw-gdino",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537578909354815488/e5ee97f0-a2ff-095e-faba-6606463b2d51_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gcomet",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537578997222924288/81a554da-9509-5b50-a27f-9c74a4606ef5_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gegypt",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579013241892864/aa284d07-c3ec-2cd8-bec6-ca80dad38481_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gpirate",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579030487949312/5fc7a20e-54c2-f90d-62e5-17a4699efc77_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gwest",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579045628338176/f49361ab-adb3-1251-49a3-a0298a6e1ce4_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gcastle",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579061775822848/b6964369-6afd-7f3b-81ee-bd3eaf7be970_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gcity",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579077998067712/15054d01-2e80-7dfe-8dc1-a232e717f764_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-grover",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579135083868160/24e09028-7380-a333-49b7-d87d9c899102_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-garrow",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579150651486208/7e949ce9-0266-bebf-3838-7a852b2bbf15_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gorb",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579166841815040/8ad26fbb-d1d2-df3a-8523-7d37b9233cdb_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gship",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579182968598528/f0282bca-703b-d29d-f387-0019d52391e8_0.png"
+  },
+  {
+    "hedef": "karakterler/raw-gcandy",
+    "ham": "https://skillsrc.octask.ai/gpt-image-2/7537579199442903040/32fd24e0-1a31-dcdc-fabb-2cc1271dc0d8_0.png"
   }
 ]

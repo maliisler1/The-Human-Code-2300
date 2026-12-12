@@ -312,6 +312,7 @@
       "tr": "Yeni",
       "en": "New",
       "members": [
+        "they-are-strange",
         "kacaklar",
         "bobolar",
         "leon",
@@ -343,6 +344,7 @@
       "tr": "Ev halleri",
       "en": "Home life",
       "members": [
+        "they-are-strange",
         "kacaklar",
         "chicken-gang",
         "pim",
@@ -479,6 +481,3615 @@
     }
   ],
   "characters": [
+    {
+      "key": "they-are-strange",
+      "name": "They Are Strange",
+      "tr": "Çok tuhaf bir aile koltukta gizemli bir kumanda bulur. Bir basış: dinozorlar, korsanlar, Ay, robotlar! Her bölüm 'devamı gelecek' diye biter.",
+      "en": "A very strange family finds a mysterious remote in the couch. One press: dinosaurs, pirates, the Moon, robots! Every episode ends with 'to be continued'.",
+      "episodes": 10,
+      "loc": {
+        "de": "Eine sehr seltsame Familie findet im Sofa eine geheimnisvolle Fernbedienung. Ein Druck: Dinosaurier, Piraten, der Mond, Roboter! Jede Folge endet mit „Fortsetzung folgt“.",
+        "fr": "Une famille très étrange trouve une télécommande mystérieuse dans le canapé. Un clic : dinosaures, pirates, la Lune, robots ! Chaque épisode finit par « à suivre ».",
+        "es": "Una familia muy extraña encuentra un control remoto misterioso en el sofá. Un clic: ¡dinosaurios, piratas, la Luna, robots! Cada episodio termina con «continuará».",
+        "pt": "Uma família muito estranha encontra um controle misterioso no sofá. Um clique: dinossauros, piratas, a Lua, robôs! Cada episódio termina com «continua».",
+        "it": "Una famiglia molto strana trova un telecomando misterioso nel divano. Un clic: dinosauri, pirati, la Luna, robot! Ogni episodio finisce con «continua».",
+        "ru": "Очень странная семья находит в диване загадочный пульт. Одно нажатие — динозавры, пираты, Луна, роботы! Каждая серия кончается словами «продолжение следует».",
+        "ar": "عائلة غريبة جدًا تجد جهاز تحكم غامضًا داخل الأريكة. ضغطة واحدة: ديناصورات، قراصنة، القمر، روبوتات! كل حلقة تنتهي بعبارة «يتبع».",
+        "hi": "एक बहुत अजीब परिवार को सोफ़े में एक रहस्यमय रिमोट मिलता है। एक बार दबाओ: डायनासोर, समुद्री डाकू, चाँद, रोबोट! हर एपिसोड 'आगे जारी' पर ख़त्म होता है।",
+        "zh": "一个非常奇怪的家庭在沙发里发现了神秘的遥控器。按一下：恐龙、海盗、月球、机器人！每一集都以“未完待续”结束。",
+        "ja": "とても変わった家族がソファーの中で不思議なリモコンを見つける。ひと押しで恐竜、海賊、月、ロボットの世界へ！毎回「つづく」で終わる。",
+        "ko": "아주 이상한 가족이 소파에서 신비한 리모컨을 발견한다. 한 번 누르면 공룡, 해적, 달, 로봇! 모든 편이 '다음 편에 계속'으로 끝난다.",
+        "id": "Sebuah keluarga yang sangat aneh menemukan remote misterius di dalam sofa. Sekali tekan: dinosaurus, bajak laut, Bulan, robot! Setiap episode berakhir dengan 'bersambung'.",
+        "vi": "Một gia đình rất kỳ lạ tìm thấy chiếc điều khiển bí ẩn trong ghế sofa. Bấm một cái: khủng long, cướp biển, Mặt Trăng, robot! Tập nào cũng kết thúc bằng 'còn tiếp'.",
+        "bn": "এক অদ্ভুত পরিবার সোফার ভেতরে একটি রহস্যময় রিমোট খুঁজে পায়। এক চাপে: ডাইনোসর, জলদস্যু, চাঁদ, রোবট! প্রতিটি পর্ব শেষ হয় 'চলবে' দিয়ে।",
+        "ur": "ایک بہت عجیب خاندان کو صوفے میں ایک پراسرار ریموٹ ملتا ہے۔ ایک بار دباؤ: ڈائنوسار، قزاق، چاند، روبوٹ! ہر قسط 'جاری ہے' پر ختم ہوتی ہے۔",
+        "mr": "एका फार विचित्र कुटुंबाला सोफ्यात एक रहस्यमय रिमोट सापडतो. एकदा दाबा: डायनासोर, चाचे, चंद्र, रोबोट! प्रत्येक भाग 'पुढे चालू' वर संपतो.",
+        "te": "ఒక చాలా వింత కుటుంబానికి సోఫాలో ఒక రహస్య రిమోట్ దొరుకుతుంది. ఒక్కసారి నొక్కితే: డైనోసార్లు, దొంగలు, చంద్రుడు, రోబోలు! ప్రతి ఎపిసోడ్ 'ఇంకా ఉంది' అంటూ ముగుస్తుంది.",
+        "ta": "மிகவும் விசித்திரமான ஒரு குடும்பம் சோபாவில் ஒரு மர்ம ரிமோட்டைக் கண்டெடுக்கிறது. ஒரு அழுத்தம்: டைனோசர்கள், கடற்கொள்ளையர்கள், நிலா, ரோபோக்கள்! ஒவ்வொரு எபிசோடும் 'தொடரும்' என்று முடிகிறது."
+      },
+      "subs": {
+        "1": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              10.55,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              51.57,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Look what I found inside the couch!",
+              "Wilbur, that is not our remote.",
+              "Dad, do not press the red button.",
+              "Press it! Press it! Press it!",
+              "What could possibly go wrong?",
+              "Wilbur, this is not our living room.",
+              "Dinosaurs! Real dinosaurs! So cool!",
+              "Great. No wifi for sixty million years.",
+              "(Baby) I warned them. Nobody listens to the baby.",
+              "Nobody move. He only wants the cat.",
+              "Wilbur, press the button. Now!",
+              "Uh oh. Does anyone here speak pharaoh?",
+              "To be continued…"
+            ],
+            "tr": [
+              "Bakın koltuğun içinde ne buldum!",
+              "Wilbur, o bizim kumandamız değil.",
+              "Baba, kırmızı düğmeye basma.",
+              "Bas! Bas! Bas!",
+              "Ne ters gidebilir ki?",
+              "Wilbur, burası bizim salon değil.",
+              "Dinozorlar! Gerçek dinozorlar! Süper!",
+              "Harika. Altmış milyon yıl wifi yok.",
+              "(Bebek) Uyarmıştım. Bebeği kimse dinlemiyor.",
+              "Kimse kıpırdamasın. Sadece kediyi istiyor.",
+              "Wilbur, düğmeye bas. Hemen!",
+              "Eyvah. Firavunca bilen var mı?",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Schaut mal, was ich im Sofa gefunden habe!",
+              "Wilbur, das ist nicht unsere Fernbedienung.",
+              "Papa, drück nicht den roten Knopf.",
+              "Drück! Drück! Drück!",
+              "Was soll schon schiefgehen?",
+              "Wilbur, das ist nicht unser Wohnzimmer.",
+              "Dinosaurier! Echte Dinosaurier! Wie cool!",
+              "Toll. Sechzig Millionen Jahre kein WLAN.",
+              "(Baby) Ich habe sie gewarnt. Niemand hört auf das Baby.",
+              "Keiner bewegt sich. Er will nur die Katze.",
+              "Wilbur, drück den Knopf. Jetzt!",
+              "Oh oh. Spricht hier jemand Pharaonisch?",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Regardez ce que j'ai trouvé dans le canapé !",
+              "Wilbur, ce n'est pas notre télécommande.",
+              "Papa, n'appuie pas sur le bouton rouge.",
+              "Appuie ! Appuie ! Appuie !",
+              "Qu'est-ce qui pourrait mal tourner ?",
+              "Wilbur, ce n'est pas notre salon.",
+              "Des dinosaures ! Des vrais ! Trop cool !",
+              "Génial. Pas de wifi pendant soixante millions d'années.",
+              "(Bébé) Je les avais prévenus. Personne n'écoute le bébé.",
+              "Que personne ne bouge. Il veut juste le chat.",
+              "Wilbur, appuie sur le bouton. Maintenant !",
+              "Oh oh. Quelqu'un parle pharaon ici ?",
+              "À suivre…"
+            ],
+            "es": [
+              "¡Miren lo que encontré dentro del sofá!",
+              "Wilbur, ese no es nuestro control remoto.",
+              "Papá, no aprietes el botón rojo.",
+              "¡Apriétalo! ¡Apriétalo! ¡Apriétalo!",
+              "¿Qué podría salir mal?",
+              "Wilbur, esta no es nuestra sala.",
+              "¡Dinosaurios! ¡Dinosaurios de verdad! ¡Qué genial!",
+              "Genial. Sin wifi durante sesenta millones de años.",
+              "(Bebé) Se lo advertí. Nadie escucha al bebé.",
+              "Que nadie se mueva. Solo quiere al gato.",
+              "Wilbur, aprieta el botón. ¡Ya!",
+              "Ay, no. ¿Alguien aquí habla faraón?",
+              "Continuará…"
+            ],
+            "pt": [
+              "Olhem o que eu achei dentro do sofá!",
+              "Wilbur, esse não é o nosso controle remoto.",
+              "Pai, não aperte o botão vermelho.",
+              "Aperta! Aperta! Aperta!",
+              "O que poderia dar errado?",
+              "Wilbur, esta não é a nossa sala.",
+              "Dinossauros! Dinossauros de verdade! Que legal!",
+              "Ótimo. Sem wifi por sessenta milhões de anos.",
+              "(Bebê) Eu avisei. Ninguém escuta o bebê.",
+              "Ninguém se mexe. Ele só quer o gato.",
+              "Wilbur, aperte o botão. Agora!",
+              "Xi. Alguém aqui fala faraonês?",
+              "Continua…"
+            ],
+            "it": [
+              "Guardate cosa ho trovato dentro il divano!",
+              "Wilbur, quello non è il nostro telecomando.",
+              "Papà, non premere il pulsante rosso.",
+              "Premilo! Premilo! Premilo!",
+              "Cosa potrebbe mai andare storto?",
+              "Wilbur, questo non è il nostro salotto.",
+              "Dinosauri! Dinosauri veri! Che forza!",
+              "Fantastico. Niente wifi per sessanta milioni di anni.",
+              "(Bebè) Li avevo avvertiti. Nessuno ascolta il bebè.",
+              "Nessuno si muova. Vuole solo il gatto.",
+              "Wilbur, premi il pulsante. Subito!",
+              "Oh oh. Qualcuno qui parla faraonese?",
+              "Continua…"
+            ],
+            "ru": [
+              "Смотрите, что я нашёл в диване!",
+              "Уилбур, это не наш пульт.",
+              "Папа, не нажимай красную кнопку.",
+              "Жми! Жми! Жми!",
+              "Что может пойти не так?",
+              "Уилбур, это не наша гостиная.",
+              "Динозавры! Настоящие динозавры! Круто!",
+              "Отлично. Шестьдесят миллионов лет без вайфая.",
+              "(Малыш) Я их предупреждал. Малыша никто не слушает.",
+              "Никому не двигаться. Ему нужна только кошка.",
+              "Уилбур, жми на кнопку. Сейчас же!",
+              "Ой-ой. Кто-нибудь говорит по-фараонски?",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "انظروا ماذا وجدت داخل الأريكة!",
+              "ويلبر، هذا ليس جهاز التحكم الخاص بنا.",
+              "أبي، لا تضغط الزر الأحمر.",
+              "اضغطه! اضغطه! اضغطه!",
+              "ما الذي قد يحدث؟",
+              "ويلبر، هذه ليست غرفة جلوسنا.",
+              "ديناصورات! ديناصورات حقيقية! رائع!",
+              "عظيم. لا واي فاي لستين مليون سنة.",
+              "(الرضيع) لقد حذرتهم. لا أحد يستمع للرضيع.",
+              "لا يتحرك أحد. إنه يريد القطة فقط.",
+              "ويلبر، اضغط الزر. الآن!",
+              "يا ويلي. هل يتكلم أحد هنا لغة الفراعنة؟",
+              "يتبع…"
+            ],
+            "hi": [
+              "देखो, मुझे सोफ़े के अंदर क्या मिला!",
+              "विल्बर, यह हमारा रिमोट नहीं है।",
+              "पापा, लाल बटन मत दबाइए।",
+              "दबाओ! दबाओ! दबाओ!",
+              "आख़िर क्या गड़बड़ हो सकती है?",
+              "विल्बर, यह हमारा बैठक कमरा नहीं है।",
+              "डायनासोर! असली डायनासोर! कितना मज़ेदार!",
+              "बढ़िया। छह करोड़ साल तक वाईफ़ाई नहीं।",
+              "(बच्चा) मैंने चेताया था। बच्चे की कोई नहीं सुनता।",
+              "कोई मत हिलो। उसे बस बिल्ली चाहिए।",
+              "विल्बर, बटन दबाओ। अभी!",
+              "अरे बाप रे। यहाँ किसी को फ़िरौन की भाषा आती है?",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "看我在沙发里找到了什么！",
+              "威尔伯，那不是我们的遥控器。",
+              "爸爸，别按红色按钮。",
+              "按！按！按！",
+              "能出什么问题呢？",
+              "威尔伯，这不是我们的客厅。",
+              "恐龙！真的恐龙！太酷了！",
+              "真棒。六千万年没有无线网。",
+              "（宝宝）我警告过他们。没人听宝宝的。",
+              "谁都别动。它只想要那只猫。",
+              "威尔伯，按按钮。马上！",
+              "糟了。这里有人会说法老语吗？",
+              "未完待续…"
+            ],
+            "ja": [
+              "見て、ソファーの中でこれを見つけたぞ！",
+              "ウィルバー、それはうちのリモコンじゃないわ。",
+              "パパ、赤いボタンは押さないで。",
+              "押して！押して！押して！",
+              "何も起こるわけないさ。",
+              "ウィルバー、ここはうちのリビングじゃないわ。",
+              "恐竜だ！本物の恐竜！すごい！",
+              "最高。六千万年間Wi-Fiなしね。",
+              "（赤ちゃん）だから言ったのに。誰も赤ちゃんの話を聞かない。",
+              "誰も動くな。あいつは猫が欲しいだけだ。",
+              "ウィルバー、ボタンを押して。今すぐ！",
+              "まずい。ファラオ語を話せる人いる？",
+              "つづく…"
+            ],
+            "ko": [
+              "소파 안에서 뭘 찾았는지 봐!",
+              "윌버, 그건 우리 리모컨이 아니에요.",
+              "아빠, 빨간 버튼 누르지 마세요.",
+              "눌러요! 눌러요! 눌러요!",
+              "뭐가 잘못되겠어?",
+              "윌버, 여긴 우리 거실이 아니에요.",
+              "공룡이다! 진짜 공룡! 완전 멋져!",
+              "좋네요. 육천만 년 동안 와이파이 없음.",
+              "(아기) 내가 경고했잖아. 아무도 아기 말은 안 들어.",
+              "아무도 움직이지 마. 고양이만 원하는 거야.",
+              "윌버, 버튼 눌러요. 지금!",
+              "이런. 여기 파라오 말 할 줄 아는 사람?",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Lihat apa yang kutemukan di dalam sofa!",
+              "Wilbur, itu bukan remote kita.",
+              "Ayah, jangan tekan tombol merah.",
+              "Tekan! Tekan! Tekan!",
+              "Memangnya apa yang bisa salah?",
+              "Wilbur, ini bukan ruang tamu kita.",
+              "Dinosaurus! Dinosaurus asli! Keren banget!",
+              "Bagus. Tidak ada wifi selama enam puluh juta tahun.",
+              "(Bayi) Sudah kuperingatkan. Tidak ada yang mendengarkan bayi.",
+              "Jangan ada yang bergerak. Dia cuma mau kucingnya.",
+              "Wilbur, tekan tombolnya. Sekarang!",
+              "Aduh. Ada yang bisa bahasa firaun?",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Nhìn xem bố tìm thấy gì trong ghế sofa này!",
+              "Wilbur, đó không phải điều khiển của nhà mình.",
+              "Bố ơi, đừng bấm nút đỏ.",
+              "Bấm đi! Bấm đi! Bấm đi!",
+              "Thì có thể xảy ra chuyện gì chứ?",
+              "Wilbur, đây không phải phòng khách nhà mình.",
+              "Khủng long! Khủng long thật! Tuyệt quá!",
+              "Hay thật. Sáu mươi triệu năm không có wifi.",
+              "(Em bé) Con đã cảnh báo rồi. Chẳng ai nghe em bé cả.",
+              "Không ai được nhúc nhích. Nó chỉ muốn con mèo thôi.",
+              "Wilbur, bấm nút đi. Ngay!",
+              "Ôi không. Có ai biết nói tiếng pharaoh không?",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "দেখো, সোফার ভেতরে কী পেয়েছি!",
+              "উইলবার, ওটা আমাদের রিমোট নয়।",
+              "বাবা, লাল বোতাম টিপো না।",
+              "টিপো! টিপো! টিপো!",
+              "কী আর এমন হতে পারে?",
+              "উইলবার, এটা আমাদের বসার ঘর নয়।",
+              "ডাইনোসর! সত্যিকারের ডাইনোসর! দারুণ!",
+              "চমৎকার। ছয় কোটি বছর ওয়াইফাই নেই।",
+              "(শিশু) আমি সাবধান করেছিলাম। শিশুর কথা কেউ শোনে না।",
+              "কেউ নড়বে না। ও শুধু বিড়ালটা চায়।",
+              "উইলবার, বোতাম টিপো। এখনই!",
+              "এই রে। এখানে কেউ ফারাওয়ের ভাষা জানো?",
+              "চলবে…"
+            ],
+            "ur": [
+              "دیکھو مجھے صوفے کے اندر کیا ملا!",
+              "ولبر، یہ ہمارا ریموٹ نہیں ہے۔",
+              "ابو، لال بٹن مت دبائیں۔",
+              "دباؤ! دباؤ! دباؤ!",
+              "آخر کیا غلط ہو سکتا ہے؟",
+              "ولبر، یہ ہمارا لاؤنج نہیں ہے۔",
+              "ڈائنوسار! اصلی ڈائنوسار! زبردست!",
+              "بہت خوب۔ چھ کروڑ سال تک وائی فائی نہیں۔",
+              "(بچہ) میں نے خبردار کیا تھا۔ بچے کی کوئی نہیں سنتا۔",
+              "کوئی نہ ہلے۔ اسے صرف بلی چاہیے۔",
+              "ولبر، بٹن دباؤ۔ ابھی!",
+              "اوہ ہو۔ یہاں کسی کو فرعون کی زبان آتی ہے؟",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "बघा, मला सोफ्याच्या आत काय सापडलं!",
+              "विल्बर, तो आपला रिमोट नाही.",
+              "बाबा, लाल बटण दाबू नका.",
+              "दाबा! दाबा! दाबा!",
+              "असं काय बिघडणार आहे?",
+              "विल्बर, ही आपली बैठकीची खोली नाही.",
+              "डायनासोर! खरे डायनासोर! भारीच!",
+              "छान. सहा कोटी वर्षं वायफाय नाही.",
+              "(बाळ) मी सावध केलं होतं. बाळाचं कोणी ऐकत नाही.",
+              "कोणी हलू नका. त्याला फक्त मांजर हवंय.",
+              "विल्बर, बटण दाब. आत्ता!",
+              "अरे बापरे. इथे कोणाला फॅरोची भाषा येते का?",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "చూడండి, సోఫా లోపల నాకు ఏం దొరికిందో!",
+              "విల్బర్, అది మన రిమోట్ కాదు.",
+              "నాన్నా, ఎర్ర బటన్ నొక్కకండి.",
+              "నొక్కు! నొక్కు! నొక్కు!",
+              "ఏం తప్పు జరుగుతుంది?",
+              "విల్బర్, ఇది మన హాలు కాదు.",
+              "డైనోసార్లు! నిజమైన డైనోసార్లు! సూపర్!",
+              "బాగుంది. ఆరు కోట్ల సంవత్సరాలు వైఫై లేదు.",
+              "(పాపాయి) నేను హెచ్చరించాను. పాపాయి మాట ఎవరూ వినరు.",
+              "ఎవరూ కదలకండి. దానికి పిల్లి మాత్రమే కావాలి.",
+              "విల్బర్, బటన్ నొక్కు. ఇప్పుడే!",
+              "అయ్యో. ఇక్కడ ఎవరికైనా ఫారో భాష వచ్చా?",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "பாருங்கள், சோபாவுக்குள் எனக்கு என்ன கிடைத்தது!",
+              "வில்பர், அது நம் ரிமோட் இல்லை.",
+              "அப்பா, சிவப்பு பொத்தானை அழுத்தாதீர்கள்.",
+              "அழுத்து! அழுத்து! அழுத்து!",
+              "என்ன தவறாகப் போகும்?",
+              "வில்பர், இது நம் வரவேற்பறை இல்லை.",
+              "டைனோசர்கள்! உண்மையான டைனோசர்கள்! சூப்பர்!",
+              "அருமை. ஆறு கோடி ஆண்டுகளுக்கு வைஃபை இல்லை.",
+              "(குழந்தை) நான் எச்சரித்தேன். குழந்தை சொல்வதை யாரும் கேட்பதில்லை.",
+              "யாரும் அசையாதீர்கள். அதற்கு பூனை மட்டும்தான் வேண்டும்.",
+              "வில்பர், பொத்தானை அழுத்து. இப்போதே!",
+              "ஐயோ. இங்கே யாருக்காவது பாரோ மொழி தெரியுமா?",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "2": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              6.03,
+              10.05
+            ],
+            [
+              11.45,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              47.04,
+              51.07
+            ],
+            [
+              53.07,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Hello, your majesty! Nice triangle houses!",
+              "Wilbur, those are pyramids. Stop talking.",
+              "Can I ride the big stone cat?",
+              "Four thousand years back. Still no wifi.",
+              "They built all this without the internet!",
+              "Wilbur, he wants our cat as a god.",
+              "Our cat already thinks she is one!",
+              "(Baby) In Egypt cats were gods. Ours just ignores me.",
+              "Deal! One cat for one pyramid!",
+              "Dad. We are not selling the cat.",
+              "Wilbur, press the button. Now!",
+              "Whoa! Is that a real dragon?",
+              "To be continued…"
+            ],
+            "tr": [
+              "Merhaba majesteleri! Üçgen evleriniz çok hoş!",
+              "Wilbur, onlar piramit. Konuşmayı kes.",
+              "Büyük taş kediye binebilir miyim?",
+              "Dört bin yıl geriye gittik. Hâlâ wifi yok.",
+              "Bütün bunları internetsiz yapmışlar!",
+              "Wilbur, kedimizi tanrı olarak istiyor.",
+              "Kedimiz zaten kendini öyle sanıyor!",
+              "(Bebek) Mısır'da kediler tanrıydı. Bizimki beni görmezden geliyor.",
+              "Anlaştık! Bir kediye bir piramit!",
+              "Baba. Kediyi satmıyoruz.",
+              "Wilbur, düğmeye bas. Hemen!",
+              "Vay! Bu gerçek bir ejderha mı?",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Hallo, Majestät! Hübsche Dreieckshäuser!",
+              "Wilbur, das sind Pyramiden. Sei still.",
+              "Darf ich auf der großen Steinkatze reiten?",
+              "Viertausend Jahre zurück. Immer noch kein WLAN.",
+              "Das alles haben sie ohne Internet gebaut!",
+              "Wilbur, er will unsere Katze als Göttin.",
+              "Unsere Katze hält sich längst für eine!",
+              "(Baby) In Ägypten waren Katzen Götter. Unsere ignoriert mich einfach.",
+              "Abgemacht! Eine Katze für eine Pyramide!",
+              "Papa. Wir verkaufen die Katze nicht.",
+              "Wilbur, drück den Knopf. Jetzt!",
+              "Wow! Ist das ein echter Drache?",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Bonjour, Majesté ! Jolies maisons en triangle !",
+              "Wilbur, ce sont des pyramides. Tais-toi.",
+              "Je peux monter sur le gros chat en pierre ?",
+              "Quatre mille ans en arrière. Toujours pas de wifi.",
+              "Ils ont construit tout ça sans Internet !",
+              "Wilbur, il veut notre chat comme dieu.",
+              "Notre chat se prend déjà pour un dieu !",
+              "(Bébé) En Égypte, les chats étaient des dieux. Le nôtre m'ignore.",
+              "Marché conclu ! Un chat contre une pyramide !",
+              "Papa. On ne vend pas le chat.",
+              "Wilbur, appuie sur le bouton. Maintenant !",
+              "Waouh ! C'est un vrai dragon ?",
+              "À suivre…"
+            ],
+            "es": [
+              "¡Hola, majestad! ¡Qué bonitas casas triangulares!",
+              "Wilbur, son pirámides. Deja de hablar.",
+              "¿Puedo montar el gran gato de piedra?",
+              "Cuatro mil años atrás. Y sigue sin haber wifi.",
+              "¡Construyeron todo esto sin internet!",
+              "Wilbur, quiere a nuestro gato como dios.",
+              "¡Nuestra gata ya se cree una diosa!",
+              "(Bebé) En Egipto los gatos eran dioses. El nuestro solo me ignora.",
+              "¡Trato hecho! ¡Un gato por una pirámide!",
+              "Papá. No vamos a vender al gato.",
+              "Wilbur, aprieta el botón. ¡Ya!",
+              "¡Guau! ¿Es un dragón de verdad?",
+              "Continuará…"
+            ],
+            "pt": [
+              "Olá, majestade! Que casas triangulares bonitas!",
+              "Wilbur, são pirâmides. Pare de falar.",
+              "Posso montar no gatão de pedra?",
+              "Quatro mil anos atrás. E ainda sem wifi.",
+              "Eles construíram tudo isso sem internet!",
+              "Wilbur, ele quer nosso gato como deus.",
+              "Nossa gata já acha que é uma deusa!",
+              "(Bebê) No Egito os gatos eram deuses. O nosso só me ignora.",
+              "Fechado! Um gato por uma pirâmide!",
+              "Pai. Não vamos vender o gato.",
+              "Wilbur, aperte o botão. Agora!",
+              "Uau! É um dragão de verdade?",
+              "Continua…"
+            ],
+            "it": [
+              "Salve, maestà! Belle case a triangolo!",
+              "Wilbur, sono piramidi. Smetti di parlare.",
+              "Posso cavalcare il gattone di pietra?",
+              "Quattromila anni indietro. E ancora niente wifi.",
+              "Hanno costruito tutto questo senza internet!",
+              "Wilbur, vuole il nostro gatto come dio.",
+              "La nostra gatta si crede già una dea!",
+              "(Bebè) In Egitto i gatti erano dei. Il nostro mi ignora e basta.",
+              "Affare fatto! Un gatto per una piramide!",
+              "Papà. Non vendiamo il gatto.",
+              "Wilbur, premi il pulsante. Subito!",
+              "Wow! È un drago vero?",
+              "Continua…"
+            ],
+            "ru": [
+              "Здравствуйте, ваше величество! Милые треугольные домики!",
+              "Уилбур, это пирамиды. Помолчи.",
+              "Можно покататься на большой каменной кошке?",
+              "Четыре тысячи лет назад. И всё ещё нет вайфая.",
+              "Они построили всё это без интернета!",
+              "Уилбур, он хочет нашу кошку в богини.",
+              "Наша кошка и так считает себя богиней!",
+              "(Малыш) В Египте кошки были богами. Наша меня просто игнорирует.",
+              "По рукам! Одна кошка за одну пирамиду!",
+              "Папа. Мы не продаём кошку.",
+              "Уилбур, жми на кнопку. Сейчас же!",
+              "Ого! Это настоящий дракон?",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "مرحبًا يا صاحب الجلالة! بيوت مثلثة جميلة!",
+              "ويلبر، هذه أهرامات. توقف عن الكلام.",
+              "هل أستطيع ركوب القطة الحجرية الكبيرة؟",
+              "عدنا أربعة آلاف سنة. وما زال لا يوجد واي فاي.",
+              "بنوا كل هذا بدون إنترنت!",
+              "ويلبر، إنه يريد قطتنا إلهة.",
+              "قطتنا تظن نفسها كذلك أصلًا!",
+              "(الرضيع) في مصر كانت القطط آلهة. قطتنا تتجاهلني فقط.",
+              "اتفقنا! قطة واحدة مقابل هرم واحد!",
+              "أبي. لن نبيع القطة.",
+              "ويلبر، اضغط الزر. الآن!",
+              "واو! هل هذا تنين حقيقي؟",
+              "يتبع…"
+            ],
+            "hi": [
+              "नमस्ते महाराज! तिकोने घर बहुत सुंदर हैं!",
+              "विल्बर, वे पिरामिड हैं। चुप हो जाओ।",
+              "क्या मैं बड़ी पत्थर की बिल्ली पर बैठ सकता हूँ?",
+              "चार हज़ार साल पीछे। फिर भी वाईफ़ाई नहीं।",
+              "इन्होंने यह सब बिना इंटरनेट के बनाया!",
+              "विल्बर, वह हमारी बिल्ली को देवी बनाना चाहता है।",
+              "हमारी बिल्ली तो पहले से ख़ुद को देवी समझती है!",
+              "(बच्चा) मिस्र में बिल्लियाँ देवता थीं। हमारी तो बस मुझे अनदेखा करती है।",
+              "सौदा पक्का! एक बिल्ली के बदले एक पिरामिड!",
+              "पापा। हम बिल्ली नहीं बेच रहे।",
+              "विल्बर, बटन दबाओ। अभी!",
+              "वाह! क्या यह असली ड्रैगन है?",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "陛下您好！三角形的房子真漂亮！",
+              "威尔伯，那是金字塔。别说了。",
+              "我能骑那只大石猫吗？",
+              "回到四千年前。还是没有无线网。",
+              "他们没有互联网就建成了这一切！",
+              "威尔伯，他想让我们的猫当神。",
+              "我们的猫早就觉得自己是神了！",
+              "（宝宝）在埃及猫是神。我们家的猫只会无视我。",
+              "成交！一只猫换一座金字塔！",
+              "爸爸。我们不卖猫。",
+              "威尔伯，按按钮。马上！",
+              "哇！那是真的龙吗？",
+              "未完待续…"
+            ],
+            "ja": [
+              "こんにちは、陛下！すてきな三角のおうちですね！",
+              "ウィルバー、あれはピラミッドよ。黙って。",
+              "あの大きな石のネコに乗っていい？",
+              "四千年前。それでもWi-Fiなし。",
+              "これ全部、ネットなしで作ったのか！",
+              "ウィルバー、うちの猫を神様にしたいそうよ。",
+              "うちの猫はもう自分を神様だと思ってるよ！",
+              "（赤ちゃん）エジプトでは猫は神様。うちの猫は僕を無視するだけ。",
+              "決まり！猫一匹とピラミッド一つを交換だ！",
+              "パパ。猫は売らないから。",
+              "ウィルバー、ボタンを押して。今すぐ！",
+              "わあ！本物のドラゴン？",
+              "つづく…"
+            ],
+            "ko": [
+              "안녕하세요, 폐하! 세모난 집이 멋지네요!",
+              "윌버, 저건 피라미드예요. 그만 말해요.",
+              "저 큰 돌 고양이 타도 돼요?",
+              "사천 년 전. 여전히 와이파이 없음.",
+              "이걸 다 인터넷 없이 지었다니!",
+              "윌버, 우리 고양이를 신으로 모시고 싶대요.",
+              "우리 고양이는 이미 자기가 신인 줄 알아요!",
+              "(아기) 이집트에서 고양이는 신이었어. 우리 고양이는 날 무시만 해.",
+              "좋아요! 고양이 한 마리에 피라미드 하나!",
+              "아빠. 고양이는 안 팔아요.",
+              "윌버, 버튼 눌러요. 지금!",
+              "우와! 진짜 용이에요?",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Halo, Yang Mulia! Rumah segitiganya bagus!",
+              "Wilbur, itu piramida. Berhenti bicara.",
+              "Boleh aku naik kucing batu besar itu?",
+              "Mundur empat ribu tahun. Masih tidak ada wifi.",
+              "Mereka membangun semua ini tanpa internet!",
+              "Wilbur, dia ingin kucing kita jadi dewa.",
+              "Kucing kita memang sudah merasa jadi dewa!",
+              "(Bayi) Di Mesir kucing adalah dewa. Kucing kita cuma cuek padaku.",
+              "Setuju! Satu kucing untuk satu piramida!",
+              "Ayah. Kita tidak menjual kucing.",
+              "Wilbur, tekan tombolnya. Sekarang!",
+              "Wah! Itu naga sungguhan?",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Kính chào bệ hạ! Mấy ngôi nhà tam giác đẹp quá!",
+              "Wilbur, đó là kim tự tháp. Đừng nói nữa.",
+              "Con cưỡi con mèo đá to kia được không?",
+              "Lùi về bốn nghìn năm. Vẫn không có wifi.",
+              "Họ xây tất cả những thứ này mà không có internet!",
+              "Wilbur, ông ấy muốn con mèo nhà mình làm thần.",
+              "Mèo nhà mình vốn đã tưởng nó là thần rồi!",
+              "(Em bé) Ở Ai Cập, mèo là thần. Mèo nhà mình thì chỉ lơ con.",
+              "Chốt! Một con mèo đổi một kim tự tháp!",
+              "Bố. Nhà mình không bán mèo.",
+              "Wilbur, bấm nút đi. Ngay!",
+              "Oa! Rồng thật à?",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "নমস্কার মহারাজ! তিনকোনা বাড়িগুলো খুব সুন্দর!",
+              "উইলবার, ওগুলো পিরামিড। চুপ করো।",
+              "আমি কি বড় পাথরের বিড়ালটায় চড়তে পারি?",
+              "চার হাজার বছর পিছনে। তবু ওয়াইফাই নেই।",
+              "ইন্টারনেট ছাড়াই ওরা এত কিছু বানিয়েছে!",
+              "উইলবার, উনি আমাদের বিড়ালকে দেবতা বানাতে চান।",
+              "আমাদের বিড়াল তো আগে থেকেই নিজেকে দেবী ভাবে!",
+              "(শিশু) মিশরে বিড়াল ছিল দেবতা। আমাদেরটা শুধু আমাকে পাত্তা দেয় না।",
+              "রাজি! একটা বিড়ালের বদলে একটা পিরামিড!",
+              "বাবা। আমরা বিড়াল বিক্রি করছি না।",
+              "উইলবার, বোতাম টিপো। এখনই!",
+              "বাহ! ওটা কি সত্যিকারের ড্রাগন?",
+              "চলবে…"
+            ],
+            "ur": [
+              "سلام عالی جاہ! تکونے گھر بہت پیارے ہیں!",
+              "ولبر، وہ اہرام ہیں۔ بولنا بند کرو۔",
+              "کیا میں پتھر کی بڑی بلی پر بیٹھ سکتا ہوں؟",
+              "چار ہزار سال پیچھے۔ پھر بھی وائی فائی نہیں۔",
+              "انہوں نے یہ سب انٹرنیٹ کے بغیر بنایا!",
+              "ولبر، وہ ہماری بلی کو دیوی بنانا چاہتا ہے۔",
+              "ہماری بلی تو پہلے ہی خود کو دیوی سمجھتی ہے!",
+              "(بچہ) مصر میں بلیاں دیوتا تھیں۔ ہماری تو بس مجھے نظر انداز کرتی ہے۔",
+              "سودا پکا! ایک بلی کے بدلے ایک اہرام!",
+              "ابو۔ ہم بلی نہیں بیچ رہے۔",
+              "ولبر، بٹن دباؤ۔ ابھی!",
+              "واہ! کیا یہ اصلی ڈریگن ہے؟",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "नमस्कार महाराज! त्रिकोणी घरं छान आहेत!",
+              "विल्बर, ते पिरॅमिड आहेत. बोलणं थांबव.",
+              "मी त्या मोठ्या दगडी मांजरावर बसू का?",
+              "चार हजार वर्षं मागे. तरीही वायफाय नाही.",
+              "यांनी हे सगळं इंटरनेटशिवाय बांधलं!",
+              "विल्बर, त्याला आपलं मांजर देव म्हणून हवंय.",
+              "आपलं मांजर आधीच स्वतःला देवी समजतं!",
+              "(बाळ) इजिप्तमध्ये मांजरं देव होती. आपलं तर फक्त माझ्याकडे दुर्लक्ष करतं.",
+              "ठरलं! एका मांजराच्या बदल्यात एक पिरॅमिड!",
+              "बाबा. आपण मांजर विकत नाही आहोत.",
+              "विल्बर, बटण दाब. आत्ता!",
+              "वा! तो खरा ड्रॅगन आहे का?",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "నమస్కారం మహారాజా! త్రిభుజం ఇళ్లు బాగున్నాయి!",
+              "విల్బర్, అవి పిరమిడ్లు. మాట్లాడటం ఆపు.",
+              "నేను ఆ పెద్ద రాతి పిల్లి మీద ఎక్కవచ్చా?",
+              "నాలుగు వేల సంవత్సరాలు వెనక్కి. ఇంకా వైఫై లేదు.",
+              "ఇదంతా ఇంటర్నెట్ లేకుండానే కట్టారు!",
+              "విల్బర్, ఆయనకు మన పిల్లి దేవతగా కావాలట.",
+              "మన పిల్లి ఇప్పటికే తానే దేవత అనుకుంటుంది!",
+              "(పాపాయి) ఈజిప్టులో పిల్లులు దేవతలు. మన పిల్లి నన్ను పట్టించుకోదు.",
+              "ఒప్పందం! ఒక పిల్లికి ఒక పిరమిడ్!",
+              "నాన్నా. మనం పిల్లిని అమ్మడం లేదు.",
+              "విల్బర్, బటన్ నొక్కు. ఇప్పుడే!",
+              "వావ్! అది నిజమైన డ్రాగనా?",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "வணக்கம் மன்னா! முக்கோண வீடுகள் அழகாக இருக்கின்றன!",
+              "வில்பர், அவை பிரமிடுகள். பேசுவதை நிறுத்து.",
+              "அந்தப் பெரிய கல் பூனை மேல் ஏறலாமா?",
+              "நான்காயிரம் ஆண்டுகள் பின்னால். இன்னும் வைஃபை இல்லை.",
+              "இதையெல்லாம் இணையம் இல்லாமலே கட்டியிருக்கிறார்கள்!",
+              "வில்பர், அவருக்கு நம் பூனை கடவுளாக வேண்டுமாம்.",
+              "நம் பூனை ஏற்கனவே தன்னைக் கடவுள் என்று நினைக்கிறது!",
+              "(குழந்தை) எகிப்தில் பூனைகள் கடவுள்கள். நம் பூனை என்னைக் கண்டுகொள்வதே இல்லை.",
+              "சரி! ஒரு பூனைக்கு ஒரு பிரமிடு!",
+              "அப்பா. நாம் பூனையை விற்கவில்லை.",
+              "வில்பர், பொத்தானை அழுத்து. இப்போதே!",
+              "வாவ்! அது உண்மையான டிராகனா?",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "3": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              11.15,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              21.11,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              32.26,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.61,
+              45.94
+            ],
+            [
+              46.74,
+              51.07
+            ],
+            [
+              51.57,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Good dragon. Nice dragon. Please do not eat us.",
+              "Can we keep him? Please, please, please!",
+              "We already have a cat, dear.",
+              "Your majesty! I am Wilbur, from the future!",
+              "Dad, they think you are a wizard.",
+              "A wizard? I love this place!",
+              "Wilbur, wizards get thrown in the dungeon.",
+              "(Baby) The Middle Ages. No vaccines, no diapers. Bold choice, Dad.",
+              "Look! The dragon is toasting marshmallows!",
+              "Okay. That is actually kind of cool.",
+              "The knights are coming. Wilbur, the button!",
+              "Hello, captain! Is this the ship to Hawaii?",
+              "To be continued…"
+            ],
+            "tr": [
+              "Uslu ejderha. Tatlı ejderha. Lütfen bizi yeme.",
+              "Onu alabilir miyiz? Lütfen, lütfen, lütfen!",
+              "Zaten bir kedimiz var canım.",
+              "Majesteleri! Ben Wilbur, gelecekten geldim!",
+              "Baba, seni büyücü sanıyorlar.",
+              "Büyücü mü? Burayı sevdim!",
+              "Wilbur, büyücüleri zindana atıyorlar.",
+              "(Bebek) Orta Çağ. Aşı yok, bez yok. Cesur seçim baba.",
+              "Bakın! Ejderha marşmelov kızartıyor!",
+              "Tamam. Bu aslında biraz havalı.",
+              "Şövalyeler geliyor. Wilbur, düğme!",
+              "Merhaba kaptan! Bu Hawaii gemisi mi?",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Braver Drache. Lieber Drache. Bitte friss uns nicht.",
+              "Dürfen wir ihn behalten? Bitte, bitte, bitte!",
+              "Wir haben schon eine Katze, Schatz.",
+              "Majestät! Ich bin Wilbur, aus der Zukunft!",
+              "Papa, sie halten dich für einen Zauberer.",
+              "Ein Zauberer? Ich liebe diesen Ort!",
+              "Wilbur, Zauberer landen im Kerker.",
+              "(Baby) Das Mittelalter. Keine Impfungen, keine Windeln. Mutige Wahl, Papa.",
+              "Schaut! Der Drache röstet Marshmallows!",
+              "Okay. Das ist eigentlich ziemlich cool.",
+              "Die Ritter kommen. Wilbur, der Knopf!",
+              "Hallo, Kapitän! Ist das das Schiff nach Hawaii?",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Gentil dragon. Beau dragon. Ne nous mange pas, s'il te plaît.",
+              "On peut le garder ? S'il te plaît, s'il te plaît !",
+              "On a déjà un chat, mon chéri.",
+              "Majesté ! Je suis Wilbur, je viens du futur !",
+              "Papa, ils te prennent pour un sorcier.",
+              "Un sorcier ? J'adore cet endroit !",
+              "Wilbur, les sorciers finissent au cachot.",
+              "(Bébé) Le Moyen Âge. Pas de vaccins, pas de couches. Choix audacieux, papa.",
+              "Regardez ! Le dragon grille des guimauves !",
+              "D'accord. C'est plutôt cool, en fait.",
+              "Les chevaliers arrivent. Wilbur, le bouton !",
+              "Bonjour, capitaine ! C'est le bateau pour Hawaï ?",
+              "À suivre…"
+            ],
+            "es": [
+              "Dragón bueno. Dragón bonito. Por favor, no nos comas.",
+              "¿Nos lo podemos quedar? ¡Porfa, porfa, porfa!",
+              "Ya tenemos un gato, cariño.",
+              "¡Majestad! ¡Soy Wilbur, del futuro!",
+              "Papá, creen que eres un mago.",
+              "¿Un mago? ¡Me encanta este lugar!",
+              "Wilbur, a los magos los echan al calabozo.",
+              "(Bebé) La Edad Media. Sin vacunas, sin pañales. Qué valiente, papá.",
+              "¡Miren! ¡El dragón está tostando malvaviscos!",
+              "Bueno. La verdad, eso está bastante genial.",
+              "Vienen los caballeros. ¡Wilbur, el botón!",
+              "¡Hola, capitán! ¿Este es el barco a Hawái?",
+              "Continuará…"
+            ],
+            "pt": [
+              "Dragão bonzinho. Dragão lindo. Por favor, não coma a gente.",
+              "A gente pode ficar com ele? Por favor, por favor!",
+              "Nós já temos um gato, querido.",
+              "Majestade! Eu sou Wilbur, do futuro!",
+              "Pai, eles acham que você é um mago.",
+              "Um mago? Adorei este lugar!",
+              "Wilbur, magos são jogados na masmorra.",
+              "(Bebê) Idade Média. Sem vacinas, sem fraldas. Escolha ousada, pai.",
+              "Olhem! O dragão está tostando marshmallows!",
+              "Tá. Isso até que é legal.",
+              "Os cavaleiros estão vindo. Wilbur, o botão!",
+              "Olá, capitão! Este é o navio para o Havaí?",
+              "Continua…"
+            ],
+            "it": [
+              "Bravo drago. Bel drago. Per favore, non mangiarci.",
+              "Possiamo tenerlo? Ti prego, ti prego, ti prego!",
+              "Abbiamo già un gatto, caro.",
+              "Maestà! Sono Wilbur, vengo dal futuro!",
+              "Papà, pensano che tu sia un mago.",
+              "Un mago? Adoro questo posto!",
+              "Wilbur, i maghi finiscono nelle segrete.",
+              "(Bebè) Il Medioevo. Niente vaccini, niente pannolini. Scelta coraggiosa, papà.",
+              "Guardate! Il drago sta tostando i marshmallow!",
+              "Okay. In effetti è piuttosto forte.",
+              "Arrivano i cavalieri. Wilbur, il pulsante!",
+              "Salve, capitano! È questa la nave per le Hawaii?",
+              "Continua…"
+            ],
+            "ru": [
+              "Хороший дракон. Милый дракон. Пожалуйста, не ешь нас.",
+              "Можно его оставить? Ну пожалуйста, пожалуйста!",
+              "У нас уже есть кошка, дорогой.",
+              "Ваше величество! Я Уилбур, из будущего!",
+              "Папа, они думают, что ты волшебник.",
+              "Волшебник? Мне здесь нравится!",
+              "Уилбур, волшебников бросают в темницу.",
+              "(Малыш) Средневековье. Ни прививок, ни подгузников. Смелый выбор, папа.",
+              "Смотрите! Дракон жарит зефир!",
+              "Ладно. Это и правда довольно круто.",
+              "Рыцари идут. Уилбур, кнопка!",
+              "Здравствуйте, капитан! Это корабль на Гавайи?",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "تنين طيب. تنين لطيف. أرجوك لا تأكلنا.",
+              "هل نحتفظ به؟ أرجوك، أرجوك، أرجوك!",
+              "لدينا قطة بالفعل يا عزيزي.",
+              "يا صاحب الجلالة! أنا ويلبر، من المستقبل!",
+              "أبي، يظنون أنك ساحر.",
+              "ساحر؟ أحب هذا المكان!",
+              "ويلبر، السحرة يُرمون في الزنزانة.",
+              "(الرضيع) العصور الوسطى. لا لقاحات ولا حفاضات. اختيار جريء يا أبي.",
+              "انظروا! التنين يشوي حلوى المارشميلو!",
+              "حسنًا. هذا رائع في الحقيقة.",
+              "الفرسان قادمون. ويلبر، الزر!",
+              "مرحبًا أيها القبطان! هل هذه السفينة إلى هاواي؟",
+              "يتبع…"
+            ],
+            "hi": [
+              "अच्छा ड्रैगन। प्यारा ड्रैगन। कृपया हमें मत खाना।",
+              "क्या हम इसे रख लें? प्लीज़, प्लीज़, प्लीज़!",
+              "हमारे पास पहले से एक बिल्ली है, बेटा।",
+              "महाराज! मैं विल्बर हूँ, भविष्य से आया हूँ!",
+              "पापा, ये आपको जादूगर समझ रहे हैं।",
+              "जादूगर? मुझे यह जगह पसंद है!",
+              "विल्बर, जादूगरों को कालकोठरी में डाल देते हैं।",
+              "(बच्चा) मध्य युग। न टीके, न डायपर। बहादुर फ़ैसला, पापा।",
+              "देखो! ड्रैगन मार्शमैलो सेंक रहा है!",
+              "ठीक है। यह सच में थोड़ा कूल है।",
+              "शूरवीर आ रहे हैं। विल्बर, बटन!",
+              "नमस्ते कप्तान! क्या यह हवाई जाने वाला जहाज़ है?",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "乖龙。好龙。请不要吃我们。",
+              "我们能养它吗？求你了，求你了！",
+              "我们已经有一只猫了，亲爱的。",
+              "陛下！我是威尔伯，来自未来！",
+              "爸爸，他们以为你是巫师。",
+              "巫师？我爱这个地方！",
+              "威尔伯，巫师会被关进地牢。",
+              "（宝宝）中世纪。没有疫苗，没有尿布。爸爸真敢选。",
+              "看！龙在烤棉花糖！",
+              "好吧。这其实还挺酷的。",
+              "骑士来了。威尔伯，按钮！",
+              "船长您好！这是去夏威夷的船吗？",
+              "未完待续…"
+            ],
+            "ja": [
+              "いい子だ、ドラゴン。お願いだから食べないで。",
+              "飼ってもいい？お願い、お願い、お願い！",
+              "うちにはもう猫がいるでしょ。",
+              "陛下！私はウィルバー、未来から来ました！",
+              "パパ、魔法使いだと思われてるよ。",
+              "魔法使い？ここ気に入った！",
+              "ウィルバー、魔法使いは地下牢行きよ。",
+              "（赤ちゃん）中世。ワクチンなし、おむつなし。パパ、大胆だね。",
+              "見て！ドラゴンがマシュマロを焼いてる！",
+              "まあ。それはちょっとかっこいいかも。",
+              "騎士が来るわ。ウィルバー、ボタン！",
+              "こんにちは、船長！これはハワイ行きの船？",
+              "つづく…"
+            ],
+            "ko": [
+              "착한 용. 멋진 용. 제발 우릴 먹지 마.",
+              "우리가 키우면 안 돼요? 제발, 제발요!",
+              "우린 이미 고양이가 있잖니.",
+              "폐하! 저는 미래에서 온 윌버입니다!",
+              "아빠, 사람들이 아빠를 마법사로 알아요.",
+              "마법사? 여기 마음에 드는데!",
+              "윌버, 마법사는 지하 감옥에 갇혀요.",
+              "(아기) 중세 시대. 백신도 없고 기저귀도 없고. 대담한 선택이야, 아빠.",
+              "봐요! 용이 마시멜로를 굽고 있어요!",
+              "그래. 저건 사실 좀 멋지네.",
+              "기사들이 와요. 윌버, 버튼!",
+              "안녕하세요, 선장님! 이게 하와이 가는 배인가요?",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Naga baik. Naga manis. Tolong jangan makan kami.",
+              "Boleh kita pelihara? Boleh ya, boleh ya!",
+              "Kita sudah punya kucing, Sayang.",
+              "Yang Mulia! Saya Wilbur, dari masa depan!",
+              "Ayah, mereka kira Ayah penyihir.",
+              "Penyihir? Aku suka tempat ini!",
+              "Wilbur, penyihir dijebloskan ke penjara bawah tanah.",
+              "(Bayi) Abad Pertengahan. Tanpa vaksin, tanpa popok. Pilihan berani, Ayah.",
+              "Lihat! Naganya memanggang marshmallow!",
+              "Oke. Itu sebenarnya lumayan keren.",
+              "Para kesatria datang. Wilbur, tombolnya!",
+              "Halo, Kapten! Ini kapal ke Hawaii?",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Rồng ngoan. Rồng đẹp. Làm ơn đừng ăn chúng tôi.",
+              "Mình nuôi nó được không? Đi mà, đi mà!",
+              "Nhà mình có mèo rồi, con yêu.",
+              "Thưa bệ hạ! Tôi là Wilbur, đến từ tương lai!",
+              "Bố ơi, họ tưởng bố là phù thủy.",
+              "Phù thủy á? Bố thích chỗ này!",
+              "Wilbur, phù thủy bị ném vào ngục đấy.",
+              "(Em bé) Thời Trung Cổ. Không vắc-xin, không bỉm. Bố chọn liều thật.",
+              "Nhìn kìa! Rồng đang nướng kẹo dẻo!",
+              "Được rồi. Cái đó thật ra cũng khá ngầu.",
+              "Các kỵ sĩ đang tới. Wilbur, cái nút!",
+              "Chào thuyền trưởng! Đây là tàu đi Hawaii à?",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "ভালো ড্রাগন। লক্ষ্মী ড্রাগন। দয়া করে আমাদের খেয়ো না।",
+              "ওকে রেখে দিই? প্লিজ, প্লিজ, প্লিজ!",
+              "আমাদের তো একটা বিড়াল আছেই, সোনা।",
+              "মহারাজ! আমি উইলবার, ভবিষ্যৎ থেকে এসেছি!",
+              "বাবা, ওরা তোমাকে জাদুকর ভাবছে।",
+              "জাদুকর? জায়গাটা আমার পছন্দ হয়েছে!",
+              "উইলবার, জাদুকরদের কারাগারে ছুড়ে ফেলা হয়।",
+              "(শিশু) মধ্যযুগ। টিকা নেই, ডায়াপার নেই। সাহসী সিদ্ধান্ত, বাবা।",
+              "দেখো! ড্রাগন মার্শম্যালো সেঁকছে!",
+              "আচ্ছা। এটা আসলে বেশ দারুণ।",
+              "নাইটরা আসছে। উইলবার, বোতাম!",
+              "নমস্কার ক্যাপ্টেন! এটা কি হাওয়াই যাওয়ার জাহাজ?",
+              "চলবে…"
+            ],
+            "ur": [
+              "اچھا ڈریگن۔ پیارا ڈریگن۔ براہِ کرم ہمیں مت کھانا۔",
+              "کیا ہم اسے رکھ لیں؟ پلیز، پلیز، پلیز!",
+              "ہمارے پاس پہلے ہی ایک بلی ہے، بیٹا۔",
+              "عالی جاہ! میں ولبر ہوں، مستقبل سے آیا ہوں!",
+              "ابو، یہ آپ کو جادوگر سمجھ رہے ہیں۔",
+              "جادوگر؟ مجھے یہ جگہ پسند ہے!",
+              "ولبر، جادوگروں کو تہہ خانے میں ڈال دیتے ہیں۔",
+              "(بچہ) قرونِ وسطیٰ۔ نہ ویکسین، نہ ڈائپر۔ دلیرانہ انتخاب، ابو۔",
+              "دیکھو! ڈریگن مارش میلو سینک رہا ہے!",
+              "اچھا۔ یہ واقعی کچھ کمال ہے۔",
+              "نائٹ آ رہے ہیں۔ ولبر، بٹن!",
+              "سلام کپتان! کیا یہ ہوائی جانے والا جہاز ہے؟",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "शहाणा ड्रॅगन. गोड ड्रॅगन. कृपया आम्हाला खाऊ नकोस.",
+              "आपण त्याला ठेवू या का? प्लीज, प्लीज, प्लीज!",
+              "आपल्याकडे आधीच एक मांजर आहे, बाळा.",
+              "महाराज! मी विल्बर, भविष्यातून आलो आहे!",
+              "बाबा, त्यांना वाटतंय तुम्ही जादूगार आहात.",
+              "जादूगार? मला ही जागा आवडली!",
+              "विल्बर, जादूगारांना अंधारकोठडीत टाकतात.",
+              "(बाळ) मध्ययुग. लस नाही, डायपर नाही. धाडसी निवड, बाबा.",
+              "बघा! ड्रॅगन मार्शमेलो भाजतोय!",
+              "ठीक आहे. हे खरंच थोडं भारी आहे.",
+              "सरदार येत आहेत. विल्बर, बटण!",
+              "नमस्कार कॅप्टन! हे हवाईला जाणारं जहाज आहे का?",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "మంచి డ్రాగన్. ముద్దు డ్రాగన్. దయచేసి మమ్మల్ని తినకు.",
+              "దాన్ని మనం పెంచుకుందామా? ప్లీజ్, ప్లీజ్, ప్లీజ్!",
+              "మనకు ఇప్పటికే ఒక పిల్లి ఉంది, కన్నా.",
+              "మహారాజా! నేను విల్బర్, భవిష్యత్తు నుంచి వచ్చాను!",
+              "నాన్నా, వాళ్లు మిమ్మల్ని మాంత్రికుడు అనుకుంటున్నారు.",
+              "మాంత్రికుడా? ఈ చోటు నాకు నచ్చింది!",
+              "విల్బర్, మాంత్రికులను చెరసాలలో పడేస్తారు.",
+              "(పాపాయి) మధ్యయుగం. టీకాలు లేవు, డైపర్లు లేవు. ధైర్యమైన ఎంపిక, నాన్నా.",
+              "చూడండి! డ్రాగన్ మార్ష్‌మల్లోలు కాలుస్తోంది!",
+              "సరే. అది నిజంగా కొంచెం కూల్‌గా ఉంది.",
+              "యోధులు వస్తున్నారు. విల్బర్, బటన్!",
+              "నమస్కారం కెప్టెన్! ఇది హవాయికి వెళ్లే ఓడేనా?",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "நல்ல டிராகன். அழகான டிராகன். தயவுசெய்து எங்களைச் சாப்பிடாதே.",
+              "அதை வளர்க்கலாமா? ப்ளீஸ், ப்ளீஸ், ப்ளீஸ்!",
+              "நம்மிடம் ஏற்கனவே ஒரு பூனை இருக்கிறது, கண்ணா.",
+              "மன்னா! நான் வில்பர், எதிர்காலத்திலிருந்து வந்தவன்!",
+              "அப்பா, அவர்கள் உங்களை மந்திரவாதி என்று நினைக்கிறார்கள்.",
+              "மந்திரவாதியா? இந்த இடம் எனக்குப் பிடித்திருக்கிறது!",
+              "வில்பர், மந்திரவாதிகளை நிலவறையில் தள்ளுவார்கள்.",
+              "(குழந்தை) இடைக்காலம். தடுப்பூசி இல்லை, டயப்பர் இல்லை. துணிச்சலான தேர்வு, அப்பா.",
+              "பாருங்கள்! டிராகன் மார்ஷ்மெல்லோ சுடுகிறது!",
+              "சரி. அது உண்மையிலேயே கொஞ்சம் கூல்தான்.",
+              "வீரர்கள் வருகிறார்கள். வில்பர், பொத்தான்!",
+              "வணக்கம் கேப்டன்! இது ஹவாய் போகும் கப்பலா?",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "4": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.73,
+              10.05
+            ],
+            [
+              10.55,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              21.41,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              52.77,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Wilbur, this is not a cruise.",
+              "Real pirates! Do you have a treasure map?",
+              "Captain, we pay with this lovely couch cushion.",
+              "He wants us to walk the plank, Dad.",
+              "Oh look, free seafood!",
+              "Wilbur, we are the seafood.",
+              "He just wants a hug! Hi, octopus!",
+              "(Baby) Eight arms and still better parenting than Dad.",
+              "Great. Seasick and no signal. Best day ever.",
+              "Captain! Take the remote! No wait, not the remote!",
+              "Press it, Wilbur, before he takes it!",
+              "Howdy, sheriff. We come in peace.",
+              "To be continued…"
+            ],
+            "tr": [
+              "Wilbur, bu bir tatil gemisi değil.",
+              "Gerçek korsanlar! Hazine haritanız var mı?",
+              "Kaptan, bu güzel koltuk minderiyle ödeyelim.",
+              "Bizi kalasta yürütmek istiyor baba.",
+              "Bakın, bedava deniz ürünü!",
+              "Wilbur, deniz ürünü biziz.",
+              "Sadece sarılmak istiyor! Selam ahtapot!",
+              "(Bebek) Sekiz kolu var, yine de babamdan iyi ebeveyn.",
+              "Harika. Deniz tuttu, sinyal yok. En güzel gün.",
+              "Kaptan! Kumandayı alın! Durun, kumanda olmaz!",
+              "Bas Wilbur, almadan önce!",
+              "Selam şerif. Barış için geldik.",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Wilbur, das ist keine Kreuzfahrt.",
+              "Echte Piraten! Habt ihr eine Schatzkarte?",
+              "Kapitän, wir zahlen mit diesem schönen Sofakissen.",
+              "Er will, dass wir über die Planke gehen, Papa.",
+              "Oh schaut, kostenlose Meeresfrüchte!",
+              "Wilbur, wir sind die Meeresfrüchte.",
+              "Er will nur kuscheln! Hallo, Krake!",
+              "(Baby) Acht Arme und trotzdem bessere Erziehung als Papa.",
+              "Toll. Seekrank und kein Empfang. Bester Tag überhaupt.",
+              "Kapitän! Nehmen Sie die Fernbedienung! Nein, nicht die Fernbedienung!",
+              "Drück, Wilbur, bevor er sie nimmt!",
+              "Howdy, Sheriff. Wir kommen in Frieden.",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Wilbur, ce n'est pas une croisière.",
+              "De vrais pirates ! Vous avez une carte au trésor ?",
+              "Capitaine, on paie avec ce joli coussin de canapé.",
+              "Il veut qu'on marche sur la planche, papa.",
+              "Oh regardez, des fruits de mer gratuits !",
+              "Wilbur, les fruits de mer, c'est nous.",
+              "Il veut juste un câlin ! Salut, la pieuvre !",
+              "(Bébé) Huit bras et il s'occupe quand même mieux de nous que papa.",
+              "Génial. Le mal de mer et pas de réseau. Meilleure journée.",
+              "Capitaine ! Prenez la télécommande ! Non, pas la télécommande !",
+              "Appuie, Wilbur, avant qu'il la prenne !",
+              "Salut, shérif. Nous venons en paix.",
+              "À suivre…"
+            ],
+            "es": [
+              "Wilbur, esto no es un crucero.",
+              "¡Piratas de verdad! ¿Tienen un mapa del tesoro?",
+              "Capitán, pagamos con este precioso cojín del sofá.",
+              "Quiere que caminemos por la tabla, papá.",
+              "¡Miren, mariscos gratis!",
+              "Wilbur, los mariscos somos nosotros.",
+              "¡Solo quiere un abrazo! ¡Hola, pulpo!",
+              "(Bebé) Ocho brazos y aun así cría mejor que papá.",
+              "Genial. Mareada y sin señal. El mejor día de mi vida.",
+              "¡Capitán! ¡Tome el control! ¡No, espere, el control no!",
+              "¡Apriétalo, Wilbur, antes de que se lo lleve!",
+              "Hola, sheriff. Venimos en son de paz.",
+              "Continuará…"
+            ],
+            "pt": [
+              "Wilbur, isto não é um cruzeiro.",
+              "Piratas de verdade! Vocês têm um mapa do tesouro?",
+              "Capitão, pagamos com esta linda almofada do sofá.",
+              "Ele quer que a gente ande na prancha, pai.",
+              "Olhem, frutos do mar de graça!",
+              "Wilbur, os frutos do mar somos nós.",
+              "Ele só quer um abraço! Oi, polvo!",
+              "(Bebê) Oito braços e ainda cuida melhor da gente que o papai.",
+              "Ótimo. Enjoada e sem sinal. Melhor dia da vida.",
+              "Capitão! Leve o controle! Não, espere, o controle não!",
+              "Aperte, Wilbur, antes que ele pegue!",
+              "Olá, xerife. Viemos em paz.",
+              "Continua…"
+            ],
+            "it": [
+              "Wilbur, questa non è una crociera.",
+              "Pirati veri! Avete una mappa del tesoro?",
+              "Capitano, paghiamo con questo bel cuscino del divano.",
+              "Vuole farci camminare sull'asse, papà.",
+              "Oh guardate, frutti di mare gratis!",
+              "Wilbur, i frutti di mare siamo noi.",
+              "Vuole solo un abbraccio! Ciao, polpo!",
+              "(Bebè) Otto braccia e fa comunque il genitore meglio di papà.",
+              "Fantastico. Mal di mare e niente segnale. Giornata migliore di sempre.",
+              "Capitano! Prenda il telecomando! No, aspetti, il telecomando no!",
+              "Premi, Wilbur, prima che lo prenda!",
+              "Salve, sceriffo. Veniamo in pace.",
+              "Continua…"
+            ],
+            "ru": [
+              "Уилбур, это не круиз.",
+              "Настоящие пираты! У вас есть карта сокровищ?",
+              "Капитан, мы заплатим этой прекрасной диванной подушкой.",
+              "Он хочет, чтобы мы прошли по доске, папа.",
+              "О, смотрите, бесплатные морепродукты!",
+              "Уилбур, морепродукты — это мы.",
+              "Он просто хочет обняться! Привет, осьминог!",
+              "(Малыш) Восемь рук, и всё равно он лучший родитель, чем папа.",
+              "Отлично. Укачало, и нет сети. Лучший день в жизни.",
+              "Капитан! Возьмите пульт! Нет, стойте, только не пульт!",
+              "Жми, Уилбур, пока он не забрал!",
+              "Привет, шериф. Мы пришли с миром.",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "ويلبر، هذه ليست رحلة سياحية.",
+              "قراصنة حقيقيون! هل لديكم خريطة كنز؟",
+              "أيها القبطان، ندفع بوسادة الأريكة الجميلة هذه.",
+              "يريدنا أن نمشي على اللوح يا أبي.",
+              "انظروا، مأكولات بحرية مجانية!",
+              "ويلبر، نحن المأكولات البحرية.",
+              "إنه يريد عناقًا فقط! مرحبًا أيها الأخطبوط!",
+              "(الرضيع) ثماني أذرع وما زال يربي أفضل من أبي.",
+              "عظيم. دوار بحر ولا إشارة. أفضل يوم في حياتي.",
+              "أيها القبطان! خذ جهاز التحكم! لا، انتظر، ليس جهاز التحكم!",
+              "اضغطه يا ويلبر قبل أن يأخذه!",
+              "مرحبًا أيها الشريف. جئنا بسلام.",
+              "يتبع…"
+            ],
+            "hi": [
+              "विल्बर, यह क्रूज़ नहीं है।",
+              "असली समुद्री डाकू! क्या आपके पास ख़ज़ाने का नक्शा है?",
+              "कप्तान, हम इस प्यारे सोफ़ा कुशन से भुगतान करेंगे।",
+              "वह चाहता है हम तख़्ते पर चलें, पापा।",
+              "अरे देखो, मुफ़्त सीफ़ूड!",
+              "विल्बर, सीफ़ूड हम ही हैं।",
+              "इसे बस गले लगना है! हाय ऑक्टोपस!",
+              "(बच्चा) आठ हाथ, फिर भी पापा से बेहतर परवरिश।",
+              "बढ़िया। जहाज़ में चक्कर और सिग्नल नहीं। सबसे अच्छा दिन।",
+              "कप्तान! रिमोट ले लो! नहीं रुको, रिमोट नहीं!",
+              "दबाओ विल्बर, इससे पहले कि वह छीन ले!",
+              "नमस्ते शेरिफ़। हम शांति से आए हैं।",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "威尔伯，这不是游轮。",
+              "真的海盗！你们有藏宝图吗？",
+              "船长，我们用这个漂亮的沙发靠垫付钱。",
+              "爸爸，他想让我们走跳板。",
+              "看哪，免费海鲜！",
+              "威尔伯，我们才是海鲜。",
+              "它只是想抱抱！你好，章鱼！",
+              "（宝宝）八只手，带孩子还是比爸爸强。",
+              "真棒。晕船又没信号。最棒的一天。",
+              "船长！把遥控器拿去！不，等等，遥控器不行！",
+              "快按，威尔伯，别让他抢走！",
+              "你好，警长。我们为和平而来。",
+              "未完待续…"
+            ],
+            "ja": [
+              "ウィルバー、これはクルーズ船じゃないわ。",
+              "本物の海賊だ！宝の地図ある？",
+              "船長、このすてきなクッションでお支払いします。",
+              "板の上を歩かせたいみたいだよ、パパ。",
+              "おお、タダのシーフードだ！",
+              "ウィルバー、シーフードは私たちよ。",
+              "ハグしたいだけだよ！こんにちは、タコさん！",
+              "（赤ちゃん）腕が八本。それでもパパより子育てが上手。",
+              "最高。船酔いで圏外。人生最高の日。",
+              "船長！リモコンをどうぞ！いや待って、リモコンはだめ！",
+              "押して、ウィルバー、取られる前に！",
+              "やあ、保安官。平和のために来ました。",
+              "つづく…"
+            ],
+            "ko": [
+              "윌버, 이건 크루즈가 아니에요.",
+              "진짜 해적이다! 보물 지도 있어요?",
+              "선장님, 이 예쁜 소파 쿠션으로 계산할게요.",
+              "우리더러 널빤지 위를 걸으래요, 아빠.",
+              "오, 봐요. 공짜 해산물이다!",
+              "윌버, 해산물은 우리예요.",
+              "그냥 안아 달라는 거예요! 안녕, 문어야!",
+              "(아기) 팔이 여덟 개인데도 아빠보다 육아를 잘해.",
+              "좋네요. 뱃멀미에 신호도 없고. 최고의 하루.",
+              "선장님! 리모컨 가져가세요! 아니, 잠깐, 리모컨은 안 돼요!",
+              "눌러요, 윌버, 뺏기기 전에!",
+              "안녕하시오, 보안관. 우린 평화롭게 왔소.",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Wilbur, ini bukan kapal pesiar.",
+              "Bajak laut asli! Punya peta harta karun?",
+              "Kapten, kami bayar pakai bantal sofa cantik ini.",
+              "Dia mau kita berjalan di papan, Ayah.",
+              "Wah lihat, makanan laut gratis!",
+              "Wilbur, makanan lautnya itu kita.",
+              "Dia cuma mau dipeluk! Hai, gurita!",
+              "(Bayi) Delapan lengan dan tetap lebih pandai mengasuh daripada Ayah.",
+              "Bagus. Mabuk laut dan tidak ada sinyal. Hari terbaik.",
+              "Kapten! Ambil remotenya! Eh tunggu, jangan remotenya!",
+              "Tekan, Wilbur, sebelum dia ambil!",
+              "Halo, Sheriff. Kami datang dengan damai.",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Wilbur, đây không phải du thuyền.",
+              "Cướp biển thật! Các chú có bản đồ kho báu không?",
+              "Thuyền trưởng, chúng tôi trả bằng cái gối sofa xinh xắn này.",
+              "Ông ấy muốn mình đi trên tấm ván, bố ạ.",
+              "Ồ nhìn kìa, hải sản miễn phí!",
+              "Wilbur, hải sản chính là chúng ta.",
+              "Nó chỉ muốn ôm thôi! Chào bạn bạch tuộc!",
+              "(Em bé) Tám cái tay mà vẫn chăm con giỏi hơn bố.",
+              "Hay thật. Say sóng và mất sóng. Ngày tuyệt nhất đời.",
+              "Thuyền trưởng! Cầm lấy điều khiển! Khoan, không phải điều khiển!",
+              "Bấm đi Wilbur, trước khi ông ấy lấy mất!",
+              "Chào cảnh sát trưởng. Chúng tôi đến trong hòa bình.",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "উইলবার, এটা প্রমোদতরী নয়।",
+              "সত্যিকারের জলদস্যু! তোমাদের কাছে গুপ্তধনের মানচিত্র আছে?",
+              "ক্যাপ্টেন, আমরা এই সুন্দর সোফার কুশন দিয়ে দাম দেব।",
+              "উনি চান আমরা তক্তার ওপর দিয়ে হাঁটি, বাবা।",
+              "আরে দেখো, বিনামূল্যে সামুদ্রিক খাবার!",
+              "উইলবার, সামুদ্রিক খাবারটা আমরাই।",
+              "ও শুধু জড়িয়ে ধরতে চায়! হাই, অক্টোপাস!",
+              "(শিশু) আটটা হাত, তবুও বাবার চেয়ে ভালো অভিভাবক।",
+              "চমৎকার। সমুদ্রপীড়া আর সিগন্যাল নেই। সেরা দিন।",
+              "ক্যাপ্টেন! রিমোটটা নিন! না দাঁড়ান, রিমোট নয়!",
+              "টিপো উইলবার, ও নিয়ে নেওয়ার আগে!",
+              "নমস্কার শেরিফ। আমরা শান্তির জন্য এসেছি।",
+              "চলবে…"
+            ],
+            "ur": [
+              "ولبر، یہ کروز نہیں ہے۔",
+              "اصلی قزاق! کیا آپ کے پاس خزانے کا نقشہ ہے؟",
+              "کپتان، ہم اس پیارے صوفہ کشن سے ادائیگی کریں گے۔",
+              "وہ چاہتا ہے ہم تختے پر چلیں، ابو۔",
+              "ارے دیکھو، مفت سی فوڈ!",
+              "ولبر، سی فوڈ ہم ہی ہیں۔",
+              "اسے بس گلے ملنا ہے! ہیلو آکٹوپس!",
+              "(بچہ) آٹھ بازو، پھر بھی ابو سے بہتر پرورش۔",
+              "بہت خوب۔ سمندری متلی اور سگنل نہیں۔ بہترین دن۔",
+              "کپتان! ریموٹ لے لیں! نہیں رکیں، ریموٹ نہیں!",
+              "دباؤ ولبر، اس سے پہلے کہ وہ چھین لے!",
+              "سلام شیرف۔ ہم امن سے آئے ہیں۔",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "विल्बर, ही क्रूझ नाही.",
+              "खरे चाचे! तुमच्याकडे खजिन्याचा नकाशा आहे का?",
+              "कॅप्टन, आम्ही या सुंदर सोफ्याच्या उशीने पैसे देतो.",
+              "त्याला वाटतंय आपण फळीवरून चालावं, बाबा.",
+              "अरे बघा, फुकट सीफूड!",
+              "विल्बर, सीफूड आपणच आहोत.",
+              "त्याला फक्त मिठी हवीय! हाय ऑक्टोपस!",
+              "(बाळ) आठ हात, तरीही बाबांपेक्षा चांगलं पालकत्व.",
+              "छान. जहाज लागलं आणि सिग्नल नाही. सर्वोत्तम दिवस.",
+              "कॅप्टन! रिमोट घ्या! नाही थांबा, रिमोट नाही!",
+              "दाब विल्बर, तो घेण्याआधी!",
+              "नमस्कार शेरीफ. आम्ही शांततेने आलो आहोत.",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "విల్బర్, ఇది విహార నౌక కాదు.",
+              "నిజమైన సముద్రపు దొంగలు! మీ దగ్గర నిధి పటం ఉందా?",
+              "కెప్టెన్, ఈ అందమైన సోఫా దిండుతో చెల్లిస్తాం.",
+              "మనల్ని పలక మీద నడవమంటున్నాడు, నాన్నా.",
+              "అరే చూడండి, ఉచిత సీఫుడ్!",
+              "విల్బర్, సీఫుడ్ మనమే.",
+              "దానికి కౌగిలింత మాత్రమే కావాలి! హాయ్ ఆక్టోపస్!",
+              "(పాపాయి) ఎనిమిది చేతులు, అయినా నాన్న కంటే మంచి పెంపకం.",
+              "బాగుంది. సముద్రపు వికారం, సిగ్నల్ లేదు. అత్యుత్తమ రోజు.",
+              "కెప్టెన్! రిమోట్ తీసుకోండి! వద్దు ఆగండి, రిమోట్ కాదు!",
+              "నొక్కు విల్బర్, అతను లాక్కునే ముందే!",
+              "నమస్కారం షెరీఫ్. మేము శాంతితో వచ్చాం.",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "வில்பர், இது சுற்றுலாக் கப்பல் இல்லை.",
+              "உண்மையான கடற்கொள்ளையர்கள்! புதையல் வரைபடம் இருக்கிறதா?",
+              "கேப்டன், இந்த அழகான சோபா தலையணையால் கட்டணம் செலுத்துகிறோம்.",
+              "நாம் பலகையில் நடக்க வேண்டுமாம், அப்பா.",
+              "அட பாருங்கள், இலவச கடல் உணவு!",
+              "வில்பர், கடல் உணவு நாம்தான்.",
+              "அதற்கு ஒரு அணைப்புதான் வேண்டும்! ஹாய் ஆக்டோபஸ்!",
+              "(குழந்தை) எட்டு கைகள், இருந்தும் அப்பாவை விட நல்ல வளர்ப்பு.",
+              "அருமை. கடல் குமட்டல், சிக்னலும் இல்லை. சிறந்த நாள்.",
+              "கேப்டன்! ரிமோட்டை எடுத்துக்கொள்ளுங்கள்! இல்லை பொறுங்கள், ரிமோட் வேண்டாம்!",
+              "அழுத்து வில்பர், அவர் பறிப்பதற்குள்!",
+              "வணக்கம் ஷெரிஃப். நாங்கள் அமைதியாக வந்திருக்கிறோம்.",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "5": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              10.55,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              32.26,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.61,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              51.57,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "A real cowboy! Where is your phone?",
+              "There are no phones here. Only horses.",
+              "Sheriff, this town needs a good couch store.",
+              "Wilbur, he is counting to three.",
+              "I know this one! It is a duel! I pick the cat!",
+              "Wilbur, why are we on train tracks?",
+              "Choo choo! The train wants to play!",
+              "(Baby) A family on train tracks. I am the smartest one here.",
+              "Dad, the train is not slowing down.",
+              "Relax. Trains always stop for couches.",
+              "They do not. The button, Wilbur!",
+              "Oh no. It is the eighties.",
+              "To be continued…"
+            ],
+            "tr": [
+              "Gerçek bir kovboy! Telefonun nerede?",
+              "Burada telefon yok. Sadece at var.",
+              "Şerif, bu kasabaya iyi bir koltukçu lazım.",
+              "Wilbur, üçe kadar sayıyor.",
+              "Bunu biliyorum! Düello! Ben kediyi seçiyorum!",
+              "Wilbur, neden tren raylarındayız?",
+              "Çuf çuf! Tren oynamak istiyor!",
+              "(Bebek) Tren raylarında bir aile. Buranın en zekisi benim.",
+              "Baba, tren yavaşlamıyor.",
+              "Sakin ol. Trenler koltuk görünce durur.",
+              "Durmaz. Düğme, Wilbur!",
+              "Olamaz. Seksenlerdeyiz.",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Ein echter Cowboy! Wo ist dein Handy?",
+              "Hier gibt es keine Handys. Nur Pferde.",
+              "Sheriff, diese Stadt braucht ein gutes Sofageschäft.",
+              "Wilbur, er zählt bis drei.",
+              "Das kenne ich! Ein Duell! Ich nehme die Katze!",
+              "Wilbur, warum sitzen wir auf Bahngleisen?",
+              "Tschu tschu! Der Zug will spielen!",
+              "(Baby) Eine Familie auf Bahngleisen. Ich bin hier der Klügste.",
+              "Papa, der Zug wird nicht langsamer.",
+              "Entspannt euch. Züge halten immer für Sofas.",
+              "Tun sie nicht. Der Knopf, Wilbur!",
+              "Oh nein. Es sind die Achtziger.",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Un vrai cow-boy ! Où est ton téléphone ?",
+              "Il n'y a pas de téléphones ici. Que des chevaux.",
+              "Shérif, cette ville a besoin d'un bon magasin de canapés.",
+              "Wilbur, il compte jusqu'à trois.",
+              "Je connais ça ! C'est un duel ! Je choisis le chat !",
+              "Wilbur, pourquoi sommes-nous sur des rails ?",
+              "Tchou tchou ! Le train veut jouer !",
+              "(Bébé) Une famille sur des rails. Je suis le plus malin ici.",
+              "Papa, le train ne ralentit pas.",
+              "Du calme. Les trains s'arrêtent toujours pour les canapés.",
+              "Pas du tout. Le bouton, Wilbur !",
+              "Oh non. Ce sont les années quatre-vingt.",
+              "À suivre…"
+            ],
+            "es": [
+              "¡Un vaquero de verdad! ¿Dónde está tu teléfono?",
+              "Aquí no hay teléfonos. Solo caballos.",
+              "Sheriff, este pueblo necesita una buena tienda de sofás.",
+              "Wilbur, está contando hasta tres.",
+              "¡Esta me la sé! ¡Es un duelo! ¡Yo elijo al gato!",
+              "Wilbur, ¿por qué estamos en las vías del tren?",
+              "¡Chu chu! ¡El tren quiere jugar!",
+              "(Bebé) Una familia en las vías del tren. Soy el más listo aquí.",
+              "Papá, el tren no está frenando.",
+              "Tranquilos. Los trenes siempre paran por los sofás.",
+              "No paran. ¡El botón, Wilbur!",
+              "Ay, no. Son los ochenta.",
+              "Continuará…"
+            ],
+            "pt": [
+              "Um caubói de verdade! Cadê o seu celular?",
+              "Aqui não tem celular. Só cavalos.",
+              "Xerife, esta cidade precisa de uma boa loja de sofás.",
+              "Wilbur, ele está contando até três.",
+              "Essa eu sei! É um duelo! Eu escolho o gato!",
+              "Wilbur, por que estamos nos trilhos do trem?",
+              "Piuí! O trem quer brincar!",
+              "(Bebê) Uma família nos trilhos do trem. Eu sou o mais esperto aqui.",
+              "Pai, o trem não está freando.",
+              "Calma. Trens sempre param para sofás.",
+              "Não param. O botão, Wilbur!",
+              "Ah, não. São os anos oitenta.",
+              "Continua…"
+            ],
+            "it": [
+              "Un cowboy vero! Dov'è il tuo telefono?",
+              "Qui non ci sono telefoni. Solo cavalli.",
+              "Sceriffo, a questa città serve un buon negozio di divani.",
+              "Wilbur, sta contando fino a tre.",
+              "Questa la so! È un duello! Io scelgo il gatto!",
+              "Wilbur, perché siamo sui binari del treno?",
+              "Ciuf ciuf! Il treno vuole giocare!",
+              "(Bebè) Una famiglia sui binari. Qui il più intelligente sono io.",
+              "Papà, il treno non rallenta.",
+              "Tranquilli. I treni si fermano sempre per i divani.",
+              "Non è vero. Il pulsante, Wilbur!",
+              "Oh no. Sono gli anni Ottanta.",
+              "Continua…"
+            ],
+            "ru": [
+              "Настоящий ковбой! А где твой телефон?",
+              "Тут нет телефонов. Только лошади.",
+              "Шериф, этому городу нужен хороший магазин диванов.",
+              "Уилбур, он считает до трёх.",
+              "Я знаю! Это дуэль! Я выбираю кошку!",
+              "Уилбур, почему мы на рельсах?",
+              "Чух-чух! Поезд хочет поиграть!",
+              "(Малыш) Семья на рельсах. Я здесь самый умный.",
+              "Папа, поезд не тормозит.",
+              "Спокойно. Поезда всегда останавливаются перед диванами.",
+              "Не останавливаются. Кнопка, Уилбур!",
+              "О нет. Это восьмидесятые.",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "راعي بقر حقيقي! أين هاتفك؟",
+              "لا توجد هواتف هنا. خيول فقط.",
+              "أيها الشريف، هذه البلدة تحتاج متجر أرائك جيدًا.",
+              "ويلبر، إنه يعد إلى ثلاثة.",
+              "أعرف هذه! إنها مبارزة! أختار القطة!",
+              "ويلبر، لماذا نحن على سكة القطار؟",
+              "توت توت! القطار يريد أن يلعب!",
+              "(الرضيع) عائلة على سكة القطار. أنا الأذكى هنا.",
+              "أبي، القطار لا يخفف سرعته.",
+              "اهدؤوا. القطارات تتوقف دائمًا للأرائك.",
+              "لا تتوقف. الزر يا ويلبر!",
+              "يا إلهي. إنها الثمانينيات.",
+              "يتبع…"
+            ],
+            "hi": [
+              "असली काउबॉय! तुम्हारा फ़ोन कहाँ है?",
+              "यहाँ फ़ोन नहीं हैं। सिर्फ़ घोड़े हैं।",
+              "शेरिफ़, इस क़स्बे को एक अच्छी सोफ़े की दुकान चाहिए।",
+              "विल्बर, वह तीन तक गिन रहा है।",
+              "मुझे यह पता है! यह द्वंद्व है! मैं बिल्ली चुनता हूँ!",
+              "विल्बर, हम रेल की पटरी पर क्यों हैं?",
+              "छुक छुक! ट्रेन खेलना चाहती है!",
+              "(बच्चा) रेल की पटरी पर एक परिवार। यहाँ सबसे समझदार मैं हूँ।",
+              "पापा, ट्रेन धीमी नहीं हो रही।",
+              "घबराओ मत। ट्रेनें सोफ़े के लिए हमेशा रुकती हैं।",
+              "नहीं रुकतीं। बटन, विल्बर!",
+              "अरे नहीं। यह अस्सी का दशक है।",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "真的牛仔！你的手机呢？",
+              "这里没有手机。只有马。",
+              "警长，这个镇子需要一家好沙发店。",
+              "威尔伯，他在数到三。",
+              "这个我知道！是决斗！我选猫！",
+              "威尔伯，我们为什么在铁轨上？",
+              "呜呜！火车想和我们玩！",
+              "（宝宝）一家人坐在铁轨上。我是这里最聪明的。",
+              "爸爸，火车没有减速。",
+              "放心。火车遇到沙发都会停。",
+              "不会停。按钮，威尔伯！",
+              "不好。这是八十年代。",
+              "未完待续…"
+            ],
+            "ja": [
+              "本物のカウボーイだ！スマホはどこ？",
+              "ここにスマホはないの。馬だけ。",
+              "保安官、この町にはいいソファー屋が必要ですな。",
+              "ウィルバー、三つ数えてるわよ。",
+              "これ知ってる！決闘だ！私は猫を選ぶ！",
+              "ウィルバー、どうして線路の上にいるの？",
+              "シュッシュッポッポ！汽車が遊びたがってる！",
+              "（赤ちゃん）線路の上の家族。ここで一番賢いのは僕だ。",
+              "パパ、汽車が止まらないよ。",
+              "落ち着いて。汽車はソファーの前で必ず止まるんだ。",
+              "止まらないわ。ボタンよ、ウィルバー！",
+              "うわ。八十年代だ。",
+              "つづく…"
+            ],
+            "ko": [
+              "진짜 카우보이다! 휴대폰은 어디 있어요?",
+              "여긴 휴대폰이 없어. 말뿐이야.",
+              "보안관, 이 마을엔 좋은 소파 가게가 필요해요.",
+              "윌버, 셋까지 세고 있어요.",
+              "이거 알아! 결투지! 난 고양이를 고르겠어!",
+              "윌버, 우리가 왜 기찻길 위에 있죠?",
+              "칙칙폭폭! 기차가 놀고 싶대요!",
+              "(아기) 기찻길 위의 가족. 여기서 제일 똑똑한 건 나야.",
+              "아빠, 기차가 속도를 안 줄여요.",
+              "진정해. 기차는 소파 앞에서 항상 멈춰.",
+              "안 멈춰요. 버튼이요, 윌버!",
+              "아, 안 돼. 팔십년대야.",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Koboi asli! Mana ponselmu?",
+              "Di sini tidak ada ponsel. Cuma kuda.",
+              "Sheriff, kota ini butuh toko sofa yang bagus.",
+              "Wilbur, dia menghitung sampai tiga.",
+              "Aku tahu ini! Duel! Aku pilih kucing!",
+              "Wilbur, kenapa kita di atas rel kereta?",
+              "Tut tut! Keretanya mau main!",
+              "(Bayi) Satu keluarga di atas rel kereta. Akulah yang paling pintar di sini.",
+              "Ayah, keretanya tidak melambat.",
+              "Tenang. Kereta selalu berhenti untuk sofa.",
+              "Tidak. Tombolnya, Wilbur!",
+              "Oh tidak. Ini tahun delapan puluhan.",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Cao bồi thật! Điện thoại của chú đâu?",
+              "Ở đây không có điện thoại. Chỉ có ngựa.",
+              "Cảnh sát trưởng, thị trấn này cần một cửa hàng sofa tử tế.",
+              "Wilbur, ông ấy đang đếm đến ba.",
+              "Cái này bố biết! Đấu súng! Bố chọn con mèo!",
+              "Wilbur, sao mình lại ở trên đường ray?",
+              "Tu tu! Tàu hỏa muốn chơi cùng!",
+              "(Em bé) Cả nhà ngồi trên đường ray. Con là người thông minh nhất ở đây.",
+              "Bố ơi, tàu không chậm lại.",
+              "Bình tĩnh. Tàu luôn dừng lại trước ghế sofa.",
+              "Không đâu. Cái nút, Wilbur!",
+              "Ôi không. Đây là thập niên tám mươi.",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "সত্যিকারের কাউবয়! তোমার ফোন কোথায়?",
+              "এখানে ফোন নেই। শুধু ঘোড়া।",
+              "শেরিফ, এই শহরে একটা ভালো সোফার দোকান দরকার।",
+              "উইলবার, উনি তিন পর্যন্ত গুনছেন।",
+              "এটা আমি জানি! দ্বন্দ্বযুদ্ধ! আমি বিড়ালকে বেছে নিলাম!",
+              "উইলবার, আমরা রেললাইনের ওপর কেন?",
+              "কু ঝিক ঝিক! ট্রেন খেলতে চায়!",
+              "(শিশু) রেললাইনের ওপর একটা পরিবার। এখানে সবচেয়ে বুদ্ধিমান আমিই।",
+              "বাবা, ট্রেন গতি কমাচ্ছে না।",
+              "শান্ত হও। ট্রেন সবসময় সোফার জন্য থামে।",
+              "থামে না। বোতাম, উইলবার!",
+              "ওহ না। এটা আশির দশক।",
+              "চলবে…"
+            ],
+            "ur": [
+              "اصلی کاؤ بوائے! تمہارا فون کہاں ہے؟",
+              "یہاں فون نہیں ہیں۔ صرف گھوڑے ہیں۔",
+              "شیرف، اس قصبے کو صوفوں کی اچھی دکان چاہیے۔",
+              "ولبر، وہ تین تک گن رہا ہے۔",
+              "یہ مجھے پتا ہے! یہ مقابلہ ہے! میں بلی کو چنتا ہوں!",
+              "ولبر، ہم ریل کی پٹری پر کیوں ہیں؟",
+              "چھک چھک! ٹرین کھیلنا چاہتی ہے!",
+              "(بچہ) ریل کی پٹری پر ایک خاندان۔ یہاں سب سے عقل مند میں ہوں۔",
+              "ابو، ٹرین آہستہ نہیں ہو رہی۔",
+              "پرسکون رہو۔ ٹرینیں صوفوں کے لیے ہمیشہ رکتی ہیں۔",
+              "نہیں رکتیں۔ بٹن، ولبر!",
+              "اوہ نہیں۔ یہ اسّی کی دہائی ہے۔",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "खरा काउबॉय! तुझा फोन कुठे आहे?",
+              "इथे फोन नाहीत. फक्त घोडे आहेत.",
+              "शेरीफ, या गावाला एक चांगलं सोफ्याचं दुकान हवं.",
+              "विल्बर, तो तीनपर्यंत मोजतोय.",
+              "हे मला माहीत आहे! द्वंद्व! मी मांजर निवडतो!",
+              "विल्बर, आपण रेल्वे रुळावर का आहोत?",
+              "झुक झुक! गाडीला खेळायचंय!",
+              "(बाळ) रेल्वे रुळावर एक कुटुंब. इथे सगळ्यात हुशार मीच आहे.",
+              "बाबा, गाडी हळू होत नाहीये.",
+              "शांत व्हा. गाड्या सोफ्यासाठी नेहमी थांबतात.",
+              "नाही थांबत. बटण, विल्बर!",
+              "अरे नाही. हे ऐंशीचं दशक आहे.",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "నిజమైన కౌబాయ్! నీ ఫోన్ ఎక్కడ?",
+              "ఇక్కడ ఫోన్లు లేవు. గుర్రాలు మాత్రమే.",
+              "షెరీఫ్, ఈ ఊరికి ఒక మంచి సోఫా దుకాణం కావాలి.",
+              "విల్బర్, అతను మూడు వరకు లెక్కపెడుతున్నాడు.",
+              "ఇది నాకు తెలుసు! ద్వంద్వ యుద్ధం! నేను పిల్లిని ఎంచుకుంటున్నా!",
+              "విల్బర్, మనం రైలు పట్టాల మీద ఎందుకున్నాం?",
+              "చుక్ చుక్! రైలు ఆడుకోవాలనుకుంటోంది!",
+              "(పాపాయి) రైలు పట్టాల మీద ఒక కుటుంబం. ఇక్కడ అందరికంటే తెలివైనది నేనే.",
+              "నాన్నా, రైలు నెమ్మదించడం లేదు.",
+              "కంగారు పడకండి. రైళ్లు సోఫాల కోసం ఎప్పుడూ ఆగుతాయి.",
+              "ఆగవు. బటన్, విల్బర్!",
+              "అయ్యో. ఇది ఎనభైల కాలం.",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "உண்மையான கௌபாய்! உங்கள் போன் எங்கே?",
+              "இங்கே போன்கள் இல்லை. குதிரைகள் மட்டும்தான்.",
+              "ஷெரிஃப், இந்த ஊருக்கு ஒரு நல்ல சோபா கடை தேவை.",
+              "வில்பர், அவர் மூன்று வரை எண்ணுகிறார்.",
+              "இது எனக்குத் தெரியும்! சண்டைப் போட்டி! நான் பூனையைத் தேர்ந்தெடுக்கிறேன்!",
+              "வில்பர், நாம் ஏன் ரயில் தண்டவாளத்தில் இருக்கிறோம்?",
+              "சுக் சுக்! ரயிலுக்கு விளையாட வேண்டுமாம்!",
+              "(குழந்தை) தண்டவாளத்தில் ஒரு குடும்பம். இங்கே புத்திசாலி நான்தான்.",
+              "அப்பா, ரயில் வேகத்தைக் குறைக்கவில்லை.",
+              "அமைதி. ரயில்கள் சோபாவுக்காக எப்போதும் நிற்கும்.",
+              "நிற்காது. பொத்தான், வில்பர்!",
+              "ஐயோ. இது எண்பதுகள்.",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "6": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              10.85,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              42.21,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              51.57,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Finally. A decade with good hair.",
+              "Watch this, kids. Daddy was a disco king.",
+              "Dad, please stop. People can see you.",
+              "Look at me! I am spinning!",
+              "That radio is bigger than our house!",
+              "That phone is a brick. And it has no apps.",
+              "One song fits on it! The future is here!",
+              "(Baby) No streaming. You wait a whole week for one episode. Savages.",
+              "Wilbur, the cat is on the mirror ball.",
+              "She is the real disco queen!",
+              "The ball is falling. Wilbur, press it!",
+              "Honey, I think we are on the Moon.",
+              "To be continued…"
+            ],
+            "tr": [
+              "Nihayet. Saçların güzel olduğu bir dönem.",
+              "İzleyin çocuklar. Babanız disko kralıydı.",
+              "Baba, lütfen dur. İnsanlar seni görüyor.",
+              "Bana bakın! Dönüyorum!",
+              "Bu radyo bizim evden büyük!",
+              "O telefon tuğla gibi. Uygulaması da yok.",
+              "İçine bir şarkı sığıyor! Gelecek geldi!",
+              "(Bebek) Yayın yok. Bir bölüm için bir hafta bekliyorsun. Vahşiler.",
+              "Wilbur, kedi disko topunun üstünde.",
+              "Asıl disko kraliçesi o!",
+              "Top düşüyor. Wilbur, bas!",
+              "Canım, galiba Ay'dayız.",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Endlich. Ein Jahrzehnt mit guten Frisuren.",
+              "Passt auf, Kinder. Papa war ein Disco-König.",
+              "Papa, bitte hör auf. Die Leute sehen dich.",
+              "Schaut mich an! Ich drehe mich!",
+              "Das Radio ist größer als unser Haus!",
+              "Das Handy ist ein Ziegelstein. Und es hat keine Apps.",
+              "Ein Lied passt drauf! Die Zukunft ist da!",
+              "(Baby) Kein Streaming. Eine Woche warten für eine Folge. Barbaren.",
+              "Wilbur, die Katze sitzt auf der Discokugel.",
+              "Sie ist die wahre Disco-Queen!",
+              "Die Kugel fällt. Wilbur, drück!",
+              "Schatz, ich glaube, wir sind auf dem Mond.",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Enfin. Une décennie avec de belles coiffures.",
+              "Regardez, les enfants. Papa était un roi du disco.",
+              "Papa, arrête. Les gens te voient.",
+              "Regardez-moi ! Je tourne !",
+              "Cette radio est plus grande que notre maison !",
+              "Ce téléphone est une brique. Et il n'a pas d'applis.",
+              "Une chanson tient dessus ! Le futur est là !",
+              "(Bébé) Pas de streaming. Une semaine d'attente pour un épisode. Des sauvages.",
+              "Wilbur, le chat est sur la boule à facettes.",
+              "C'est elle, la vraie reine du disco !",
+              "La boule tombe. Wilbur, appuie !",
+              "Chérie, je crois qu'on est sur la Lune.",
+              "À suivre…"
+            ],
+            "es": [
+              "Por fin. Una década con buen pelo.",
+              "Miren, niños. Papá era el rey de la disco.",
+              "Papá, por favor, para. La gente te ve.",
+              "¡Mírenme! ¡Estoy girando!",
+              "¡Esa radio es más grande que nuestra casa!",
+              "Ese teléfono es un ladrillo. Y no tiene aplicaciones.",
+              "¡Le cabe una canción! ¡El futuro ya llegó!",
+              "(Bebé) Sin streaming. Esperas una semana por un episodio. Salvajes.",
+              "Wilbur, el gato está en la bola de espejos.",
+              "¡Ella es la verdadera reina de la disco!",
+              "La bola se cae. ¡Wilbur, apriétalo!",
+              "Cariño, creo que estamos en la Luna.",
+              "Continuará…"
+            ],
+            "pt": [
+              "Finalmente. Uma década com cabelo bonito.",
+              "Olhem, crianças. O papai era o rei da discoteca.",
+              "Pai, por favor, pare. As pessoas estão vendo.",
+              "Olhem pra mim! Estou girando!",
+              "Esse rádio é maior que a nossa casa!",
+              "Esse telefone é um tijolo. E não tem aplicativos.",
+              "Cabe uma música nele! O futuro chegou!",
+              "(Bebê) Sem streaming. Uma semana de espera por um episódio. Selvagens.",
+              "Wilbur, o gato está no globo de espelhos.",
+              "Ela é a verdadeira rainha da discoteca!",
+              "O globo está caindo. Wilbur, aperte!",
+              "Querida, acho que estamos na Lua.",
+              "Continua…"
+            ],
+            "it": [
+              "Finalmente. Un decennio con dei bei capelli.",
+              "Guardate, ragazzi. Papà era il re della disco.",
+              "Papà, ti prego, smettila. La gente ti vede.",
+              "Guardatemi! Sto girando!",
+              "Quella radio è più grande di casa nostra!",
+              "Quel telefono è un mattone. E non ha app.",
+              "Ci sta una canzone! Il futuro è arrivato!",
+              "(Bebè) Niente streaming. Aspetti una settimana per un episodio. Selvaggi.",
+              "Wilbur, il gatto è sulla palla da discoteca.",
+              "È lei la vera regina della disco!",
+              "La palla sta cadendo. Wilbur, premi!",
+              "Tesoro, credo che siamo sulla Luna.",
+              "Continua…"
+            ],
+            "ru": [
+              "Наконец-то. Десятилетие с хорошими причёсками.",
+              "Смотрите, дети. Папа был королём диско.",
+              "Папа, пожалуйста, хватит. Люди же видят.",
+              "Смотрите на меня! Я кручусь!",
+              "Это радио больше нашего дома!",
+              "Этот телефон — кирпич. И в нём нет приложений.",
+              "Сюда влезает одна песня! Будущее наступило!",
+              "(Малыш) Никакого стриминга. Неделю ждёшь одну серию. Дикари.",
+              "Уилбур, кошка на зеркальном шаре.",
+              "Вот она, настоящая королева диско!",
+              "Шар падает. Уилбур, жми!",
+              "Дорогая, кажется, мы на Луне.",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "أخيرًا. عقد فيه تسريحات جميلة.",
+              "شاهدوا يا أولاد. أبوكم كان ملك الديسكو.",
+              "أبي، أرجوك توقف. الناس يرونك.",
+              "انظروا إلي! أنا أدور!",
+              "هذا الراديو أكبر من بيتنا!",
+              "هذا الهاتف طوبة. وليس فيه تطبيقات.",
+              "يتسع لأغنية واحدة! المستقبل وصل!",
+              "(الرضيع) لا بث. تنتظر أسبوعًا كاملًا لحلقة واحدة. همج.",
+              "ويلبر، القطة فوق كرة المرايا.",
+              "إنها ملكة الديسكو الحقيقية!",
+              "الكرة تسقط. ويلبر، اضغطه!",
+              "عزيزتي، أظن أننا على القمر.",
+              "يتبع…"
+            ],
+            "hi": [
+              "आख़िरकार। अच्छे बालों वाला दशक।",
+              "देखो बच्चो। पापा डिस्को किंग थे।",
+              "पापा, प्लीज़ रुक जाइए। लोग देख रहे हैं।",
+              "मुझे देखो! मैं घूम रहा हूँ!",
+              "वह रेडियो हमारे घर से बड़ा है!",
+              "वह फ़ोन ईंट जैसा है। और उसमें ऐप भी नहीं।",
+              "इसमें एक गाना आ जाता है! भविष्य आ गया!",
+              "(बच्चा) स्ट्रीमिंग नहीं। एक एपिसोड के लिए पूरा हफ़्ता इंतज़ार। जंगली लोग।",
+              "विल्बर, बिल्ली मिरर बॉल पर है।",
+              "वही असली डिस्को क्वीन है!",
+              "गेंद गिर रही है। विल्बर, दबाओ!",
+              "जानू, लगता है हम चाँद पर हैं।",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "终于。一个发型好看的年代。",
+              "看好了，孩子们。爸爸当年是迪斯科之王。",
+              "爸爸，求你别跳了。大家都看着呢。",
+              "看我！我在转圈！",
+              "那台收音机比我们家还大！",
+              "那部手机像块砖头。还没有应用。",
+              "能装一首歌！未来到了！",
+              "（宝宝）没有流媒体。一集要等一整个星期。野蛮人。",
+              "威尔伯，猫在迪斯科球上。",
+              "它才是真正的迪斯科女王！",
+              "球要掉下来了。威尔伯，快按！",
+              "亲爱的，我想我们在月球上。",
+              "未完待续…"
+            ],
+            "ja": [
+              "やっと。髪型がすてきな時代ね。",
+              "見てろ、子どもたち。パパはディスコキングだったんだ。",
+              "パパ、やめて。みんな見てるから。",
+              "見て見て！回ってるよ！",
+              "あのラジカセ、うちの家より大きい！",
+              "あの電話、レンガみたい。アプリもないし。",
+              "一曲入るんだ！未来が来たぞ！",
+              "（赤ちゃん）配信なし。一話のために一週間待つ。野蛮だ。",
+              "ウィルバー、猫がミラーボールの上にいるわ。",
+              "あの子こそ本物のディスコクイーンだ！",
+              "ボールが落ちてくるわ。ウィルバー、押して！",
+              "ねえ、ここは月みたいだよ。",
+              "つづく…"
+            ],
+            "ko": [
+              "드디어. 머리 스타일이 멋진 시대네요.",
+              "잘 봐라, 얘들아. 아빠는 디스코 왕이었단다.",
+              "아빠, 제발 그만해요. 사람들이 봐요.",
+              "나 좀 봐요! 빙글빙글 돌아요!",
+              "저 라디오가 우리 집보다 커요!",
+              "저 전화기는 벽돌이야. 앱도 없고.",
+              "노래 한 곡이 들어가! 미래가 왔어!",
+              "(아기) 스트리밍이 없어. 한 편 보려고 일주일을 기다려. 야만인들.",
+              "윌버, 고양이가 미러볼 위에 있어요.",
+              "쟤가 진짜 디스코 여왕이지!",
+              "볼이 떨어져요. 윌버, 눌러요!",
+              "여보, 우리 달에 온 것 같아.",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Akhirnya. Zaman dengan rambut bagus.",
+              "Lihat ini, anak-anak. Ayah dulu raja disko.",
+              "Ayah, tolong berhenti. Orang-orang melihat.",
+              "Lihat aku! Aku berputar!",
+              "Radio itu lebih besar dari rumah kita!",
+              "Ponsel itu seperti batu bata. Dan tidak ada aplikasinya.",
+              "Muat satu lagu! Masa depan sudah tiba!",
+              "(Bayi) Tidak ada streaming. Menunggu seminggu untuk satu episode. Biadab.",
+              "Wilbur, kucingnya ada di bola disko.",
+              "Dialah ratu disko yang sebenarnya!",
+              "Bolanya jatuh. Wilbur, tekan!",
+              "Sayang, sepertinya kita di Bulan.",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Cuối cùng. Một thập niên có tóc đẹp.",
+              "Xem này các con. Bố từng là vua disco.",
+              "Bố ơi, dừng lại đi. Mọi người nhìn thấy đấy.",
+              "Nhìn con này! Con đang xoay!",
+              "Cái đài kia to hơn cả nhà mình!",
+              "Điện thoại đó như cục gạch. Lại không có ứng dụng.",
+              "Chứa được một bài hát! Tương lai đến rồi!",
+              "(Em bé) Không có xem trực tuyến. Chờ cả tuần cho một tập. Dã man.",
+              "Wilbur, con mèo đang ở trên quả cầu gương.",
+              "Nó mới là nữ hoàng disco thật sự!",
+              "Quả cầu đang rơi. Wilbur, bấm đi!",
+              "Mình ơi, hình như ta đang ở trên Mặt Trăng.",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "অবশেষে। ভালো চুলের একটা দশক।",
+              "দেখো বাচ্চারা। বাবা ডিস্কো কিং ছিল।",
+              "বাবা, প্লিজ থামো। লোকে দেখছে।",
+              "আমাকে দেখো! আমি ঘুরছি!",
+              "ওই রেডিওটা আমাদের বাড়ির চেয়েও বড়!",
+              "ওই ফোনটা একটা ইট। আর কোনো অ্যাপও নেই।",
+              "এতে একটা গান ধরে! ভবিষ্যৎ এসে গেছে!",
+              "(শিশু) স্ট্রিমিং নেই। একটা পর্বের জন্য পুরো সপ্তাহ অপেক্ষা। বর্বর।",
+              "উইলবার, বিড়ালটা মিরর বলের ওপর।",
+              "ও-ই আসল ডিস্কো কুইন!",
+              "বলটা পড়ে যাচ্ছে। উইলবার, টিপো!",
+              "ওগো, মনে হচ্ছে আমরা চাঁদে।",
+              "চলবে…"
+            ],
+            "ur": [
+              "آخرکار۔ اچھے بالوں والی دہائی۔",
+              "دیکھو بچو۔ ابو ڈسکو کنگ تھے۔",
+              "ابو، پلیز رک جائیں۔ لوگ دیکھ رہے ہیں۔",
+              "مجھے دیکھو! میں گھوم رہا ہوں!",
+              "وہ ریڈیو ہمارے گھر سے بڑا ہے!",
+              "وہ فون اینٹ ہے۔ اور اس میں ایپس بھی نہیں۔",
+              "اس میں ایک گانا آ جاتا ہے! مستقبل آ گیا!",
+              "(بچہ) اسٹریمنگ نہیں۔ ایک قسط کے لیے پورا ہفتہ انتظار۔ وحشی۔",
+              "ولبر، بلی آئینے والے گولے پر ہے۔",
+              "وہی اصلی ڈسکو کوئین ہے!",
+              "گولا گر رہا ہے۔ ولبر، دباؤ!",
+              "جان، لگتا ہے ہم چاند پر ہیں۔",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "शेवटी. चांगल्या केसांचं दशक.",
+              "बघा मुलांनो. बाबा डिस्को किंग होते.",
+              "बाबा, कृपया थांबा. लोक बघत आहेत.",
+              "माझ्याकडे बघा! मी गरगर फिरतोय!",
+              "तो रेडिओ आपल्या घरापेक्षा मोठा आहे!",
+              "तो फोन वीट आहे. आणि त्यात ॲप्स नाहीत.",
+              "यात एक गाणं मावतं! भविष्य आलं!",
+              "(बाळ) स्ट्रीमिंग नाही. एका भागासाठी आठवडाभर वाट बघायची. रानटी लोक.",
+              "विल्बर, मांजर मिरर बॉलवर आहे.",
+              "तीच खरी डिस्को क्वीन आहे!",
+              "बॉल पडतोय. विल्बर, दाब!",
+              "अगं, मला वाटतं आपण चंद्रावर आहोत.",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "చివరికి. మంచి జుట్టు ఉన్న దశాబ్దం.",
+              "చూడండి పిల్లలూ. నాన్న డిస్కో కింగ్.",
+              "నాన్నా, ప్లీజ్ ఆపండి. జనం చూస్తున్నారు.",
+              "నన్ను చూడండి! నేను తిరుగుతున్నా!",
+              "ఆ రేడియో మన ఇంటి కంటే పెద్దది!",
+              "ఆ ఫోన్ ఇటుకలా ఉంది. యాప్‌లు కూడా లేవు.",
+              "ఇందులో ఒక పాట పడుతుంది! భవిష్యత్తు వచ్చేసింది!",
+              "(పాపాయి) స్ట్రీమింగ్ లేదు. ఒక ఎపిసోడ్ కోసం వారం రోజులు ఎదురుచూపు. అనాగరికులు.",
+              "విల్బర్, పిల్లి మిర్రర్ బాల్ మీద ఉంది.",
+              "అదే అసలైన డిస్కో క్వీన్!",
+              "బాల్ పడిపోతోంది. విల్బర్, నొక్కు!",
+              "డియర్, మనం చంద్రుడి మీద ఉన్నట్టున్నాం.",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "கடைசியாக. அழகான முடி இருந்த காலம்.",
+              "பாருங்கள் குழந்தைகளே. அப்பா டிஸ்கோ ராஜா.",
+              "அப்பா, தயவுசெய்து நிறுத்துங்கள். மக்கள் பார்க்கிறார்கள்.",
+              "என்னைப் பாருங்கள்! நான் சுற்றுகிறேன்!",
+              "அந்த ரேடியோ நம் வீட்டை விடப் பெரியது!",
+              "அந்த போன் ஒரு செங்கல். ஆப்களும் இல்லை.",
+              "இதில் ஒரு பாடல் அடங்கும்! எதிர்காலம் வந்துவிட்டது!",
+              "(குழந்தை) ஸ்ட்ரீமிங் இல்லை. ஒரு எபிசோடுக்கு ஒரு வாரம் காத்திருப்பு. காட்டுமிராண்டிகள்.",
+              "வில்பர், பூனை கண்ணாடிப் பந்தின் மேல் இருக்கிறது.",
+              "அவள்தான் உண்மையான டிஸ்கோ ராணி!",
+              "பந்து விழுகிறது. வில்பர், அழுத்து!",
+              "அன்பே, நாம் நிலவில் இருக்கிறோம் என்று நினைக்கிறேன்.",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "7": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              10.55,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              51.87,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "The Moon! Hello, Mister Astronaut!",
+              "Wilbur, we just ruined the first Moon landing.",
+              "Nonsense! We made it better. Say cheese!",
+              "One small step for man. One giant mess for Dad.",
+              "We are flying! I am a balloon!",
+              "I have not felt this light since nineteen eighty!",
+              "Wilbur, the cat is floating away.",
+              "(Baby) Humans reached the Moon before inventing wheels on suitcases. Think about it.",
+              "Finally. One bar of signal. From Earth.",
+              "Let us plant our own flag! Use the cushion!",
+              "He is calling Houston. Wilbur, the button!",
+              "Dad. That is a lion. A real one.",
+              "To be continued…"
+            ],
+            "tr": [
+              "Ay! Merhaba Bay Astronot!",
+              "Wilbur, ilk Ay inişini mahvettik.",
+              "Saçmalama! Daha güzel yaptık. Gülümseyin!",
+              "İnsan için küçük bir adım. Babam için dev bir rezalet.",
+              "Uçuyoruz! Ben bir balonum!",
+              "Bin dokuz yüz seksenden beri bu kadar hafif olmamıştım!",
+              "Wilbur, kedi uçup gidiyor.",
+              "(Bebek) İnsanlar tekerlekli bavuldan önce Ay'a gitti. Bir düşünün.",
+              "Nihayet. Bir çubuk sinyal. Dünya'dan.",
+              "Kendi bayrağımızı dikelim! Minderi kullan!",
+              "Houston'ı arıyor. Wilbur, düğme!",
+              "Baba. O bir aslan. Gerçek aslan.",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Der Mond! Hallo, Herr Astronaut!",
+              "Wilbur, wir haben gerade die erste Mondlandung ruiniert.",
+              "Unsinn! Wir haben sie verbessert. Bitte lächeln!",
+              "Ein kleiner Schritt für den Menschen. Ein riesiges Chaos für Papa.",
+              "Wir fliegen! Ich bin ein Luftballon!",
+              "So leicht war ich seit neunzehnhundertachtzig nicht mehr!",
+              "Wilbur, die Katze schwebt davon.",
+              "(Baby) Die Menschen waren auf dem Mond, bevor sie Rollkoffer erfanden. Denkt mal nach.",
+              "Endlich. Ein Balken Empfang. Von der Erde.",
+              "Hissen wir unsere eigene Flagge! Nimm das Kissen!",
+              "Er ruft Houston an. Wilbur, der Knopf!",
+              "Papa. Das ist ein Löwe. Ein echter.",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "La Lune ! Bonjour, monsieur l'astronaute !",
+              "Wilbur, on vient de gâcher le premier pas sur la Lune.",
+              "N'importe quoi ! On l'a amélioré. Souriez !",
+              "Un petit pas pour l'homme. Un énorme bazar pour papa.",
+              "On vole ! Je suis un ballon !",
+              "Je ne me suis pas senti aussi léger depuis mille neuf cent quatre-vingt !",
+              "Wilbur, le chat s'envole.",
+              "(Bébé) L'homme est allé sur la Lune avant d'inventer la valise à roulettes. Réfléchissez.",
+              "Enfin. Une barre de réseau. Depuis la Terre.",
+              "Plantons notre drapeau ! Prends le coussin !",
+              "Il appelle Houston. Wilbur, le bouton !",
+              "Papa. C'est un lion. Un vrai.",
+              "À suivre…"
+            ],
+            "es": [
+              "¡La Luna! ¡Hola, señor astronauta!",
+              "Wilbur, acabamos de arruinar la primera llegada a la Luna.",
+              "¡Tonterías! La mejoramos. ¡Sonrían!",
+              "Un pequeño paso para el hombre. Un desastre gigante para papá.",
+              "¡Estamos volando! ¡Soy un globo!",
+              "¡No me sentía tan ligero desde mil novecientos ochenta!",
+              "Wilbur, el gato se va flotando.",
+              "(Bebé) El hombre llegó a la Luna antes de inventar las maletas con ruedas. Piénsenlo.",
+              "Por fin. Una rayita de señal. Desde la Tierra.",
+              "¡Plantemos nuestra propia bandera! ¡Usa el cojín!",
+              "Está llamando a Houston. ¡Wilbur, el botón!",
+              "Papá. Eso es un león. Uno de verdad.",
+              "Continuará…"
+            ],
+            "pt": [
+              "A Lua! Olá, senhor astronauta!",
+              "Wilbur, acabamos de estragar o primeiro pouso na Lua.",
+              "Bobagem! Nós melhoramos. Digam xis!",
+              "Um pequeno passo para o homem. Uma bagunça gigante para o papai.",
+              "Estamos voando! Eu sou um balão!",
+              "Não me sinto tão leve desde mil novecentos e oitenta!",
+              "Wilbur, o gato está flutuando para longe.",
+              "(Bebê) O homem chegou à Lua antes de inventar mala com rodinhas. Pensem nisso.",
+              "Finalmente. Uma barrinha de sinal. Da Terra.",
+              "Vamos fincar nossa própria bandeira! Use a almofada!",
+              "Ele está ligando para Houston. Wilbur, o botão!",
+              "Pai. Aquilo é um leão. De verdade.",
+              "Continua…"
+            ],
+            "it": [
+              "La Luna! Salve, signor astronauta!",
+              "Wilbur, abbiamo appena rovinato il primo sbarco sulla Luna.",
+              "Sciocchezze! L'abbiamo migliorato. Sorridete!",
+              "Un piccolo passo per l'uomo. Un gigantesco pasticcio per papà.",
+              "Stiamo volando! Sono un palloncino!",
+              "Non mi sentivo così leggero dal millenovecentottanta!",
+              "Wilbur, il gatto sta volando via.",
+              "(Bebè) L'uomo è arrivato sulla Luna prima di inventare le valigie con le ruote. Pensateci.",
+              "Finalmente. Una tacca di segnale. Dalla Terra.",
+              "Piantiamo la nostra bandiera! Usa il cuscino!",
+              "Sta chiamando Houston. Wilbur, il pulsante!",
+              "Papà. Quello è un leone. Vero.",
+              "Continua…"
+            ],
+            "ru": [
+              "Луна! Здравствуйте, мистер астронавт!",
+              "Уилбур, мы только что испортили первую высадку на Луну.",
+              "Ерунда! Мы её улучшили. Улыбочку!",
+              "Маленький шаг для человека. Гигантский бардак для папы.",
+              "Мы летим! Я воздушный шарик!",
+              "Я не был таким лёгким с тысяча девятьсот восьмидесятого!",
+              "Уилбур, кошка улетает.",
+              "(Малыш) Люди долетели до Луны раньше, чем придумали чемодан на колёсиках. Задумайтесь.",
+              "Наконец-то. Одна палочка сети. С Земли.",
+              "Поставим свой флаг! Бери подушку!",
+              "Он звонит в Хьюстон. Уилбур, кнопка!",
+              "Папа. Это лев. Настоящий.",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "القمر! مرحبًا يا سيد رائد الفضاء!",
+              "ويلبر، لقد أفسدنا للتو أول هبوط على القمر.",
+              "هراء! جعلناه أفضل. ابتسموا!",
+              "خطوة صغيرة للإنسان. فوضى عملاقة لأبي.",
+              "نحن نطير! أنا بالون!",
+              "لم أشعر بهذه الخفة منذ عام ألف وتسعمئة وثمانين!",
+              "ويلبر، القطة تطفو بعيدًا.",
+              "(الرضيع) وصل البشر إلى القمر قبل اختراع حقائب بعجلات. فكروا في ذلك.",
+              "أخيرًا. شرطة إشارة واحدة. من الأرض.",
+              "لنغرس علمنا! استخدم الوسادة!",
+              "إنه يتصل بهيوستن. ويلبر، الزر!",
+              "أبي. هذا أسد. أسد حقيقي.",
+              "يتبع…"
+            ],
+            "hi": [
+              "चाँद! नमस्ते अंतरिक्ष यात्री जी!",
+              "विल्बर, हमने अभी पहली चंद्र लैंडिंग बिगाड़ दी।",
+              "बकवास! हमने इसे बेहतर बनाया। मुस्कुराओ!",
+              "इंसान के लिए एक छोटा क़दम। पापा के लिए एक बड़ी गड़बड़।",
+              "हम उड़ रहे हैं! मैं गुब्बारा हूँ!",
+              "उन्नीस सौ अस्सी के बाद मैं इतना हल्का कभी नहीं लगा!",
+              "विल्बर, बिल्ली उड़कर दूर जा रही है।",
+              "(बच्चा) इंसान पहियों वाले सूटकेस से पहले चाँद पर पहुँच गया। ज़रा सोचो।",
+              "आख़िरकार। सिग्नल की एक डंडी। धरती से।",
+              "चलो अपना झंडा गाड़ें! कुशन लगाओ!",
+              "वह ह्यूस्टन को बुला रहा है। विल्बर, बटन!",
+              "पापा। वह शेर है। असली वाला।",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "月球！你好，宇航员先生！",
+              "威尔伯，我们刚刚毁了第一次登月。",
+              "胡说！我们让它更精彩了。笑一个！",
+              "人类的一小步。爸爸的一大团糟。",
+              "我们在飞！我是气球！",
+              "从一九八零年起我就没这么轻过！",
+              "威尔伯，猫飘走了。",
+              "（宝宝）人类先登上月球，后来才发明带轮子的行李箱。想想吧。",
+              "终于。一格信号。来自地球。",
+              "插上我们自己的旗子！用靠垫！",
+              "他在呼叫休斯敦。威尔伯，按钮！",
+              "爸爸。那是狮子。真的狮子。",
+              "未完待续…"
+            ],
+            "ja": [
+              "月だ！こんにちは、宇宙飛行士さん！",
+              "ウィルバー、最初の月面着陸を台無しにしたわよ。",
+              "とんでもない！もっと良くしたんだ。はい、チーズ！",
+              "人類にとっては小さな一歩。パパにとっては大きな大失敗。",
+              "飛んでる！ぼく風船だ！",
+              "こんなに体が軽いのは千九百八十年以来だ！",
+              "ウィルバー、猫が飛んでいくわ。",
+              "（赤ちゃん）人類は車輪付きスーツケースより先に月へ行った。考えてみて。",
+              "やっと。アンテナ一本。地球から。",
+              "うちの旗を立てよう！クッションを使え！",
+              "ヒューストンに連絡してるわ。ウィルバー、ボタン！",
+              "パパ。あれライオン。本物の。",
+              "つづく…"
+            ],
+            "ko": [
+              "달이다! 안녕하세요, 우주비행사 아저씨!",
+              "윌버, 우리가 방금 첫 달 착륙을 망쳤어요.",
+              "무슨 소리! 더 멋지게 만들었지. 자, 치즈!",
+              "인간에게는 작은 한 걸음. 아빠에게는 거대한 사고.",
+              "우리 날고 있어요! 난 풍선이다!",
+              "천구백팔십 년 이후로 이렇게 가벼운 건 처음이야!",
+              "윌버, 고양이가 떠내려가요.",
+              "(아기) 인류는 바퀴 달린 여행 가방보다 먼저 달에 갔어. 생각해 봐.",
+              "드디어. 신호 한 칸. 지구에서.",
+              "우리 깃발을 꽂자! 쿠션을 써!",
+              "휴스턴에 연락하고 있어요. 윌버, 버튼!",
+              "아빠. 저거 사자예요. 진짜 사자.",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Bulan! Halo, Pak Astronaut!",
+              "Wilbur, kita baru saja merusak pendaratan pertama di Bulan.",
+              "Omong kosong! Kita membuatnya lebih bagus. Senyum!",
+              "Satu langkah kecil bagi manusia. Satu kekacauan besar bagi Ayah.",
+              "Kita terbang! Aku balon!",
+              "Aku belum pernah seringan ini sejak tahun delapan puluh!",
+              "Wilbur, kucingnya melayang pergi.",
+              "(Bayi) Manusia sampai ke Bulan sebelum menemukan koper beroda. Coba pikirkan.",
+              "Akhirnya. Satu garis sinyal. Dari Bumi.",
+              "Ayo tancapkan bendera kita sendiri! Pakai bantalnya!",
+              "Dia menelepon Houston. Wilbur, tombolnya!",
+              "Ayah. Itu singa. Singa sungguhan.",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Mặt Trăng! Chào chú phi hành gia!",
+              "Wilbur, mình vừa phá hỏng lần đầu đáp xuống Mặt Trăng.",
+              "Vớ vẩn! Mình làm nó hay hơn. Cười lên nào!",
+              "Một bước nhỏ của con người. Một mớ hỗn độn khổng lồ của bố.",
+              "Mình đang bay! Con là quả bóng bay!",
+              "Từ năm một chín tám mươi bố chưa thấy nhẹ thế này!",
+              "Wilbur, con mèo đang trôi đi mất.",
+              "(Em bé) Con người lên Mặt Trăng trước khi nghĩ ra vali có bánh xe. Nghĩ mà xem.",
+              "Cuối cùng. Một vạch sóng. Từ Trái Đất.",
+              "Cắm cờ của nhà mình đi! Dùng cái gối!",
+              "Chú ấy đang gọi Houston. Wilbur, cái nút!",
+              "Bố. Đó là sư tử. Sư tử thật.",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "চাঁদ! নমস্কার মহাকাশচারী মশাই!",
+              "উইলবার, আমরা এইমাত্র প্রথম চন্দ্র অবতরণ নষ্ট করলাম।",
+              "বাজে কথা! আমরা এটাকে আরও ভালো করেছি। হাসো!",
+              "মানুষের জন্য একটা ছোট পদক্ষেপ। বাবার জন্য একটা বিশাল গোলমাল।",
+              "আমরা উড়ছি! আমি একটা বেলুন!",
+              "উনিশশো আশির পর এত হালকা লাগেনি!",
+              "উইলবার, বিড়ালটা ভেসে চলে যাচ্ছে।",
+              "(শিশু) চাকাওয়ালা স্যুটকেসের আগেই মানুষ চাঁদে পৌঁছেছিল। ভেবে দেখো।",
+              "অবশেষে। সিগন্যালের একটা দাগ। পৃথিবী থেকে।",
+              "চলো নিজেদের পতাকা পুঁতি! কুশনটা লাগাও!",
+              "উনি হিউস্টনকে ডাকছেন। উইলবার, বোতাম!",
+              "বাবা। ওটা সিংহ। সত্যিকারের।",
+              "চলবে…"
+            ],
+            "ur": [
+              "چاند! سلام خلاباز صاحب!",
+              "ولبر، ہم نے ابھی چاند پر پہلی لینڈنگ خراب کر دی۔",
+              "فضول بات! ہم نے اسے بہتر بنایا۔ مسکراؤ!",
+              "انسان کے لیے ایک چھوٹا قدم۔ ابو کے لیے ایک بڑی گڑبڑ۔",
+              "ہم اڑ رہے ہیں! میں غبارہ ہوں!",
+              "انیس سو اسّی کے بعد اتنا ہلکا کبھی محسوس نہیں کیا!",
+              "ولبر، بلی تیرتی ہوئی دور جا رہی ہے۔",
+              "(بچہ) انسان پہیوں والے سوٹ کیس سے پہلے چاند پر پہنچ گیا۔ ذرا سوچو۔",
+              "آخرکار۔ سگنل کی ایک لکیر۔ زمین سے۔",
+              "چلو اپنا جھنڈا گاڑیں! کشن لگاؤ!",
+              "وہ ہیوسٹن کو بلا رہا ہے۔ ولبر، بٹن!",
+              "ابو۔ وہ شیر ہے۔ اصلی والا۔",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "चंद्र! नमस्कार अंतराळवीर काका!",
+              "विल्बर, आपण आत्ताच पहिलं चंद्रावतरण बिघडवलं.",
+              "काहीतरीच! आपण ते अजून छान केलं. हसा!",
+              "माणसासाठी एक छोटं पाऊल. बाबांसाठी एक मोठा गोंधळ.",
+              "आपण उडतोय! मी फुगा आहे!",
+              "एकोणीसशे ऐंशीनंतर मला इतकं हलकं कधी वाटलं नाही!",
+              "विल्बर, मांजर तरंगत दूर चाललंय.",
+              "(बाळ) चाकांच्या सुटकेसआधी माणूस चंद्रावर पोहोचला. विचार करा.",
+              "शेवटी. सिग्नलची एक काडी. पृथ्वीवरून.",
+              "चला आपला झेंडा रोवू या! उशी वापर!",
+              "तो ह्यूस्टनला बोलावतोय. विल्बर, बटण!",
+              "बाबा. तो सिंह आहे. खराखुरा.",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "చంద్రుడు! నమస్కారం వ్యోమగామి గారూ!",
+              "విల్బర్, మనం ఇప్పుడే మొదటి చంద్ర ల్యాండింగ్‌ను చెడగొట్టాం.",
+              "ఊరుకో! మనం దాన్ని ఇంకా బాగు చేశాం. నవ్వండి!",
+              "మనిషికి ఒక చిన్న అడుగు. నాన్నకు ఒక పెద్ద గందరగోళం.",
+              "మనం ఎగురుతున్నాం! నేను బెలూన్‌ని!",
+              "పంతొమ్మిది వందల ఎనభై తర్వాత ఇంత తేలికగా ఎప్పుడూ అనిపించలేదు!",
+              "విల్బర్, పిల్లి తేలుతూ వెళ్లిపోతోంది.",
+              "(పాపాయి) చక్రాల సూట్‌కేస్ కనిపెట్టక ముందే మనిషి చంద్రుడిని చేరాడు. ఆలోచించండి.",
+              "చివరికి. ఒక్క గీత సిగ్నల్. భూమి నుంచి.",
+              "మన జెండా పాతుదాం! దిండు వాడు!",
+              "అతను హ్యూస్టన్‌కు కాల్ చేస్తున్నాడు. విల్బర్, బటన్!",
+              "నాన్నా. అది సింహం. నిజమైనది.",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "நிலா! வணக்கம் விண்வெளி வீரரே!",
+              "வில்பர், முதல் நிலவுத் தரையிறக்கத்தை நாம் இப்போதுதான் கெடுத்தோம்.",
+              "சும்மா இரு! நாம் அதை இன்னும் சிறப்பாக்கினோம். சிரியுங்கள்!",
+              "மனிதனுக்கு ஒரு சிறிய அடி. அப்பாவுக்கு ஒரு பெரிய குழப்பம்.",
+              "நாம் பறக்கிறோம்! நான் ஒரு பலூன்!",
+              "ஆயிரத்து தொள்ளாயிரத்து எண்பதுக்குப் பிறகு இவ்வளவு லேசாக உணர்ந்ததில்லை!",
+              "வில்பர், பூனை மிதந்து போகிறது.",
+              "(குழந்தை) சக்கரம் வைத்த பெட்டிக்கு முன்பே மனிதன் நிலவை அடைந்தான். யோசியுங்கள்.",
+              "கடைசியாக. ஒரு கோடு சிக்னல். பூமியிலிருந்து.",
+              "நம் கொடியை நடுவோம்! தலையணையைப் பயன்படுத்து!",
+              "அவர் ஹூஸ்டனை அழைக்கிறார். வில்பர், பொத்தான்!",
+              "அப்பா. அது சிங்கம். உண்மையானது.",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "8": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              6.33,
+              10.05
+            ],
+            [
+              10.55,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              32.26,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              51.87,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Hello, Rome! What a lovely stadium!",
+              "Nice kitty! Our cat is smaller!",
+              "Wilbur, the lion is looking at your belly.",
+              "The gladiator wants a selfie. Without a phone.",
+              "Look, the emperor likes us! Thumbs sideways!",
+              "Sideways is not good, Wilbur.",
+              "Turn it up! Up! Like a video!",
+              "(Baby) Thumbs up, thumbs down. Two thousand years later, same app.",
+              "He is giving us one star. Classic.",
+              "Wait! I can pay in future money!",
+              "The lion is hungry, Wilbur. Button!",
+              "Robots! Flying cars! This is the best day ever!",
+              "To be continued…"
+            ],
+            "tr": [
+              "Merhaba Roma! Ne güzel bir stadyum!",
+              "Tatlı kedicik! Bizim kedi daha küçük!",
+              "Wilbur, aslan göbeğine bakıyor.",
+              "Gladyatör selfie istiyor. Telefonsuz.",
+              "Bakın, imparator bizi sevdi! Başparmak yana!",
+              "Yana iyi değil Wilbur.",
+              "Yukarı çevir! Yukarı! Video gibi!",
+              "(Bebek) Başparmak yukarı, başparmak aşağı. İki bin yıl sonra aynı uygulama.",
+              "Bize tek yıldız veriyor. Klasik.",
+              "Durun! Geleceğin parasıyla ödeyebilirim!",
+              "Aslan aç Wilbur. Düğme!",
+              "Robotlar! Uçan arabalar! Hayatımın en güzel günü!",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Hallo, Rom! Was für ein schönes Stadion!",
+              "Liebes Kätzchen! Unsere Katze ist kleiner!",
+              "Wilbur, der Löwe schaut auf deinen Bauch.",
+              "Der Gladiator will ein Selfie. Ohne Handy.",
+              "Schaut, der Kaiser mag uns! Daumen seitwärts!",
+              "Seitwärts ist nicht gut, Wilbur.",
+              "Dreh ihn hoch! Hoch! Wie bei einem Video!",
+              "(Baby) Daumen hoch, Daumen runter. Zweitausend Jahre später dieselbe App.",
+              "Er gibt uns einen Stern. Klassiker.",
+              "Wartet! Ich kann mit Zukunftsgeld zahlen!",
+              "Der Löwe hat Hunger, Wilbur. Knopf!",
+              "Roboter! Fliegende Autos! Der beste Tag aller Zeiten!",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Bonjour, Rome ! Quel joli stade !",
+              "Gentil minou ! Notre chat est plus petit !",
+              "Wilbur, le lion regarde ton ventre.",
+              "Le gladiateur veut un selfie. Sans téléphone.",
+              "Regardez, l'empereur nous aime ! Pouce sur le côté !",
+              "Sur le côté, ce n'est pas bon, Wilbur.",
+              "Tourne-le vers le haut ! Comme pour une vidéo !",
+              "(Bébé) Pouce en haut, pouce en bas. Deux mille ans plus tard, la même appli.",
+              "Il nous met une étoile. Classique.",
+              "Attendez ! Je peux payer avec l'argent du futur !",
+              "Le lion a faim, Wilbur. Le bouton !",
+              "Des robots ! Des voitures volantes ! Le plus beau jour de ma vie !",
+              "À suivre…"
+            ],
+            "es": [
+              "¡Hola, Roma! ¡Qué estadio tan bonito!",
+              "¡Gatito lindo! ¡Nuestro gato es más pequeño!",
+              "Wilbur, el león te está mirando la barriga.",
+              "El gladiador quiere una selfi. Sin teléfono.",
+              "¡Miren, le caemos bien al emperador! ¡Pulgar de lado!",
+              "De lado no es bueno, Wilbur.",
+              "¡Súbelo! ¡Arriba! ¡Como en un video!",
+              "(Bebé) Pulgar arriba, pulgar abajo. Dos mil años después, la misma app.",
+              "Nos está dando una estrella. Típico.",
+              "¡Esperen! ¡Puedo pagar con dinero del futuro!",
+              "El león tiene hambre, Wilbur. ¡El botón!",
+              "¡Robots! ¡Autos voladores! ¡El mejor día de mi vida!",
+              "Continuará…"
+            ],
+            "pt": [
+              "Olá, Roma! Que estádio lindo!",
+              "Gatinho bonito! Nosso gato é menor!",
+              "Wilbur, o leão está olhando para a sua barriga.",
+              "O gladiador quer uma selfie. Sem celular.",
+              "Olhem, o imperador gostou da gente! Polegar de lado!",
+              "De lado não é bom, Wilbur.",
+              "Vira pra cima! Pra cima! Como num vídeo!",
+              "(Bebê) Polegar pra cima, polegar pra baixo. Dois mil anos depois, o mesmo aplicativo.",
+              "Ele está nos dando uma estrela. Clássico.",
+              "Esperem! Posso pagar com dinheiro do futuro!",
+              "O leão está com fome, Wilbur. Botão!",
+              "Robôs! Carros voadores! O melhor dia de todos!",
+              "Continua…"
+            ],
+            "it": [
+              "Salve, Roma! Che bello stadio!",
+              "Bel micio! Il nostro gatto è più piccolo!",
+              "Wilbur, il leone ti sta guardando la pancia.",
+              "Il gladiatore vuole un selfie. Senza telefono.",
+              "Guardate, piacciamo all'imperatore! Pollice di lato!",
+              "Di lato non è un buon segno, Wilbur.",
+              "Giralo in su! In su! Come per un video!",
+              "(Bebè) Pollice su, pollice giù. Duemila anni dopo, la stessa app.",
+              "Ci sta dando una stella. Classico.",
+              "Aspettate! Posso pagare con i soldi del futuro!",
+              "Il leone ha fame, Wilbur. Pulsante!",
+              "Robot! Macchine volanti! Il giorno più bello di sempre!",
+              "Continua…"
+            ],
+            "ru": [
+              "Привет, Рим! Какой красивый стадион!",
+              "Хорошая киска! Наша кошка поменьше!",
+              "Уилбур, лев смотрит на твой живот.",
+              "Гладиатор хочет селфи. Без телефона.",
+              "Смотрите, мы нравимся императору! Палец вбок!",
+              "Вбок — это нехорошо, Уилбур.",
+              "Поверни вверх! Вверх! Как под видео!",
+              "(Малыш) Палец вверх, палец вниз. Две тысячи лет спустя — то же приложение.",
+              "Он ставит нам одну звезду. Классика.",
+              "Подождите! Я заплачу деньгами из будущего!",
+              "Лев голодный, Уилбур. Кнопка!",
+              "Роботы! Летающие машины! Лучший день в жизни!",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "مرحبًا يا روما! يا له من ملعب جميل!",
+              "قطة لطيفة! قطتنا أصغر!",
+              "ويلبر، الأسد ينظر إلى بطنك.",
+              "المصارع يريد صورة سيلفي. بدون هاتف.",
+              "انظروا، الإمبراطور يحبنا! الإبهام إلى الجانب!",
+              "إلى الجانب ليس جيدًا يا ويلبر.",
+              "ارفعه! إلى الأعلى! مثل الفيديو!",
+              "(الرضيع) إبهام للأعلى، إبهام للأسفل. بعد ألفي سنة، التطبيق نفسه.",
+              "يعطينا نجمة واحدة. كالعادة.",
+              "انتظروا! أستطيع الدفع بنقود المستقبل!",
+              "الأسد جائع يا ويلبر. الزر!",
+              "روبوتات! سيارات طائرة! هذا أفضل يوم على الإطلاق!",
+              "يتبع…"
+            ],
+            "hi": [
+              "नमस्ते रोम! कितना सुंदर स्टेडियम है!",
+              "प्यारी बिल्ली! हमारी बिल्ली छोटी है!",
+              "विल्बर, शेर तुम्हारे पेट को देख रहा है।",
+              "ग्लैडिएटर सेल्फ़ी चाहता है। बिना फ़ोन के।",
+              "देखो, सम्राट को हम पसंद आए! अँगूठा तिरछा!",
+              "तिरछा अच्छा नहीं है, विल्बर।",
+              "ऊपर करो! ऊपर! वीडियो की तरह!",
+              "(बच्चा) अँगूठा ऊपर, अँगूठा नीचे। दो हज़ार साल बाद भी वही ऐप।",
+              "वह हमें एक स्टार दे रहा है। वही पुरानी बात।",
+              "रुको! मैं भविष्य के पैसों से दे सकता हूँ!",
+              "शेर भूखा है, विल्बर। बटन!",
+              "रोबोट! उड़ने वाली कारें! यह अब तक का सबसे अच्छा दिन है!",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "你好，罗马！多漂亮的体育场！",
+              "乖猫咪！我们的猫小一点！",
+              "威尔伯，狮子在看你的肚子。",
+              "角斗士想自拍。可是没有手机。",
+              "看，皇帝喜欢我们！拇指朝旁边！",
+              "朝旁边可不好，威尔伯。",
+              "往上转！往上！像给视频点赞那样！",
+              "（宝宝）拇指朝上，拇指朝下。两千年后，还是同一个应用。",
+              "他给了我们一星。老套路。",
+              "等等！我可以用未来的钱付账！",
+              "狮子饿了，威尔伯。按钮！",
+              "机器人！飞行汽车！这是最棒的一天！",
+              "未完待续…"
+            ],
+            "ja": [
+              "こんにちは、ローマ！すてきなスタジアムですね！",
+              "いい子だね！うちの猫はもっと小さいよ！",
+              "ウィルバー、ライオンがあなたのお腹を見てるわ。",
+              "剣闘士が自撮りしたいって。スマホなしで。",
+              "見ろ、皇帝に気に入られた！親指が横だ！",
+              "横は良くないのよ、ウィルバー。",
+              "上に向けて！上！動画みたいに！",
+              "（赤ちゃん）親指を上、親指を下。二千年後も同じアプリ。",
+              "星一つをつけられてる。お決まりね。",
+              "待って！未来のお金で払えます！",
+              "ライオンはお腹が空いてるわ、ウィルバー。ボタン！",
+              "ロボット！空飛ぶ車！人生最高の日だ！",
+              "つづく…"
+            ],
+            "ko": [
+              "안녕, 로마! 정말 멋진 경기장이네요!",
+              "착한 야옹이! 우리 고양이는 더 작아요!",
+              "윌버, 사자가 당신 배를 보고 있어요.",
+              "검투사가 셀카를 찍고 싶대요. 휴대폰도 없이.",
+              "봐, 황제가 우릴 좋아해! 엄지가 옆으로!",
+              "옆은 좋은 게 아니에요, 윌버.",
+              "위로 올려요! 위로! 영상처럼요!",
+              "(아기) 엄지 척, 엄지 아래. 이천 년이 지나도 같은 앱.",
+              "별 하나 주고 있네요. 뻔하죠.",
+              "잠깐! 미래의 돈으로 낼 수 있어요!",
+              "사자가 배고파요, 윌버. 버튼!",
+              "로봇이다! 날아다니는 차! 최고의 날이야!",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Halo, Roma! Stadionnya bagus sekali!",
+              "Kucing manis! Kucing kami lebih kecil!",
+              "Wilbur, singanya menatap perutmu.",
+              "Gladiatornya mau selfie. Tanpa ponsel.",
+              "Lihat, kaisar suka kita! Jempol ke samping!",
+              "Ke samping itu tidak bagus, Wilbur.",
+              "Naikkan! Ke atas! Seperti di video!",
+              "(Bayi) Jempol naik, jempol turun. Dua ribu tahun kemudian, aplikasinya sama.",
+              "Dia memberi kita bintang satu. Klasik.",
+              "Tunggu! Aku bisa bayar pakai uang masa depan!",
+              "Singanya lapar, Wilbur. Tombol!",
+              "Robot! Mobil terbang! Ini hari terbaik!",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Xin chào Rome! Sân vận động đẹp quá!",
+              "Mèo ngoan! Mèo nhà cháu nhỏ hơn!",
+              "Wilbur, sư tử đang nhìn bụng anh kìa.",
+              "Võ sĩ giác đấu muốn chụp selfie. Không có điện thoại.",
+              "Nhìn kìa, hoàng đế thích mình! Ngón cái nằm ngang!",
+              "Nằm ngang là không tốt đâu, Wilbur.",
+              "Xoay lên! Lên! Như bấm thích video ấy!",
+              "(Em bé) Ngón cái lên, ngón cái xuống. Hai nghìn năm sau vẫn ứng dụng đó.",
+              "Ông ấy cho mình một sao. Kinh điển.",
+              "Khoan! Tôi trả bằng tiền tương lai được!",
+              "Sư tử đói rồi, Wilbur. Nút!",
+              "Robot! Ô tô bay! Ngày tuyệt nhất từ trước đến giờ!",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "নমস্কার রোম! কী সুন্দর স্টেডিয়াম!",
+              "লক্ষ্মী বিড়াল! আমাদের বিড়ালটা ছোট!",
+              "উইলবার, সিংহটা তোমার ভুঁড়ির দিকে তাকিয়ে আছে।",
+              "গ্ল্যাডিয়েটর সেলফি চায়। ফোন ছাড়াই।",
+              "দেখো, সম্রাট আমাদের পছন্দ করেছেন! বুড়ো আঙুল পাশে!",
+              "পাশে থাকা ভালো নয়, উইলবার।",
+              "ওপরে তোলো! ওপরে! ভিডিওর মতো!",
+              "(শিশু) বুড়ো আঙুল ওপরে, বুড়ো আঙুল নিচে। দুই হাজার বছর পরেও একই অ্যাপ।",
+              "উনি আমাদের এক তারা দিচ্ছেন। চেনা ব্যাপার।",
+              "দাঁড়ান! আমি ভবিষ্যতের টাকায় দাম দিতে পারি!",
+              "সিংহটার খিদে পেয়েছে, উইলবার। বোতাম!",
+              "রোবট! উড়ন্ত গাড়ি! এটা সেরা দিন!",
+              "চলবে…"
+            ],
+            "ur": [
+              "سلام روم! کتنا خوبصورت اسٹیڈیم ہے!",
+              "پیاری بلی! ہماری بلی چھوٹی ہے!",
+              "ولبر، شیر تمہارے پیٹ کو دیکھ رہا ہے۔",
+              "گلیڈی ایٹر سیلفی چاہتا ہے۔ فون کے بغیر۔",
+              "دیکھو، شہنشاہ کو ہم پسند آئے! انگوٹھا ترچھا!",
+              "ترچھا اچھا نہیں ہے، ولبر۔",
+              "اوپر کرو! اوپر! ویڈیو کی طرح!",
+              "(بچہ) انگوٹھا اوپر، انگوٹھا نیچے۔ دو ہزار سال بعد بھی وہی ایپ۔",
+              "وہ ہمیں ایک ستارہ دے رہا ہے۔ وہی پرانی بات۔",
+              "رکو! میں مستقبل کے پیسوں سے ادا کر سکتا ہوں!",
+              "شیر بھوکا ہے، ولبر۔ بٹن!",
+              "روبوٹ! اڑتی گاڑیاں! یہ اب تک کا بہترین دن ہے!",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "नमस्कार रोम! किती सुंदर स्टेडियम!",
+              "गोड मांजर! आमचं मांजर लहान आहे!",
+              "विल्बर, सिंह तुझ्या पोटाकडे बघतोय.",
+              "ग्लॅडिएटरला सेल्फी हवाय. फोनशिवाय.",
+              "बघा, सम्राटाला आपण आवडलो! अंगठा आडवा!",
+              "आडवा चांगला नाही, विल्बर.",
+              "वर करा! वर! व्हिडिओसारखं!",
+              "(बाळ) अंगठा वर, अंगठा खाली. दोन हजार वर्षांनंतरही तेच ॲप.",
+              "तो आपल्याला एक स्टार देतोय. नेहमीचंच.",
+              "थांबा! मी भविष्यातल्या पैशांनी देऊ शकतो!",
+              "सिंहाला भूक लागलीय, विल्बर. बटण!",
+              "रोबोट! उडत्या गाड्या! हा आजवरचा सर्वोत्तम दिवस आहे!",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "నమస్కారం రోమ్! ఎంత అందమైన స్టేడియం!",
+              "ముద్దు పిల్లి! మా పిల్లి చిన్నది!",
+              "విల్బర్, సింహం నీ పొట్ట వైపు చూస్తోంది.",
+              "గ్లాడియేటర్‌కు సెల్ఫీ కావాలట. ఫోన్ లేకుండా.",
+              "చూడండి, చక్రవర్తికి మనం నచ్చాం! బొటనవేలు పక్కకు!",
+              "పక్కకు ఉండటం మంచిది కాదు, విల్బర్.",
+              "పైకి తిప్పండి! పైకి! వీడియోలో లాగా!",
+              "(పాపాయి) బొటనవేలు పైకి, బొటనవేలు కిందకు. రెండు వేల ఏళ్ల తర్వాత కూడా అదే యాప్.",
+              "మనకు ఒక్క స్టార్ ఇస్తున్నాడు. మామూలే.",
+              "ఆగండి! నేను భవిష్యత్తు డబ్బుతో చెల్లిస్తాను!",
+              "సింహానికి ఆకలిగా ఉంది, విల్బర్. బటన్!",
+              "రోబోలు! ఎగిరే కార్లు! ఇదే అత్యుత్తమ రోజు!",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "வணக்கம் ரோம்! எவ்வளவு அழகான அரங்கம்!",
+              "நல்ல பூனைக்குட்டி! எங்கள் பூனை சிறியது!",
+              "வில்பர், சிங்கம் உன் தொப்பையைப் பார்க்கிறது.",
+              "கிளாடியேட்டருக்கு செல்ஃபி வேண்டுமாம். போன் இல்லாமல்.",
+              "பாருங்கள், பேரரசருக்கு நம்மைப் பிடித்திருக்கிறது! கட்டைவிரல் பக்கவாட்டில்!",
+              "பக்கவாட்டு நல்லதல்ல, வில்பர்.",
+              "மேலே திருப்புங்கள்! மேலே! வீடியோ போல!",
+              "(குழந்தை) கட்டைவிரல் மேலே, கட்டைவிரல் கீழே. இரண்டாயிரம் ஆண்டுகள் கழித்தும் அதே ஆப்.",
+              "நமக்கு ஒரு நட்சத்திரம் தருகிறார். வழக்கம்தான்.",
+              "பொறுங்கள்! எதிர்காலப் பணத்தில் செலுத்துகிறேன்!",
+              "சிங்கத்துக்குப் பசிக்கிறது, வில்பர். பொத்தான்!",
+              "ரோபோக்கள்! பறக்கும் கார்கள்! இதுதான் சிறந்த நாள்!",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "9": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              11.15,
+              15.18
+            ],
+            [
+              15.98,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              46.74,
+              51.07
+            ],
+            [
+              51.57,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Finally! The future! Where is my flying car?",
+              "Wilbur, the robot says you are out of date.",
+              "Wifi! Full signal! I love the future!",
+              "Can the robot do my homework? Forever?",
+              "Look. The robots are on their phones.",
+              "And the humans bring the coffee? Wait a minute.",
+              "So in the future, we are the apps.",
+              "(Baby) The robots took our jobs. Then our phones. I saw this coming.",
+              "The robot gave me an apron! I am a waiter!",
+              "No thank you, mister robot. We are just visiting.",
+              "It wants to update you, Wilbur. Press it!",
+              "Home! Our time! Why is nobody looking up?",
+              "To be continued…"
+            ],
+            "tr": [
+              "Nihayet! Gelecek! Uçan arabam nerede?",
+              "Wilbur, robot senin modanın geçtiğini söylüyor.",
+              "Wifi! Tam sinyal! Geleceği seviyorum!",
+              "Robot ödevimi yapar mı? Sonsuza kadar?",
+              "Bakın. Robotlar telefonlarına gömülmüş.",
+              "Kahveyi de insanlar mı getiriyor? Bir dakika.",
+              "Yani gelecekte uygulama biziz.",
+              "(Bebek) Robotlar işimizi aldı. Sonra telefonumuzu. Biliyordum.",
+              "Robot bana önlük verdi! Garson oldum!",
+              "Sağ olun bay robot. Sadece ziyarete geldik.",
+              "Seni güncellemek istiyor Wilbur. Bas!",
+              "Ev! Bizim zamanımız! Neden kimse başını kaldırmıyor?",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Endlich! Die Zukunft! Wo ist mein fliegendes Auto?",
+              "Wilbur, der Roboter sagt, du bist veraltet.",
+              "WLAN! Voller Empfang! Ich liebe die Zukunft!",
+              "Kann der Roboter meine Hausaufgaben machen? Für immer?",
+              "Schaut. Die Roboter hängen am Handy.",
+              "Und die Menschen bringen den Kaffee? Moment mal.",
+              "In der Zukunft sind also wir die Apps.",
+              "(Baby) Die Roboter nahmen unsere Jobs. Dann unsere Handys. Ich habe es kommen sehen.",
+              "Der Roboter hat mir eine Schürze gegeben! Ich bin Kellner!",
+              "Nein danke, Herr Roboter. Wir sind nur zu Besuch.",
+              "Er will dich updaten, Wilbur. Drück!",
+              "Zuhause! Unsere Zeit! Warum schaut niemand hoch?",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Enfin ! Le futur ! Où est ma voiture volante ?",
+              "Wilbur, le robot dit que tu es périmé.",
+              "Du wifi ! Signal complet ! J'adore le futur !",
+              "Le robot peut faire mes devoirs ? Pour toujours ?",
+              "Regardez. Les robots sont sur leurs téléphones.",
+              "Et les humains apportent le café ? Attendez une minute.",
+              "Donc dans le futur, les applis, c'est nous.",
+              "(Bébé) Les robots ont pris nos emplois. Puis nos téléphones. Je l'avais vu venir.",
+              "Le robot m'a donné un tablier ! Je suis serveur !",
+              "Non merci, monsieur le robot. On ne fait que passer.",
+              "Il veut te mettre à jour, Wilbur. Appuie !",
+              "La maison ! Notre époque ! Pourquoi personne ne lève la tête ?",
+              "À suivre…"
+            ],
+            "es": [
+              "¡Por fin! ¡El futuro! ¿Dónde está mi auto volador?",
+              "Wilbur, el robot dice que estás desactualizado.",
+              "¡Wifi! ¡Señal completa! ¡Amo el futuro!",
+              "¿El robot puede hacer mi tarea? ¿Para siempre?",
+              "Miren. Los robots están con sus teléfonos.",
+              "¿Y los humanos traen el café? Un momento.",
+              "O sea que en el futuro, las apps somos nosotros.",
+              "(Bebé) Los robots nos quitaron el trabajo. Luego los teléfonos. Lo vi venir.",
+              "¡El robot me dio un delantal! ¡Soy mesero!",
+              "No, gracias, señor robot. Solo estamos de visita.",
+              "Quiere actualizarte, Wilbur. ¡Apriétalo!",
+              "¡Casa! ¡Nuestra época! ¿Por qué nadie levanta la vista?",
+              "Continuará…"
+            ],
+            "pt": [
+              "Finalmente! O futuro! Cadê meu carro voador?",
+              "Wilbur, o robô disse que você está desatualizado.",
+              "Wifi! Sinal cheio! Eu amo o futuro!",
+              "O robô pode fazer minha lição de casa? Para sempre?",
+              "Olhem. Os robôs estão no celular.",
+              "E os humanos trazem o café? Espera aí.",
+              "Então, no futuro, os aplicativos somos nós.",
+              "(Bebê) Os robôs pegaram nossos empregos. Depois nossos celulares. Eu sabia.",
+              "O robô me deu um avental! Sou garçom!",
+              "Não, obrigado, senhor robô. Só estamos de visita.",
+              "Ele quer atualizar você, Wilbur. Aperte!",
+              "Casa! Nossa época! Por que ninguém olha para cima?",
+              "Continua…"
+            ],
+            "it": [
+              "Finalmente! Il futuro! Dov'è la mia macchina volante?",
+              "Wilbur, il robot dice che sei superato.",
+              "Wifi! Segnale pieno! Adoro il futuro!",
+              "Il robot può farmi i compiti? Per sempre?",
+              "Guardate. I robot stanno al telefono.",
+              "E gli umani portano il caffè? Un momento.",
+              "Quindi nel futuro le app siamo noi.",
+              "(Bebè) I robot ci hanno preso il lavoro. Poi i telefoni. Lo sapevo.",
+              "Il robot mi ha dato un grembiule! Sono un cameriere!",
+              "No grazie, signor robot. Siamo solo di passaggio.",
+              "Vuole aggiornarti, Wilbur. Premi!",
+              "Casa! La nostra epoca! Perché nessuno alza lo sguardo?",
+              "Continua…"
+            ],
+            "ru": [
+              "Наконец-то! Будущее! Где моя летающая машина?",
+              "Уилбур, робот говорит, что ты устарел.",
+              "Вайфай! Полный сигнал! Обожаю будущее!",
+              "Робот может делать мою домашку? Всегда?",
+              "Смотрите. Роботы сидят в телефонах.",
+              "А кофе приносят люди? Минуточку.",
+              "То есть в будущем приложения — это мы.",
+              "(Малыш) Роботы забрали нашу работу. Потом телефоны. Я так и знал.",
+              "Робот дал мне фартук! Я официант!",
+              "Нет, спасибо, мистер робот. Мы просто в гостях.",
+              "Он хочет тебя обновить, Уилбур. Жми!",
+              "Дом! Наше время! Почему никто не поднимает голову?",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "أخيرًا! المستقبل! أين سيارتي الطائرة؟",
+              "ويلبر، الروبوت يقول إنك قديم الطراز.",
+              "واي فاي! إشارة كاملة! أحب المستقبل!",
+              "هل يستطيع الروبوت حل واجباتي؟ إلى الأبد؟",
+              "انظروا. الروبوتات مشغولة بهواتفها.",
+              "والبشر يحضرون القهوة؟ لحظة.",
+              "إذن في المستقبل، نحن التطبيقات.",
+              "(الرضيع) الروبوتات أخذت وظائفنا. ثم هواتفنا. توقعت ذلك.",
+              "الروبوت أعطاني مريلة! أنا نادل!",
+              "لا شكرًا يا سيد روبوت. نحن مجرد زوار.",
+              "يريد أن يحدّثك يا ويلبر. اضغطه!",
+              "البيت! زماننا! لماذا لا يرفع أحد رأسه؟",
+              "يتبع…"
+            ],
+            "hi": [
+              "आख़िरकार! भविष्य! मेरी उड़ने वाली कार कहाँ है?",
+              "विल्बर, रोबोट कह रहा है तुम पुराने हो चुके हो।",
+              "वाईफ़ाई! पूरा सिग्नल! मुझे भविष्य से प्यार है!",
+              "क्या रोबोट मेरा होमवर्क कर सकता है? हमेशा?",
+              "देखो। रोबोट अपने फ़ोन में लगे हैं।",
+              "और इंसान कॉफ़ी ला रहे हैं? एक मिनट।",
+              "तो भविष्य में ऐप हम हैं।",
+              "(बच्चा) रोबोटों ने हमारी नौकरियाँ लीं। फिर फ़ोन। मुझे पता था।",
+              "रोबोट ने मुझे एप्रन दिया! मैं वेटर हूँ!",
+              "नहीं धन्यवाद, रोबोट जी। हम बस घूमने आए हैं।",
+              "वह तुम्हें अपडेट करना चाहता है, विल्बर। दबाओ!",
+              "घर! हमारा समय! कोई ऊपर क्यों नहीं देख रहा?",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "终于！未来！我的飞行汽车呢？",
+              "威尔伯，机器人说你过时了。",
+              "无线网！满格信号！我爱未来！",
+              "机器人能帮我写作业吗？永远？",
+              "看。机器人都在玩手机。",
+              "而人类负责端咖啡？等一下。",
+              "所以在未来，我们才是应用程序。",
+              "（宝宝）机器人抢了我们的工作。然后是手机。我早料到了。",
+              "机器人给了我一条围裙！我是服务员！",
+              "不用了，机器人先生。我们只是来看看。",
+              "它想给你升级，威尔伯。快按！",
+              "到家了！我们的时代！怎么没人抬头？",
+              "未完待续…"
+            ],
+            "ja": [
+              "やっと未来だ！私の空飛ぶ車はどこ？",
+              "ウィルバー、ロボットがあなたは時代遅れだって。",
+              "Wi-Fi！電波バッチリ！未来大好き！",
+              "ロボットが宿題やってくれる？ずっと？",
+              "見て。ロボットたちがスマホばかり見てる。",
+              "で、人間がコーヒーを運ぶのか？ちょっと待て。",
+              "つまり未来では、私たちがアプリなのね。",
+              "（赤ちゃん）ロボットが仕事を奪った。次はスマホ。分かってたよ。",
+              "ロボットがエプロンくれた！ぼくウェイターだ！",
+              "結構です、ロボットさん。ちょっと寄っただけなので。",
+              "あなたをアップデートしたいそうよ、ウィルバー。押して！",
+              "家だ！私たちの時代！なぜ誰も顔を上げないんだ？",
+              "つづく…"
+            ],
+            "ko": [
+              "드디어 미래다! 내 날아다니는 차는 어디 있지?",
+              "윌버, 로봇이 당신은 구식이래요.",
+              "와이파이! 신호 꽉 찼어! 미래 최고!",
+              "로봇이 내 숙제 해 줄 수 있어요? 영원히?",
+              "봐요. 로봇들이 휴대폰만 보고 있어요.",
+              "그리고 사람이 커피를 나른다고? 잠깐만.",
+              "그러니까 미래에는 우리가 앱인 거네.",
+              "(아기) 로봇이 일자리를 가져갔어. 그다음엔 휴대폰. 이럴 줄 알았어.",
+              "로봇이 앞치마를 줬어요! 난 웨이터다!",
+              "괜찮습니다, 로봇 씨. 우린 그냥 구경 왔어요.",
+              "당신을 업데이트하고 싶대요, 윌버. 눌러요!",
+              "집이다! 우리 시대! 왜 아무도 고개를 안 들지?",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Akhirnya! Masa depan! Mana mobil terbangku?",
+              "Wilbur, kata robot itu kamu sudah ketinggalan zaman.",
+              "Wifi! Sinyal penuh! Aku cinta masa depan!",
+              "Robotnya bisa mengerjakan PR-ku? Selamanya?",
+              "Lihat. Robot-robot sibuk dengan ponselnya.",
+              "Dan manusia yang mengantar kopi? Tunggu dulu.",
+              "Jadi di masa depan, kitalah aplikasinya.",
+              "(Bayi) Robot mengambil pekerjaan kita. Lalu ponsel kita. Sudah kuduga.",
+              "Robot memberiku celemek! Aku jadi pelayan!",
+              "Tidak, terima kasih, Tuan Robot. Kami cuma berkunjung.",
+              "Dia mau memperbaruimu, Wilbur. Tekan!",
+              "Rumah! Zaman kita! Kenapa tidak ada yang mendongak?",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Cuối cùng! Tương lai! Ô tô bay của bố đâu?",
+              "Wilbur, robot nói anh lỗi thời rồi.",
+              "Wifi! Sóng căng đét! Con yêu tương lai!",
+              "Robot làm bài tập cho con được không? Mãi mãi?",
+              "Nhìn kìa. Robot đang dán mắt vào điện thoại.",
+              "Còn con người thì bưng cà phê? Khoan đã.",
+              "Vậy là ở tương lai, mình chính là ứng dụng.",
+              "(Em bé) Robot lấy việc của ta. Rồi lấy điện thoại. Con đoán trước rồi.",
+              "Robot cho con cái tạp dề! Con là bồi bàn!",
+              "Không, cảm ơn anh robot. Chúng tôi chỉ ghé thăm thôi.",
+              "Nó muốn cập nhật anh đấy, Wilbur. Bấm đi!",
+              "Về nhà rồi! Thời của mình! Sao không ai ngẩng lên thế?",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "অবশেষে! ভবিষ্যৎ! আমার উড়ন্ত গাড়ি কোথায়?",
+              "উইলবার, রোবট বলছে তুমি সেকেলে হয়ে গেছ।",
+              "ওয়াইফাই! ফুল সিগন্যাল! ভবিষ্যৎ ভালোবাসি!",
+              "রোবট কি আমার হোমওয়ার্ক করে দেবে? চিরকাল?",
+              "দেখো। রোবটরা ফোনে ডুবে আছে।",
+              "আর মানুষ কফি এনে দিচ্ছে? এক মিনিট।",
+              "তাহলে ভবিষ্যতে অ্যাপ আমরাই।",
+              "(শিশু) রোবট আমাদের চাকরি নিয়েছে। তারপর ফোন। আমি আগেই বুঝেছিলাম।",
+              "রোবট আমাকে অ্যাপ্রন দিয়েছে! আমি ওয়েটার!",
+              "না ধন্যবাদ, রোবট মশাই। আমরা শুধু বেড়াতে এসেছি।",
+              "ও তোমাকে আপডেট করতে চায়, উইলবার। টিপো!",
+              "বাড়ি! আমাদের সময়! কেউ ওপরে তাকাচ্ছে না কেন?",
+              "চলবে…"
+            ],
+            "ur": [
+              "آخرکار! مستقبل! میری اڑنے والی گاڑی کہاں ہے؟",
+              "ولبر، روبوٹ کہہ رہا ہے تم پرانے ہو چکے ہو۔",
+              "وائی فائی! پورا سگنل! مجھے مستقبل سے پیار ہے!",
+              "کیا روبوٹ میرا ہوم ورک کر سکتا ہے؟ ہمیشہ؟",
+              "دیکھو۔ روبوٹ اپنے فون میں لگے ہیں۔",
+              "اور انسان کافی لا رہے ہیں؟ ایک منٹ۔",
+              "تو مستقبل میں ایپس ہم ہیں۔",
+              "(بچہ) روبوٹوں نے ہماری نوکریاں لیں۔ پھر فون۔ مجھے پتا تھا۔",
+              "روبوٹ نے مجھے ایپرن دیا! میں ویٹر ہوں!",
+              "نہیں شکریہ، روبوٹ صاحب۔ ہم بس گھومنے آئے ہیں۔",
+              "وہ تمہیں اپ ڈیٹ کرنا چاہتا ہے، ولبر۔ دباؤ!",
+              "گھر! ہمارا زمانہ! کوئی اوپر کیوں نہیں دیکھ رہا؟",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "शेवटी! भविष्य! माझी उडती गाडी कुठे आहे?",
+              "विल्बर, रोबोट म्हणतोय तू जुनाट झाला आहेस.",
+              "वायफाय! पूर्ण सिग्नल! मला भविष्य आवडतं!",
+              "रोबोट माझा गृहपाठ करेल का? कायमचा?",
+              "बघा. रोबोट आपापल्या फोनमध्ये गुंतले आहेत.",
+              "आणि माणसं कॉफी आणतात? एक मिनिट.",
+              "म्हणजे भविष्यात ॲप्स आपणच आहोत.",
+              "(बाळ) रोबोटांनी आपल्या नोकऱ्या घेतल्या. मग फोन. मला माहीत होतं.",
+              "रोबोटने मला ॲप्रन दिला! मी वेटर आहे!",
+              "नको, धन्यवाद रोबोट साहेब. आम्ही फक्त फिरायला आलो आहोत.",
+              "त्याला तुला अपडेट करायचंय, विल्बर. दाब!",
+              "घर! आपला काळ! कोणी वर का बघत नाहीये?",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "చివరికి! భవిష్యత్తు! నా ఎగిరే కారు ఎక్కడ?",
+              "విల్బర్, నువ్వు పాతబడిపోయావని రోబో చెప్తోంది.",
+              "వైఫై! ఫుల్ సిగ్నల్! నాకు భవిష్యత్తు ఇష్టం!",
+              "రోబో నా హోంవర్క్ చేస్తుందా? ఎప్పటికీ?",
+              "చూడండి. రోబోలు ఫోన్లలో మునిగిపోయాయి.",
+              "మనుషులేమో కాఫీ తెస్తున్నారా? ఒక్క నిమిషం.",
+              "అంటే భవిష్యత్తులో యాప్‌లు మనమే.",
+              "(పాపాయి) రోబోలు మన ఉద్యోగాలు తీసుకున్నాయి. తర్వాత ఫోన్లు. నాకు ముందే తెలుసు.",
+              "రోబో నాకు ఏప్రాన్ ఇచ్చింది! నేను వెయిటర్‌ని!",
+              "వద్దు, ధన్యవాదాలు రోబో గారూ. మేం ఊరికే చూడటానికి వచ్చాం.",
+              "అది నిన్ను అప్‌డేట్ చేయాలనుకుంటోంది, విల్బర్. నొక్కు!",
+              "ఇల్లు! మన కాలం! ఎవరూ తల ఎత్తి చూడటం లేదేంటి?",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "கடைசியாக! எதிர்காலம்! என் பறக்கும் கார் எங்கே?",
+              "வில்பர், நீ பழையதாகிவிட்டாய் என்று ரோபோ சொல்கிறது.",
+              "வைஃபை! முழு சிக்னல்! எதிர்காலம் எனக்குப் பிடிக்கும்!",
+              "ரோபோ என் வீட்டுப்பாடம் செய்யுமா? என்றென்றும்?",
+              "பாருங்கள். ரோபோக்கள் போனில் மூழ்கியிருக்கின்றன.",
+              "மனிதர்கள் காபி கொண்டு வருகிறார்களா? ஒரு நிமிடம்.",
+              "அப்படியென்றால் எதிர்காலத்தில் ஆப்கள் நாம்தான்.",
+              "(குழந்தை) ரோபோக்கள் நம் வேலைகளை எடுத்தன. பிறகு போன்களை. எனக்கு முன்பே தெரியும்.",
+              "ரோபோ எனக்கு ஏப்ரன் கொடுத்தது! நான் வெயிட்டர்!",
+              "வேண்டாம், நன்றி ரோபோ அவர்களே. நாங்கள் சும்மா பார்க்க வந்தோம்.",
+              "அது உன்னை அப்டேட் செய்ய விரும்புகிறது, வில்பர். அழுத்து!",
+              "வீடு! நம் காலம்! ஏன் யாரும் நிமிர்ந்து பார்க்கவில்லை?",
+              "தொடரும்…"
+            ]
+          }
+        },
+        "10": {
+          "cues": [
+            [
+              0.3,
+              4.93
+            ],
+            [
+              5.43,
+              10.05
+            ],
+            [
+              10.55,
+              15.18
+            ],
+            [
+              15.68,
+              20.31
+            ],
+            [
+              20.81,
+              25.43
+            ],
+            [
+              25.93,
+              30.56
+            ],
+            [
+              31.06,
+              35.69
+            ],
+            [
+              36.19,
+              40.81
+            ],
+            [
+              41.31,
+              45.94
+            ],
+            [
+              46.44,
+              51.07
+            ],
+            [
+              51.57,
+              56.19
+            ],
+            [
+              56.69,
+              60.07
+            ],
+            [
+              60.22,
+              61.72
+            ]
+          ],
+          "text": {
+            "en": [
+              "Excuse me! Hello? We traveled through time!",
+              "Nobody cares, Dad. They are scrolling.",
+              "A flying robot is bringing pizza! To us?",
+              "No, dear. It is bringing it to the pigeon.",
+              "Look, everybody loves us! We are famous!",
+              "Dad, we are a meme. We are already a meme.",
+              "Like and subscribe! Like and subscribe!",
+              "(Baby) We survived dinosaurs and pirates. The comment section will finish us.",
+              "Wilbur, I miss the dinosaurs. They were quieter.",
+              "Me too. Family, let us go home.",
+              "For once, I agree. Press it, Dad.",
+              "Wilbur. Why is the dinosaur holding our remote?",
+              "To be continued…"
+            ],
+            "tr": [
+              "Pardon! Merhaba? Zamanda yolculuk yaptık!",
+              "Kimsenin umurunda değil baba. Ekran kaydırıyorlar.",
+              "Uçan robot pizza getiriyor! Bize mi?",
+              "Hayır canım. Güvercine getiriyor.",
+              "Bakın, herkes bizi seviyor! Ünlü olduk!",
+              "Baba, caps olduk. Çoktan caps olduk.",
+              "Beğen ve abone ol! Beğen ve abone ol!",
+              "(Bebek) Dinozorlardan ve korsanlardan kurtulduk. Yorumlar bizi bitirecek.",
+              "Wilbur, dinozorları özledim. Daha sessizlerdi.",
+              "Ben de. Ailem, eve gidelim.",
+              "İlk kez katılıyorum. Bas baba.",
+              "Wilbur. Dinozor neden bizim kumandamızı tutuyor?",
+              "Devamı gelecek…"
+            ],
+            "de": [
+              "Entschuldigung! Hallo? Wir sind durch die Zeit gereist!",
+              "Das interessiert keinen, Papa. Sie scrollen.",
+              "Ein fliegender Roboter bringt Pizza! Für uns?",
+              "Nein, Schatz. Er bringt sie der Taube.",
+              "Schaut, alle lieben uns! Wir sind berühmt!",
+              "Papa, wir sind ein Meme. Wir sind schon ein Meme.",
+              "Liken und abonnieren! Liken und abonnieren!",
+              "(Baby) Wir haben Dinosaurier und Piraten überlebt. Die Kommentare erledigen uns.",
+              "Wilbur, ich vermisse die Dinosaurier. Sie waren leiser.",
+              "Ich auch. Familie, gehen wir nach Hause.",
+              "Ausnahmsweise stimme ich zu. Drück, Papa.",
+              "Wilbur. Warum hält der Dinosaurier unsere Fernbedienung?",
+              "Fortsetzung folgt…"
+            ],
+            "fr": [
+              "Excusez-moi ! Bonjour ? On a voyagé dans le temps !",
+              "Tout le monde s'en fiche, papa. Ils scrollent.",
+              "Un robot volant apporte une pizza ! Pour nous ?",
+              "Non, mon chéri. Il l'apporte au pigeon.",
+              "Regardez, tout le monde nous adore ! On est célèbres !",
+              "Papa, on est un mème. On est déjà un mème.",
+              "Likez et abonnez-vous ! Likez et abonnez-vous !",
+              "(Bébé) On a survécu aux dinosaures et aux pirates. Les commentaires vont nous achever.",
+              "Wilbur, les dinosaures me manquent. Ils étaient plus calmes.",
+              "Moi aussi. La famille, rentrons à la maison.",
+              "Pour une fois, je suis d'accord. Appuie, papa.",
+              "Wilbur. Pourquoi le dinosaure tient-il notre télécommande ?",
+              "À suivre…"
+            ],
+            "es": [
+              "¡Disculpen! ¿Hola? ¡Viajamos en el tiempo!",
+              "A nadie le importa, papá. Están mirando el celular.",
+              "¡Un robot volador trae pizza! ¿Para nosotros?",
+              "No, cariño. Se la trae a la paloma.",
+              "¡Miren, todos nos quieren! ¡Somos famosos!",
+              "Papá, somos un meme. Ya somos un meme.",
+              "¡Dale like y suscríbete! ¡Dale like y suscríbete!",
+              "(Bebé) Sobrevivimos a dinosaurios y piratas. Los comentarios acabarán con nosotros.",
+              "Wilbur, extraño a los dinosaurios. Eran más callados.",
+              "Yo también. Familia, vámonos a casa.",
+              "Por una vez, estoy de acuerdo. Apriétalo, papá.",
+              "Wilbur. ¿Por qué el dinosaurio tiene nuestro control remoto?",
+              "Continuará…"
+            ],
+            "pt": [
+              "Com licença! Olá? Nós viajamos no tempo!",
+              "Ninguém liga, pai. Estão rolando a tela.",
+              "Um robô voador está trazendo pizza! Pra gente?",
+              "Não, querido. Está levando para o pombo.",
+              "Olhem, todo mundo ama a gente! Estamos famosos!",
+              "Pai, viramos meme. Já viramos meme.",
+              "Curta e se inscreva! Curta e se inscreva!",
+              "(Bebê) Sobrevivemos a dinossauros e piratas. Os comentários vão acabar com a gente.",
+              "Wilbur, sinto falta dos dinossauros. Eram mais quietos.",
+              "Eu também. Família, vamos para casa.",
+              "Pela primeira vez, concordo. Aperte, pai.",
+              "Wilbur. Por que o dinossauro está segurando nosso controle?",
+              "Continua…"
+            ],
+            "it": [
+              "Scusate! Ehi? Abbiamo viaggiato nel tempo!",
+              "Non importa a nessuno, papà. Stanno scrollando.",
+              "Un robot volante porta la pizza! A noi?",
+              "No, caro. La porta al piccione.",
+              "Guardate, tutti ci adorano! Siamo famosi!",
+              "Papà, siamo un meme. Siamo già un meme.",
+              "Metti mi piace e iscriviti! Metti mi piace e iscriviti!",
+              "(Bebè) Siamo sopravvissuti a dinosauri e pirati. I commenti ci finiranno.",
+              "Wilbur, mi mancano i dinosauri. Erano più silenziosi.",
+              "Anche a me. Famiglia, torniamo a casa.",
+              "Per una volta sono d'accordo. Premi, papà.",
+              "Wilbur. Perché il dinosauro ha il nostro telecomando?",
+              "Continua…"
+            ],
+            "ru": [
+              "Простите! Эй? Мы путешествовали во времени!",
+              "Всем всё равно, папа. Они листают ленту.",
+              "Летающий робот несёт пиццу! Нам?",
+              "Нет, дорогой. Он несёт её голубю.",
+              "Смотрите, нас все любят! Мы знамениты!",
+              "Папа, мы мем. Мы уже мем.",
+              "Ставьте лайк и подписывайтесь! Лайк и подписка!",
+              "(Малыш) Мы пережили динозавров и пиратов. Нас добьют комментарии.",
+              "Уилбур, я скучаю по динозаврам. Они были тише.",
+              "Я тоже. Семья, поехали домой.",
+              "В кои-то веки согласна. Жми, папа.",
+              "Уилбур. Почему динозавр держит наш пульт?",
+              "Продолжение следует…"
+            ],
+            "ar": [
+              "عفوًا! مرحبًا؟ لقد سافرنا عبر الزمن!",
+              "لا أحد يهتم يا أبي. إنهم يتصفحون.",
+              "روبوت طائر يحضر بيتزا! لنا؟",
+              "لا يا عزيزي. إنه يحضرها للحمامة.",
+              "انظروا، الجميع يحبنا! أصبحنا مشهورين!",
+              "أبي، أصبحنا ميم. نحن ميم بالفعل.",
+              "أعجبني واشترك! أعجبني واشترك!",
+              "(الرضيع) نجونا من الديناصورات والقراصنة. التعليقات ستقضي علينا.",
+              "ويلبر، أشتاق إلى الديناصورات. كانت أهدأ.",
+              "وأنا أيضًا. يا عائلتي، لنعد إلى البيت.",
+              "لأول مرة أوافق. اضغطه يا أبي.",
+              "ويلبر. لماذا يمسك الديناصور بجهاز التحكم الخاص بنا؟",
+              "يتبع…"
+            ],
+            "hi": [
+              "सुनिए! हैलो? हमने समय की यात्रा की है!",
+              "किसी को परवाह नहीं, पापा। सब स्क्रॉल कर रहे हैं।",
+              "उड़ने वाला रोबोट पिज़्ज़ा ला रहा है! हमारे लिए?",
+              "नहीं बेटा। वह कबूतर के लिए ला रहा है।",
+              "देखो, सब हमें पसंद करते हैं! हम मशहूर हो गए!",
+              "पापा, हम मीम बन गए। हम पहले ही मीम हैं।",
+              "लाइक और सब्सक्राइब करें! लाइक और सब्सक्राइब करें!",
+              "(बच्चा) हम डायनासोर और डाकुओं से बच गए। कमेंट सेक्शन हमें ख़त्म कर देगा।",
+              "विल्बर, मुझे डायनासोर याद आ रहे हैं। वे शांत थे।",
+              "मुझे भी। परिवार, चलो घर चलें।",
+              "पहली बार मैं सहमत हूँ। दबाइए, पापा।",
+              "विल्बर। डायनासोर के हाथ में हमारा रिमोट क्यों है?",
+              "आगे जारी…"
+            ],
+            "zh": [
+              "打扰一下！喂？我们穿越了时空！",
+              "没人在乎，爸爸。他们在刷手机。",
+              "飞行机器人送披萨来了！给我们的？",
+              "不是，亲爱的。是送给那只鸽子的。",
+              "看，大家都爱我们！我们出名了！",
+              "爸爸，我们成表情包了。已经是表情包了。",
+              "点赞加关注！点赞加关注！",
+              "（宝宝）我们躲过了恐龙和海盗。评论区会干掉我们。",
+              "威尔伯，我想念恐龙了。它们安静多了。",
+              "我也是。家人们，我们回家吧。",
+              "难得我同意。按吧，爸爸。",
+              "威尔伯。为什么恐龙拿着我们的遥控器？",
+              "未完待续…"
+            ],
+            "ja": [
+              "すみません！もしもし？時間旅行してきたんですよ！",
+              "誰も気にしてないよ、パパ。みんなスクロール中。",
+              "空飛ぶロボットがピザを運んでる！ぼくたちに？",
+              "違うわよ。あのハトに届けてるの。",
+              "見ろ、みんな私たちが大好きだ！有名人だぞ！",
+              "パパ、私たちミームになってる。もうミームだよ。",
+              "いいねとチャンネル登録を！いいねとチャンネル登録を！",
+              "（赤ちゃん）恐竜も海賊も乗り越えた。コメント欄にとどめを刺される。",
+              "ウィルバー、恐竜が恋しいわ。もっと静かだったもの。",
+              "私もだ。みんな、家に帰ろう。",
+              "珍しく賛成。押して、パパ。",
+              "ウィルバー。どうして恐竜がうちのリモコンを持ってるの？",
+              "つづく…"
+            ],
+            "ko": [
+              "실례합니다! 저기요? 우린 시간 여행을 했어요!",
+              "아무도 관심 없어요, 아빠. 다들 스크롤 중이에요.",
+              "날아다니는 로봇이 피자를 가져와요! 우리한테?",
+              "아니란다. 저 비둘기한테 가져가는 거야.",
+              "봐, 모두가 우릴 좋아해! 우린 유명해졌어!",
+              "아빠, 우리 밈이 됐어요. 벌써 밈이에요.",
+              "좋아요와 구독! 좋아요와 구독!",
+              "(아기) 공룡과 해적은 이겨 냈어. 댓글창이 우릴 끝장낼 거야.",
+              "윌버, 공룡들이 그리워요. 더 조용했는데.",
+              "나도 그래. 가족 여러분, 집에 갑시다.",
+              "이번만은 동의해요. 눌러요, 아빠.",
+              "윌버. 왜 공룡이 우리 리모컨을 들고 있죠?",
+              "다음 편에 계속…"
+            ],
+            "id": [
+              "Permisi! Halo? Kami menjelajahi waktu!",
+              "Tidak ada yang peduli, Ayah. Mereka sibuk scroll.",
+              "Robot terbang membawa pizza! Untuk kita?",
+              "Bukan, Sayang. Itu untuk si merpati.",
+              "Lihat, semua orang suka kita! Kita terkenal!",
+              "Ayah, kita jadi meme. Kita sudah jadi meme.",
+              "Like dan subscribe! Like dan subscribe!",
+              "(Bayi) Kita selamat dari dinosaurus dan bajak laut. Kolom komentar yang akan menghabisi kita.",
+              "Wilbur, aku rindu dinosaurus. Mereka lebih tenang.",
+              "Aku juga. Keluarga, ayo pulang.",
+              "Sekali ini aku setuju. Tekan, Ayah.",
+              "Wilbur. Kenapa dinosaurusnya memegang remote kita?",
+              "Bersambung…"
+            ],
+            "vi": [
+              "Xin lỗi! Này? Chúng tôi vừa du hành thời gian!",
+              "Chẳng ai quan tâm đâu bố. Họ đang lướt điện thoại.",
+              "Robot bay đang mang pizza tới! Cho mình à?",
+              "Không con ạ. Nó mang cho con bồ câu.",
+              "Nhìn kìa, ai cũng yêu mình! Mình nổi tiếng rồi!",
+              "Bố ơi, mình thành meme rồi. Thành meme mất rồi.",
+              "Thích và đăng ký nhé! Thích và đăng ký nhé!",
+              "(Em bé) Ta sống sót qua khủng long và cướp biển. Phần bình luận sẽ kết liễu ta.",
+              "Wilbur, em nhớ lũ khủng long. Chúng yên tĩnh hơn.",
+              "Anh cũng vậy. Cả nhà, mình về thôi.",
+              "Lần đầu tiên con đồng ý. Bấm đi bố.",
+              "Wilbur. Sao con khủng long lại cầm điều khiển của nhà mình?",
+              "Còn tiếp…"
+            ],
+            "bn": [
+              "শুনছেন! হ্যালো? আমরা সময় পেরিয়ে এসেছি!",
+              "কারও কিছু যায় আসে না, বাবা। সবাই স্ক্রল করছে।",
+              "উড়ন্ত রোবট পিৎজা আনছে! আমাদের জন্য?",
+              "না সোনা। ওটা পায়রার জন্য আনছে।",
+              "দেখো, সবাই আমাদের ভালোবাসে! আমরা বিখ্যাত!",
+              "বাবা, আমরা মিম হয়ে গেছি। আগেই মিম হয়ে গেছি।",
+              "লাইক আর সাবস্ক্রাইব করুন! লাইক আর সাবস্ক্রাইব করুন!",
+              "(শিশু) ডাইনোসর আর জলদস্যু থেকে বেঁচেছি। কমেন্ট সেকশন আমাদের শেষ করবে।",
+              "উইলবার, ডাইনোসরদের মিস করছি। ওরা শান্ত ছিল।",
+              "আমিও। পরিবার, চলো বাড়ি যাই।",
+              "এই প্রথম আমি একমত। টিপো, বাবা।",
+              "উইলবার। ডাইনোসরের হাতে আমাদের রিমোট কেন?",
+              "চলবে…"
+            ],
+            "ur": [
+              "معاف کیجیے! ہیلو؟ ہم نے وقت کا سفر کیا ہے!",
+              "کسی کو پروا نہیں، ابو۔ سب اسکرول کر رہے ہیں۔",
+              "اڑتا روبوٹ پیزا لا رہا ہے! ہمارے لیے؟",
+              "نہیں بیٹا۔ وہ کبوتر کے لیے لا رہا ہے۔",
+              "دیکھو، سب ہمیں پسند کرتے ہیں! ہم مشہور ہو گئے!",
+              "ابو، ہم میم بن گئے۔ ہم پہلے ہی میم ہیں۔",
+              "لائک اور سبسکرائب کریں! لائک اور سبسکرائب کریں!",
+              "(بچہ) ہم ڈائنوساروں اور قزاقوں سے بچ گئے۔ تبصرے ہمیں ختم کر دیں گے۔",
+              "ولبر، مجھے ڈائنوسار یاد آ رہے ہیں۔ وہ خاموش تھے۔",
+              "مجھے بھی۔ گھر والو، چلو گھر چلیں۔",
+              "پہلی بار میں متفق ہوں۔ دبائیں، ابو۔",
+              "ولبر۔ ڈائنوسار کے ہاتھ میں ہمارا ریموٹ کیوں ہے؟",
+              "جاری ہے…"
+            ],
+            "mr": [
+              "माफ करा! हॅलो? आम्ही काळातून प्रवास केला!",
+              "कोणालाच फरक पडत नाही, बाबा. सगळे स्क्रोल करतायत.",
+              "उडता रोबोट पिझ्झा आणतोय! आपल्यासाठी?",
+              "नाही बाळा. तो कबुतरासाठी आणतोय.",
+              "बघा, सगळ्यांना आपण आवडतो! आपण प्रसिद्ध झालो!",
+              "बाबा, आपण मीम झालो. आधीच मीम झालो.",
+              "लाईक करा आणि सबस्क्राइब करा! लाईक करा आणि सबस्क्राइब करा!",
+              "(बाळ) आपण डायनासोर आणि चाच्यांमधून वाचलो. कमेंट सेक्शन आपल्याला संपवेल.",
+              "विल्बर, मला डायनासोरांची आठवण येतेय. ते शांत होते.",
+              "मलाही. कुटुंबा, चला घरी जाऊ या.",
+              "पहिल्यांदाच मी सहमत आहे. दाबा, बाबा.",
+              "विल्बर. डायनासोरच्या हातात आपला रिमोट का आहे?",
+              "पुढे चालू…"
+            ],
+            "te": [
+              "క్షమించండి! హలో? మేం కాలంలో ప్రయాణించాం!",
+              "ఎవరికీ పట్టదు, నాన్నా. అందరూ స్క్రోల్ చేస్తున్నారు.",
+              "ఎగిరే రోబో పిజ్జా తెస్తోంది! మనకేనా?",
+              "కాదు కన్నా. అది పావురానికి తెస్తోంది.",
+              "చూడండి, అందరికీ మనం ఇష్టం! మనం ఫేమస్ అయ్యాం!",
+              "నాన్నా, మనం మీమ్ అయిపోయాం. ఇప్పటికే మీమ్ అయ్యాం.",
+              "లైక్ చేసి సబ్‌స్క్రైబ్ చేయండి! లైక్ చేసి సబ్‌స్క్రైబ్ చేయండి!",
+              "(పాపాయి) డైనోసార్లు, దొంగల నుంచి బతికాం. కామెంట్ల సెక్షన్ మనల్ని ముగిస్తుంది.",
+              "విల్బర్, నాకు డైనోసార్లు గుర్తొస్తున్నాయి. అవి నిశ్శబ్దంగా ఉండేవి.",
+              "నాకు కూడా. కుటుంబమా, ఇంటికి వెళ్దాం.",
+              "మొదటిసారి నేను ఒప్పుకుంటున్నా. నొక్కండి, నాన్నా.",
+              "విల్బర్. డైనోసార్ చేతిలో మన రిమోట్ ఎందుకుంది?",
+              "ఇంకా ఉంది…"
+            ],
+            "ta": [
+              "மன்னிக்கவும்! ஹலோ? நாங்கள் காலப் பயணம் செய்தோம்!",
+              "யாருக்கும் கவலை இல்லை, அப்பா. எல்லோரும் ஸ்க்ரோல் செய்கிறார்கள்.",
+              "பறக்கும் ரோபோ பீட்சா கொண்டு வருகிறது! நமக்கா?",
+              "இல்லை கண்ணா. அது புறாவுக்குக் கொண்டு போகிறது.",
+              "பாருங்கள், எல்லோருக்கும் நம்மைப் பிடிக்கிறது! நாம் பிரபலம்!",
+              "அப்பா, நாம் மீம் ஆகிவிட்டோம். ஏற்கனவே மீம் ஆகிவிட்டோம்.",
+              "லைக் செய்து சப்ஸ்கிரைப் செய்யுங்கள்! லைக் செய்து சப்ஸ்கிரைப் செய்யுங்கள்!",
+              "(குழந்தை) டைனோசர்களிடமும் கொள்ளையர்களிடமும் தப்பினோம். கமெண்ட் பகுதி நம்மை முடித்துவிடும்.",
+              "வில்பர், டைனோசர்கள் நினைவுக்கு வருகின்றன. அவை அமைதியாக இருந்தன.",
+              "எனக்கும். குடும்பமே, வீட்டுக்குப் போகலாம்.",
+              "முதல் முறையாக ஒப்புக்கொள்கிறேன். அழுத்துங்கள், அப்பா.",
+              "வில்பர். டைனோசர் கையில் நம் ரிமோட் ஏன் இருக்கிறது?",
+              "தொடரும்…"
+            ]
+          }
+        }
+      }
+    },
     {
       "key": "kacaklar",
       "name": "Kaçaklar",

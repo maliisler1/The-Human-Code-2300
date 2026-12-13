@@ -197,3 +197,7 @@ Mekân: **Rüya Arşivi** — sonsuz yükselen raflar, her rafta içinde dönen 
 - **Nora referans portresi** (MagicLight Image · GPT Image 2, 13 Aralık 2026):
   https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png
   Nora'nın geçtiği her çekime "Add references" ile eklenir.
+- **Elias referans portresi:** https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png
+- **Echo referans görseli:** https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png
+- **Umbra referans görseli:** https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png
+- Video ayarı: Toolbox → Video → Minimax H3 Fast, 10 sn, 720p, 16:9 (≈210 kredi/çekim). Sahnedeki karakterlerin görselleri "Add references" ile eklenir.

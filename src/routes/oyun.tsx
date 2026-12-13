@@ -10,9 +10,9 @@ const GAMES_URL = `${GAMES_ORIGIN}/oyna`;
 
 // Rüya Arşivi oyunları uygulamanın içinde durur (public/oyunlar/...), internetten bağımsız açılır.
 const RUYA_GAMES = [
-  { key: "ruya-kanadi", title: "Rüya Kanadı", sub: "Karakterini ve aracını seç, iki dünyada uç ve savaş. Sonsuz mod.", cover: "/oyunlar/ruya-kanadi/assets/bg_dream.webp" },
-  { key: "yanki-dongusu", title: "Yankı Döngüsü", sub: "3B zaman döngüsü bulmacası: kendi yankılarınla kapıları aç.", cover: "/oyunlar/ruya-kanadi/assets/bg_crystal.webp" },
-  { key: "ruya-avcisi", title: "Rüya Avcısı", sub: "Kaçan rüyaları yakala, Umbra'nın dumanından kaç.", cover: "/oyunlar/ruya-kanadi/assets/bg_sakura.webp" },
+  { key: "ruya-kanadi", title: "Rüya Kanadı", sub: "Karakterini ve aracını seç, iki dünyada uç ve savaş. Sonsuz mod.", cover: "/oyunlar/ruya-kanadi/assets/cv_kanat.webp" },
+  { key: "yanki-dongusu", title: "Yankı Döngüsü", sub: "3B zaman döngüsü bulmacası: kendi yankılarınla kapıları aç.", cover: "/oyunlar/yanki-dongusu/cover.webp" },
+  { key: "ruya-avcisi", title: "Rüya Avcısı", sub: "Kaçan rüyaları yakala, Umbra'nın dumanından kaç.", cover: "/oyunlar/ruya-avcisi/assets/cv_avci.webp" },
 ] as const;
 
 export const Route = createFileRoute("/oyun")({
@@ -81,7 +81,7 @@ function GamesPage() {
         <div className="mt-2 grid gap-3 sm:grid-cols-3">
           {RUYA_GAMES.map((g) => (
             <button key={g.key} onClick={() => setRuya(g.key)} className="overflow-hidden rounded-2xl border border-white/10 bg-card text-left transition hover:border-gold/60">
-              <img src={g.cover} alt="" className="h-28 w-full object-cover" loading="lazy" />
+              <img src={g.cover} alt="" className="aspect-video w-full object-cover" loading="lazy" decoding="async" />
               <span className="block px-3 pt-2 text-base font-extrabold">{g.title}</span>
               <span className="block px-3 pb-3 text-xs text-muted-foreground">{g.sub}</span>
             </button>

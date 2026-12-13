@@ -1,0 +1,1416 @@
+[
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 1,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: Night over a sleeping city; thin violet threads of light rise from the windows into the sky. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"Every night, everyone in the world dreams.\"",
+  "scene_tr": "Gece, uyuyan şehrin pencerelerinden ince mor ışık iplikleri gökyüzüne yükseliyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 2,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: The threads of light flow into a giant domed building floating above the clouds. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"And before morning, every dream is carried somewhere. To the Dream Archive.\"",
+  "scene_tr": "Işık iplikleri bulutların üstünde süzülen dev kubbeli bir yapıya akıyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 3,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora stands before a giant bronze door above the clouds, holding an old letter, looking up in awe. Dialogue: Nora says: \"The invitation had no address... but I found it.\"",
+  "scene_tr": "Nora bulutların üstündeki dev bronz kapının önünde, elinde eski bir mektup, yukarı bakıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 4,
+  "refs": [
+   "Nora",
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: The heavy door slowly opens; Elias welcomes her, glancing at his pocket watch. Dialogue: Elias says: \"Right on time, Nora. The night shift is about to begin.\"",
+  "scene_tr": "Kapı ağır ağır açılıyor, Elias cep saatine bakarak karşılıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 5,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Nora and Elias walk between endless shelves; dreams swirl inside glass spheres. Dialogue: Elias says: \"Each sphere is one person's night. Don't break it, don't open it... just keep it.\"",
+  "scene_tr": "İkisi sonsuz rafların arasında yürüyor, cam kürelerin içinde rüyalar dönüyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 6,
+  "refs": [
+   "Nora",
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Nora leans toward a sphere and sees a tiny girl flying over the sea inside it; Elias beside her. Dialogue: Nora says: \"Is it forbidden to look inside?\" Elias says: \"Looking is allowed. Entering is forbidden.\"",
+  "scene_tr": "Nora bir küreye eğiliyor, içinde denizin üstünde uçan bir kız görüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 7,
+  "refs": [
+   "Nora",
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias takes the glowing silver key from his neck and places it in Nora's palm. Dialogue: Elias says: \"This key opens every shelf. Never lose it.\"",
+  "scene_tr": "Elias boynundan parlayan gümüş anahtarı çıkarıp Nora'nın avucuna koyuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 8,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Midnight, Nora alone on a floating staircase writing in a ledger. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Gece yarısı, Nora tek başına süzülen bir merdivende kayıt defterine yazıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 9,
+  "refs": [
+   "Elias",
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: The bottom shelf trembles; a thin crack appears on one sphere; Nora turns, alarmed. Dialogue: Nora says: \"Elias?.. Is someone there?\"",
+  "scene_tr": "En dipteki raf titriyor, bir kürenin üstünde ince bir çatlak beliriyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 10,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: The sphere silently breaks and a child made of violet light floats out of it. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Küre sessizce kırılıyor, içinden mor ışıktan bir çocuk süzülüp çıkıyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 11,
+  "refs": [
+   "Nora",
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: The light child Echo hovers right in front of Nora, curiously studying her face. Dialogue: Echo says: \"You can see me... can't you?\"",
+  "scene_tr": "Işık çocuk Nora'nın tam önünde havada duruyor, merakla yüzüne bakıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 1,
+  "title": "Gece Vardiyası",
+  "shot": 12,
+  "refs": [
+   "Nora",
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Echo dissolves into stardust and vanishes down the corridor; Nora grips the key tightly. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"That night, for the first time, a dream escaped from the archive.\"",
+  "scene_tr": "Echo yıldız tozuna dönüşüp koridorda kayboluyor, Nora anahtarı sıkıca tutuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 1,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Morning in the archive; Nora gathers the shards of the broken glass sphere. Dialogue: Nora says: \"How can a dream escape?\"",
+  "scene_tr": "Sabah, Nora kırık kürenin parçalarını topluyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Close-up: Nora reads the sphere's brass label; the name field is blank. Dialogue: Nora says: \"No name. No date. Whose dream is this?\"",
+  "scene_tr": "Kürenin etiketine bakıyor, isim kısmı boş",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 3,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Elias steps up behind Nora; his face hardens for a moment. Dialogue: Elias says: \"Some dreams have no owner, Nora. Forget them.\"",
+  "scene_tr": "Elias arkasından geliyor, yüzü bir an sertleşiyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 4,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora alone at a desk, flipping through a huge old ledger. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora tek başına kayıt defterini karıştırıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 5,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Close-up of the ledger: the jagged edge of a torn-out page; Nora touches it. Dialogue: Nora says: \"Someone tore out this page.\"",
+  "scene_tr": "Defterde koparılmış bir sayfa izi",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 6,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Distant childlike laughter echoes; Nora spins around. Dialogue: Echo (voice only, off-screen) says: \"I'm here!\"",
+  "scene_tr": "Uzaktan kahkaha sesi, Nora dönüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 7,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Echo runs up floating staircases, leaving a trail of stardust. Dialogue: Nora (voice only, off-screen) says: \"Wait! I won't hurt you!\"",
+  "scene_tr": "Echo havada süzülen merdivenlerde koşuyor, arkasında yıldız tozu",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 8,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora leaps onto a floating staircase, which carries her upward. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora merdivenlere atlıyor, merdiven onu yukarı taşıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 9,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Echo sits on the highest shelf, swinging her glowing legs. Dialogue: Echo says: \"Are you going to put me back?\"",
+  "scene_tr": "En üst rafta Echo oturmuş, ayaklarını sallıyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 10,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora sits down next to Echo on the high shelf. Dialogue: Nora says: \"I don't know. First tell me who you are.\"",
+  "scene_tr": "Nora yanına oturuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 11,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Echo looks at Nora, her light flickering softly. Dialogue: Echo says: \"I was your dream, Nora. A long, long time ago.\"",
+  "scene_tr": "Echo ona bakıyor, ışığı titriyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 2,
+  "title": "Sahipsiz Rüya",
+  "shot": 12,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Close-up of Nora's stunned face, violet light reflected in her eyes. Dialogue: Nora says: \"Mine?..\"",
+  "scene_tr": "Nora'nın yüzü, gözlerinde mor ışık yansıması",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 1,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Daytime city street; Nora walks, tired, among people. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"The next day, dreams began to leak into the waking world.\"",
+  "scene_tr": "Nora gündüz şehirde yürüyor, yorgun",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: In a cafe, tiny glowing butterflies fly out of a coffee cup; Nora watches in disbelief. Dialogue: Nora says: \"This... can't be.\"",
+  "scene_tr": "Bir kafede kahve fincanından küçük kelebekler uçuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 3,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: On the street, rain falls upward from a man's umbrella. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Sokakta bir adamın şemsiyesinden yukarı yağmur yağıyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 4,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Echo appears as a reflection in a shop window. Dialogue: Echo says: \"Since I got out, the door has been left ajar.\"",
+  "scene_tr": "Echo bir vitrin camında yansıma olarak beliriyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 5,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora steps close to the shop window, facing Echo's reflection. Dialogue: Nora says: \"Which door?\" Echo says: \"The one between dreams and reality.\"",
+  "scene_tr": "Nora cama yaklaşıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 6,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: Dusk; street lamps light up violet one by one. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Sokak lambaları tek tek mor yanıyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 7,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: On a street corner, a tall silhouette of black smoke appears. Dialogue: Echo (voice only, off-screen) says: \"Umbra... found me.\"",
+  "scene_tr": "Bir köşede uzun siyah dumandan bir siluet beliriyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 8,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: Umbra slowly approaches; colours around it drain to grey. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Umbra yavaşça yaklaşıyor, etrafındaki renkler griye dönüyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 9,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora presses her palm to the glass as if holding Echo's reflection. Dialogue: Nora says: \"Hide. I'm here.\"",
+  "scene_tr": "Nora Echo'nun yansımasını avucuna alıyor gibi elini cama koyuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 10,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora runs into a crowded street. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora kalabalığın içine koşuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 11,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora stops in a back alley, out of breath; no one follows. Dialogue: Nora says: \"What was that?\"",
+  "scene_tr": "Arka sokakta nefes nefese duruyor, Umbra görünmüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 3,
+  "title": "Yankı",
+  "shot": 12,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: A tiny glowing light appears on Nora's shoulder: Echo, small as a spark. Dialogue: Echo says: \"The thing that erases escaped dreams. And now it has seen you too.\"",
+  "scene_tr": "Echo omzunda küçük bir ışık olarak beliriyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 1,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: Night; every window of the city glows with the same violet light. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"That night, the whole city had the same dream.\"",
+  "scene_tr": "Gece, şehrin bütün pencerelerinde aynı mor ışık",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: In the archive, thousands of spheres show the same image at once: a mysterious door. Dialogue: Nora says: \"They're all the same... they all see the same door.\"",
+  "scene_tr": "Arşivde binlerce küre aynı anda aynı görüntüyü gösteriyor: bir kapı",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 3,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias hurriedly throws cloths over the glowing spheres. Dialogue: Elias says: \"Don't look at them!\"",
+  "scene_tr": "Elias aceleyle kürelere örtü örtüyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 4,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Nora grabs Elias by the arm. Dialogue: Nora says: \"What are you hiding, Elias?\"",
+  "scene_tr": "Nora onu kolundan tutuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 5,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias stops and slowly takes off his spectacles. Dialogue: Elias says: \"If that door opens, people will never wake up again.\"",
+  "scene_tr": "Elias duruyor, gözlüğünü çıkarıyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 6,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Echo appears between Nora and Elias. Dialogue: Echo says: \"He's lying. If the door opens, people will remember.\"",
+  "scene_tr": "Echo aralarında beliriyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 7,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Elias recoils at the sight of Echo. Dialogue: Elias says: \"You... you were erased.\"",
+  "scene_tr": "Elias Echo'yu görünce geri çekiliyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 8,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora looks from Elias to Echo, confused. Dialogue: Nora says: \"Remember what?\"",
+  "scene_tr": "Nora ikisine bakıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 9,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: The archive ceiling trembles; dust pours from the shelves. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Arşivin tavanı titriyor, raflardan toz dökülüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 10,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Umbra appears at the far end of a long corridor. Dialogue: Elias says: \"It's here. Quick, give me the key, Nora!\"",
+  "scene_tr": "Uzak koridorda Umbra beliriyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 11,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora clutches the glowing silver key to her chest. Dialogue: Nora says: \"No.\"",
+  "scene_tr": "Nora anahtarı göğsüne bastırıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 4,
+  "title": "Uyumayan Şehir",
+  "shot": 12,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora grabs Echo's hand and runs; shelves go dark behind them. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"And for the first time, Nora broke the rule.\"",
+  "scene_tr": "Echo'nun elinden tutup koşuyor, arkada raflar kararıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 1,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: A narrow hidden corridor lit by old lanterns; Echo floats ahead of Nora. Dialogue: Echo says: \"This is the old part of the archive. Elias lets no one in here.\"",
+  "scene_tr": "Gizli bir dar koridor, eski fenerlerle aydınlık",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Old photographs scattered on a dusty desk. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Tozlu bir masada eski fotoğraflar",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 3,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora lifts a photo: a younger Elias holding the hand of a little girl. Dialogue: Nora says: \"This girl... it's me.\"",
+  "scene_tr": "Nora bir fotoğraf kaldırıyor: genç Elias ve küçük bir kız",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 4,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora turns the photo over and reads handwriting on the back. Dialogue: Nora says: \"'Nora, age 7. Her last dream was archived.'\"",
+  "scene_tr": "Fotoğrafın arkasında yazı, Nora okuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 5,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias appears in the doorway, tired. Dialogue: Elias says: \"I wasn't supposed to tell you.\"",
+  "scene_tr": "Elias kapıda beliriyor, sesi yorgun",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 6,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Elias slowly walks into the room. Dialogue: Elias says: \"As a child, you had very powerful dreams. They were changing reality.\"",
+  "scene_tr": "Elias yavaşça içeri giriyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 7,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Nora turns to Elias, eyes full of tears. Dialogue: Nora says: \"And you took it from me.\"",
+  "scene_tr": "Nora ona dönüyor, gözleri dolu",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 8,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Elias lowers his head. Dialogue: Elias says: \"To protect you. Echo was your strongest dream.\"",
+  "scene_tr": "Elias başını eğiyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 9,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Echo nestles close to Nora. Dialogue: Echo says: \"I was always here. I waited for you.\"",
+  "scene_tr": "Echo Nora'ya sokuluyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 10,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias's shadow stretches up the wall, turning into smoke. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Elias'ın gölgesi duvarda uzuyor, dumanlaşıyor gibi",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 11,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Nora notices and takes a step back. Dialogue: Nora says: \"Elias... your shadow.\"",
+  "scene_tr": "Nora bunu fark ediyor, geri adım atıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 5,
+  "title": "Bekçi",
+  "shot": 12,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias stares at the wall in fear. Dialogue: Elias says: \"Umbra is bound to me, Nora. I created it.\"",
+  "scene_tr": "Elias duvara bakıyor, korkuyla",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 1,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora stands before a glass sphere, her hand trembling. Dialogue: Echo says: \"If you want to stop Umbra, you must enter a dream.\"",
+  "scene_tr": "Nora bir kürenin önünde, eli titriyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora touches the sphere with the silver key; it bursts with light. Dialogue: Nora says: \"He said entering is forbidden.\" Echo says: \"He's the one who made the rules.\"",
+  "scene_tr": "Nora anahtarı küreye dokunduruyor, küre ışık saçıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 3,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora is pulled into the light. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora ışığın içine çekiliyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 4,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: An upside-down world: a city in the sky, clouds beneath her feet; Nora looks around. Dialogue: Nora says: \"This place... whose dream is it?\"",
+  "scene_tr": "Ters dönmüş bir dünya: gökyüzünde şehir, ayaklarının altında bulutlar",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 5,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: An upside-down staircase where a lonely boy sits; Echo beside Nora. Dialogue: Echo says: \"Elias's. The last dream he had as a child.\"",
+  "scene_tr": "Bir çocuğun yalnız oturduğu ters bir merdiven",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 6,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Young Elias (boy ~8, short silver-blond hair, grey eyes, oversized emerald sweater; VOICE: small tearful boy voice). Scene: Young Elias cries, holding a broken glass sphere. Dialogue: Young Elias says: \"I lost my mother's dream...\"",
+  "scene_tr": "Küçük Elias ağlıyor, elinde kırık bir küre",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 7,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Young Elias (boy ~8, short silver-blond hair, grey eyes, oversized emerald sweater; VOICE: small tearful boy voice). Scene: Nora kneels beside the boy. Dialogue: Nora says: \"A dream is never lost. It's only kept.\"",
+  "scene_tr": "Nora yanına diz çöküyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 8,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Young Elias (boy ~8, short silver-blond hair, grey eyes, oversized emerald sweater; VOICE: small tearful boy voice). Scene: The boy's tears turn into stars and float upward. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Çocuğun gözyaşları yıldıza dönüşüp yukarı akıyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 9,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: At the bottom of the stairs, Umbra's first form: a small cloud of black smoke; Echo watches. Dialogue: Echo says: \"Look. Umbra was born from his fear.\"",
+  "scene_tr": "Merdivenin dibinde Umbra'nın ilk hali: küçük bir duman bulutu",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 10,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Young Elias (boy ~8, short silver-blond hair, grey eyes, oversized emerald sweater; VOICE: small tearful boy voice). Scene: The smoke begins to wrap around the boy; Nora reaches toward him. Dialogue: Nora says: \"Don't be afraid. Look at me.\"",
+  "scene_tr": "Duman çocuğun etrafını sarmaya başlıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 11,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Young Elias (boy ~8, short silver-blond hair, grey eyes, oversized emerald sweater; VOICE: small tearful boy voice). Scene: The boy takes Nora's hand; the smoke pulls back. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Çocuk Nora'nın elini tutuyor, duman geri çekiliyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 6,
+  "title": "Ters Merdiven",
+  "shot": 12,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: The dream dissolves and Nora falls back into the archive. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"Now Umbra's weakness was clear.\"",
+  "scene_tr": "Rüya dağılıyor, Nora arşive geri düşüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 1,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: Violet light pulses through the archive like an alarm. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Arşivde alarm gibi titreyen mor ışık",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: A row of spheres on the shelves turns grey and goes dark one by one; Nora sees it. Dialogue: Nora says: \"The dreams are being erased!\"",
+  "scene_tr": "Raflardaki bir sıra küre tek tek griye dönüp sönüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 3,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: In the city, a woman stands still on the street, her face blank. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"Everyone whose dream was erased forgot something.\"",
+  "scene_tr": "Şehirde bir kadın sokakta duruyor, yüzü boş",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 4,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: Umbra glides between the shelves; everything it touches turns grey. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Umbra rafların arasında süzülüyor, dokunduğu her şey griye dönüyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 5,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Umbra (tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: Elias steps in front of Umbra, arms spread wide. Dialogue: Elias says: \"Stop! I summoned you, and I will stop you!\"",
+  "scene_tr": "Elias Umbra'nın önüne çıkıyor, ellerini açıyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 6,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum); Elias (tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Umbra's smoke wraps around Elias. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Umbra Elias'ın etrafını sarıyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 7,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora runs, screaming. Dialogue: Nora says: \"Elias!\"",
+  "scene_tr": "Nora bağırarak koşuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 8,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: The smoke clears: Elias is gone, only his spectacles lie on the floor. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Duman dağılıyor, Elias yok, sadece gözlüğü yerde",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 9,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora picks up the spectacles from the floor. Dialogue: Nora says: \"No... no...\"",
+  "scene_tr": "Nora gözlüğü yerden alıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 10,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Echo comes to Nora's side, her light dim. Dialogue: Echo says: \"It didn't destroy him. It trapped him in his own dream.\"",
+  "scene_tr": "Echo yanına geliyor, ışığı sönük",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 11,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora stands up, determined. Dialogue: Nora says: \"Then we'll get him out of there.\"",
+  "scene_tr": "Nora ayağa kalkıyor, kararlı",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 7,
+  "title": "Silinen Gece",
+  "shot": 12,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora grips the key tightly; it begins to glow brightly. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"Nora was the Archivist now.\"",
+  "scene_tr": "Nora anahtarı sıkıca kavrıyor, anahtar parlamaya başlıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 1,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: At the deepest part of the archive stands a giant gold-framed mirror; Echo floats before it. Dialogue: Echo says: \"This mirror is the heart of the archive. Everything is recorded here.\"",
+  "scene_tr": "Arşivin en dibinde dev, kenarları altın bir ayna",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 2,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora looks into the mirror; inside it is another archive. Dialogue: Nora says: \"An archive inside an archive?\"",
+  "scene_tr": "Nora aynaya bakıyor, aynada arşivin içinde başka bir arşiv görünüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 3,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: In the mirror: a city, people, the sky — all inside a glass sphere. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Aynada şehir, insanlar, gökyüzü — hepsi bir kürenin içinde",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 4,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora steps back in horror. Dialogue: Nora says: \"Is the real world a dream too?\"",
+  "scene_tr": "Nora dehşetle geri çekiliyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 5,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Echo floats beside Nora. Dialogue: Echo says: \"Maybe. Or maybe every dream is a world.\"",
+  "scene_tr": "Echo yanında süzülüyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 6,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias appears in the mirror, trapped inside a sphere. Dialogue: Elias says: \"Nora... Open the door.\"",
+  "scene_tr": "Aynada Elias beliriyor, bir kürenin içinde kapana kısılmış",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 7,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora places her palm on the mirror. Dialogue: Nora says: \"How do I open it?\"",
+  "scene_tr": "Nora avucunu aynaya koyuyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 8,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: Elias's image fades, his voice weakening. Dialogue: Elias says: \"Take back your own dream. Echo...\"",
+  "scene_tr": "Elias'ın sesi zayıflıyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 9,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: The mirror goes dark; Elias disappears; Nora stares. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Ayna kararıyor, Elias kayboluyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 10,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora turns to Echo. Dialogue: Nora says: \"What happens if I take you back?\"",
+  "scene_tr": "Nora Echo'e dönüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 11,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Echo smiles, a little sadly. Dialogue: Echo says: \"I become you. And you can dream again.\"",
+  "scene_tr": "Echo gülümsüyor, biraz hüzünlü",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 8,
+  "title": "Aynadaki Arşiv",
+  "shot": 12,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: Behind them, Umbra's faceless head appears on the mirror's surface. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"But Umbra was listening too.\"",
+  "scene_tr": "Arkalarında aynanın yüzeyinde Umbra'nın yüzsüz başı beliriyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 1,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: The whole archive turns grey; shelves slowly collapse. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"Umbra came one last time.\"",
+  "scene_tr": "Bütün arşiv grileşiyor, raflar yavaşça çöküyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 2,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: Umbra grows gigantic, rising to the ceiling. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Umbra devleşmiş, tavana kadar yükseliyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 3,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora stands in the middle, the glowing key in her hand. Dialogue: Nora says: \"I know you were born from fear.\"",
+  "scene_tr": "Nora ortada duruyor, elinde parlayan anahtar",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 4,
+  "refs": [
+   "Umbra"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Umbra (exactly the character from Image 1 - same face, hair and outfit; tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Umbra leans toward Nora; its hum grows louder. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Umbra ona doğru eğiliyor, uğultu artıyor",
+  "ref": "Umbra",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885478631231488/2e9fa6f9-0ec0-c27e-45d7-a3d92c0f74df_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 5,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora closes her eyes. Dialogue: Nora says: \"I'm not afraid anymore.\"",
+  "scene_tr": "Nora gözlerini kapatıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 6,
+  "refs": [
+   "Echo"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Echo (exactly the character from Image 1 - same face, hair and outfit; translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Echo moves in front of Nora, her light growing. Dialogue: Echo says: \"Are you ready, Nora?\"",
+  "scene_tr": "Echo Nora'nın önüne geçiyor, ışığı büyüyor",
+  "ref": "Echo",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885402059112448/de7f3e8f-43bd-288e-503b-3db2bedec45f_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 7,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Nora opens her arms. Dialogue: Nora says: \"Come home.\"",
+  "scene_tr": "Nora kollarını açıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 8,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Echo (translucent glowing child ~8 made of soft violet light with tiny drifting stars, bare feet floating; VOICE: soft playful child voice with a gentle echo). Scene: Echo becomes light and flows into Nora's chest. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Echo ışık olup Nora'nın göğsüne akıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 9,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora's eyes glow violet, her hair lifting in the air. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora'nın gözleri mor parlıyor, saçları havalanıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 10,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent); Umbra (tall faceless figure in a long coat of swirling black smoke, colours turn grey around it; never speaks, only a low deep hum). Scene: Nora raises her hand; Umbra's smoke turns to light and scatters. Dialogue: Nora says: \"I forgive you.\"",
+  "scene_tr": "Nora elini kaldırıyor, Umbra'nın dumanı ışığa dönüşüp dağılıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 11,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: The grey spheres regain their colours one by one. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Grileşen küreler tek tek yeniden renkleniyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 9,
+  "title": "Uyanış Protokolü",
+  "shot": 12,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent). Scene: As the smoke clears, Elias lies unconscious on the floor. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"And every erased dream came back.\"",
+  "scene_tr": "Duman dağılınca yerde Elias baygın yatıyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 1,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: Morning light streams into the archive; the shelves glow again. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Sabah ışığı arşive süzülüyor, raflar yeniden parlıyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 2,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Elias opens his eyes, Nora at his side. Dialogue: Elias says: \"You did it.\" Nora says: \"We did it.\"",
+  "scene_tr": "Elias gözlerini açıyor, Nora yanında",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 3,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Elias puts on his spectacles and looks at Nora. Dialogue: Elias says: \"Echo?\"",
+  "scene_tr": "Elias gözlüğünü takıyor, Nora'ya bakıyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 4,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora opens her palm; a small violet light glows inside. Dialogue: Nora says: \"Here. It was always here.\"",
+  "scene_tr": "Nora avucunu açıyor, içinde küçük mor bir ışık",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 5,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: In the city, people wake up, smile and look at the sky. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"That morning, everyone remembered something.\"",
+  "scene_tr": "Şehirde insanlar uyanıyor, gülümsüyor, gökyüzüne bakıyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 6,
+  "refs": [],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: none. Scene: In a cafe, a single butterfly flies out of a coffee cup; a woman laughs. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Kafede kahve fincanından tek bir kelebek uçuyor, kadın gülüyor",
+  "ref": null,
+  "refUrl": null
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 7,
+  "refs": [
+   "Elias"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Elias (exactly the character from Image 1 - same face, hair and outfit; tall man in late sixties, short silver hair, clean-shaven, grey eyes, thin silver-rimmed spectacles, dark emerald velvet coat, pocket-watch chain; VOICE: calm, deep, slightly tired older male voice, gentle British accent); Nora (young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Elias hands the silver key to Nora for good. Dialogue: Elias says: \"The archive is yours now. You make the rules.\"",
+  "scene_tr": "Elias Nora'ya pirinç anahtarı tamamen bırakıyor",
+  "ref": "Elias",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537885310180057088/cdb49be6-bef8-c212-6ccb-bede54cc9bd0_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 8,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora picks up an empty glass sphere. Dialogue: Nora says: \"My first rule: dreams will be free.\"",
+  "scene_tr": "Nora boş bir küreyi alıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 9,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora records her own dream into the sphere; it glows violet. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora küreye kendi rüyasını kaydediyor, küre mor parlıyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 10,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora writes on the sphere's label. Dialogue: Nora says: \"The last record... or the first.\"",
+  "scene_tr": "Etikete yazıyor: \"Nora — Son Kayıt\"",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 11,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Nora places the sphere on the shelf and turns away. Dialogue: no dialogue, ambient sound and music only.",
+  "scene_tr": "Nora küreyi rafa koyuyor, dönüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ },
+ {
+  "ep": 10,
+  "title": "Son Kayıt",
+  "shot": 12,
+  "refs": [
+   "Nora"
+  ],
+  "prompt": "Photorealistic live-action fantasy film shot, real human actors, cinematic lighting, 35mm film look, shallow depth of field, dreamy indigo-violet-fuchsia palette, floating dust of light, no cartoon, no on-screen text, no subtitles. All spoken dialogue is in English with natural pronunciation and accurate lip-sync; only the speaking character moves their lips. Characters in shot: Nora (exactly the character from Image 1 - same face, hair and outfit; young woman ~22, long straight copper-red hair in a low braid, amber eyes, star-shaped birthmark under left eye, midnight-blue archivist coat with silver buttons, glowing silver key necklace; VOICE: warm, clear young female voice, soft American accent). Scene: Behind her, a sphere cracks and a new light floats out. Audio: Narrator voice-over (deep, warm, calm male storyteller voice; nobody on screen speaks). Dialogue: Narrator says: \"And that night... another dream escaped from the archive.\"",
+  "scene_tr": "Arkasında raflardan bir küre çatlıyor, içinden yeni bir ışık süzülüyor",
+  "ref": "Nora",
+  "refUrl": "https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png"
+ }
+]

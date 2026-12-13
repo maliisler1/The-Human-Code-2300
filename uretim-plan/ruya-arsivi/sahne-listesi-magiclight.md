@@ -153,7 +153,7 @@ Mekân: **Rüya Arşivi** — sonsuz yükselen raflar, her rafta içinde dönen 
 | 7 | Nora avucunu aynaya koyuyor | Nora: "Nasıl açarım?" |
 | 8 | Elias'ın sesi zayıflıyor | Elias: "Kendi rüyanı geri al. Echo'yu..." |
 | 9 | Ayna kararıyor, Elias kayboluyor | — |
-| 10 | Nora Echo'e dönüyor | Nora: "Seni geri alırsam ne olur?" |
+| 10 | Nora Echo'ya dönüyor | Nora: "Seni geri alırsam ne olur?" |
 | 11 | Echo gülümsüyor, biraz hüzünlü | Echo: "Ben sen olurum. Ve sen yeniden rüya görebilirsin." |
 | 12 | Arkalarında aynanın yüzeyinde Umbra'nın yüzsüz başı beliriyor | Anlatıcı: "Ama Umbra de dinliyordu." |
 

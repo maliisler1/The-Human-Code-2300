@@ -312,6 +312,7 @@
       "tr": "Yeni",
       "en": "New",
       "members": [
+        "nugget",
         "they-are-strange",
         "kacaklar",
         "bobolar",
@@ -386,6 +387,7 @@
       "tr": "Mutfak kahramanları",
       "en": "Kitchen heroes",
       "members": [
+        "nugget",
         "bobolar",
         "lemi",
         "pizzo",
@@ -481,6 +483,33 @@
     }
   ],
   "characters": [
+    {
+      "key": "nugget",
+      "name": "Nugget",
+      "tr": "Minik, çıtır bir tavuk nugget'ı. Her bölümde yenmekten kıl payı kaçar. Hiç konuşmaz, ama herkes anlar.",
+      "en": "A tiny crispy chicken nugget. Every episode it narrowly escapes being eaten. It never speaks, but everyone understands.",
+      "episodes": 20,
+      "loc": {
+        "de": "Ein winziges knuspriges Chicken Nugget. In jeder Folge entkommt es knapp dem Gegessenwerden. Es spricht nie, aber jeder versteht es.",
+        "fr": "Un minuscule nugget de poulet croustillant. À chaque épisode, il échappe de justesse à la dégustation. Il ne parle jamais, mais tout le monde comprend.",
+        "es": "Un diminuto nugget de pollo crujiente. En cada episodio se salva por poco de ser comido. Nunca habla, pero todos lo entienden.",
+        "pt": "Um nugget de frango minúsculo e crocante. Em cada episódio, escapa por pouco de ser comido. Nunca fala, mas todos entendem.",
+        "it": "Un minuscolo nugget di pollo croccante. In ogni episodio sfugge per un pelo a chi vuole mangiarlo. Non parla mai, ma tutti capiscono.",
+        "ru": "Крошечный хрустящий куриный наггетс. В каждой серии он чудом спасается от того, чтобы его съели. Он не говорит, но понятно всем.",
+        "ar": "قطعة ناغتس دجاج صغيرة ومقرمشة. في كل حلقة تنجو بأعجوبة من أن تُؤكل. لا تتكلم أبدًا، لكن الجميع يفهمها.",
+        "hi": "एक नन्हा कुरकुरा चिकन नगेट। हर एपिसोड में वह खाए जाने से बाल-बाल बचता है। वह कभी बोलता नहीं, पर सब समझते हैं।",
+        "zh": "一块小小的酥脆鸡块。每一集它都险些被吃掉。它从不说话，但人人都懂。",
+        "ja": "小さなサクサクのチキンナゲット。毎回、食べられそうになってギリギリで逃げ出す。しゃべらないけれど、みんなに伝わる。",
+        "ko": "작고 바삭한 치킨 너겟. 매 화마다 먹히기 직전에 아슬아슬하게 탈출한다. 말은 없지만 누구나 알아듣는다.",
+        "id": "Nugget ayam mungil yang renyah. Di setiap episode ia nyaris saja dimakan. Ia tak pernah bicara, tapi semua orang mengerti.",
+        "vi": "Một miếng gà viên giòn tan bé xíu. Tập nào nó cũng suýt bị ăn mất trong gang tấc. Nó không nói, nhưng ai cũng hiểu.",
+        "bn": "এক টুকরো ছোট্ট মচমচে চিকেন নাগেট। প্রতি পর্বে সে খাওয়া হওয়া থেকে অল্পের জন্য বেঁচে যায়। সে কথা বলে না, তবু সবাই বোঝে।",
+        "ur": "ایک ننھا سا کرسپی چکن نگٹ۔ ہر قسط میں وہ کھائے جانے سے بال بال بچتا ہے۔ وہ بولتا نہیں، مگر سب سمجھ لیتے ہیں۔",
+        "mr": "एक छोटासा कुरकुरीत चिकन नगेट. प्रत्येक भागात तो खाल्ला जाण्यापासून थोडक्यात वाचतो. तो बोलत नाही, पण सगळ्यांना कळतं.",
+        "te": "ఒక చిన్న కరకరలాడే చికెన్ నగెట్. ప్రతి ఎపిసోడ్‌లో అది తినబడకుండా తృటిలో తప్పించుకుంటుంది. అది మాట్లాడదు, కానీ అందరికీ అర్థమవుతుంది.",
+        "ta": "ஒரு குட்டி மொறுமொறுப்பான சிக்கன் நகெட். ஒவ்வொரு எபிசோடிலும் சாப்பிடப்படாமல் நூலிழையில் தப்பிக்கிறது. அது பேசாது, ஆனாலும் எல்லோருக்கும் புரியும்."
+      }
+    },
     {
       "key": "they-are-strange",
       "name": "They Are Strange",

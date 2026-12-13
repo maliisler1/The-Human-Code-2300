@@ -8,6 +8,13 @@ import { useAppState } from "@/lib/store";
 const GAMES_ORIGIN = "https://aimultiversecinema.com";
 const GAMES_URL = `${GAMES_ORIGIN}/oyna`;
 
+// Rüya Arşivi oyunları uygulamanın içinde durur (public/oyunlar/...), internetten bağımsız açılır.
+const RUYA_GAMES = [
+  { key: "ruya-kanadi", title: "Rüya Kanadı", sub: "Karakterini ve aracını seç, iki dünyada uç ve savaş. Sonsuz mod.", cover: "/oyunlar/ruya-kanadi/assets/bg_dream.webp" },
+  { key: "yanki-dongusu", title: "Yankı Döngüsü", sub: "3B zaman döngüsü bulmacası: kendi yankılarınla kapıları aç.", cover: "/oyunlar/ruya-kanadi/assets/bg_crystal.webp" },
+  { key: "ruya-avcisi", title: "Rüya Avcısı", sub: "Kaçan rüyaları yakala, Umbra'nın dumanından kaç.", cover: "/oyunlar/ruya-kanadi/assets/bg_sakura.webp" },
+] as const;
+
 export const Route = createFileRoute("/oyun")({
   head: () => ({ meta: [{ title: "Games — AI Multiverse Cinema" }] }),
   component: GamesPage,
@@ -23,6 +30,7 @@ function GamesPage() {
     typeof navigator === "undefined" ? true : navigator.onLine,
   );
   const [attempt, setAttempt] = useState(0);
+  const [ruya, setRuya] = useState<string | null>(null);
 
   const send = () =>
     frame.current?.contentWindow?.postMessage({ type: "amc-access", owned }, GAMES_ORIGIN);
@@ -48,8 +56,38 @@ function GamesPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [owned]);
 
+  if (ruya) {
+    return (
+      <AppShell>
+        <div className="flex items-center justify-between px-3 py-2">
+          <button onClick={() => setRuya(null)} className="rounded-full border border-gold/40 px-4 py-2 text-sm font-bold">← Oyunlar</button>
+          <span className="text-sm font-extrabold text-gold">{RUYA_GAMES.find((g) => g.key === ruya)?.title}</span>
+        </div>
+        <iframe
+          src={`/oyunlar/${ruya}/index.html`}
+          title="Rüya Arşivi oyunu"
+          allow="fullscreen; autoplay"
+          className="block w-full border-0"
+          style={{ height: "calc(100dvh - 9rem)" }}
+        />
+      </AppShell>
+    );
+  }
+
   return (
     <AppShell>
+      <section className="mx-3 mt-3 rounded-3xl border border-gold/30 bg-gradient-to-b from-primary/15 via-card/40 to-transparent p-3">
+        <p className="px-1 text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">Rüya Arşivi Oyunları</p>
+        <div className="mt-2 grid gap-3 sm:grid-cols-3">
+          {RUYA_GAMES.map((g) => (
+            <button key={g.key} onClick={() => setRuya(g.key)} className="overflow-hidden rounded-2xl border border-white/10 bg-card text-left transition hover:border-gold/60">
+              <img src={g.cover} alt="" className="h-28 w-full object-cover" loading="lazy" />
+              <span className="block px-3 pt-2 text-base font-extrabold">{g.title}</span>
+              <span className="block px-3 pb-3 text-xs text-muted-foreground">{g.sub}</span>
+            </button>
+          ))}
+        </div>
+      </section>
       {online ? (
         <iframe
           key={attempt}

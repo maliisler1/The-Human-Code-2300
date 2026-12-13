@@ -1,0 +1,40 @@
+1
+00:00:01,000 --> 00:00:09,500
+Este espejo es el corazón del archivo. Todo queda registrado aquí.
+
+2
+00:00:11,000 --> 00:00:19,500
+¿Un archivo dentro de un archivo?
+
+3
+00:00:31,000 --> 00:00:39,500
+¿El mundo real también es un sueño?
+
+4
+00:00:41,000 --> 00:00:49,500
+Quizás. O quizás cada sueño es un mundo.
+
+5
+00:00:51,000 --> 00:00:59,500
+Nora… abre la puerta.
+
+6
+00:01:01,000 --> 00:01:09,500
+¿Cómo la abro?
+
+7
+00:01:11,000 --> 00:01:19,500
+Recupera tu propio sueño. Echo…
+
+8
+00:01:31,000 --> 00:01:39,500
+¿Qué pasa si te recupero?
+
+9
+00:01:41,000 --> 00:01:49,500
+Me convierto en ti. Y podrás volver a soñar.
+
+10
+00:01:51,000 --> 00:01:59,500
+Pero Umbra también escuchaba.
+

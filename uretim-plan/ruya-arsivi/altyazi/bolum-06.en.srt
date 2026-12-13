@@ -1,6 +1,6 @@
 1
 00:00:01,000 --> 00:00:09,500
-If you want to stop the Shadow, you must enter a dream.
+If you want to stop Umbra, you must enter a dream.
 
 2
 00:00:11,000 --> 00:00:19,500
@@ -12,7 +12,7 @@ This place... whose dream is it?
 
 4
 00:00:41,000 --> 00:00:49,500
-Selim's. The last dream he had as a child.
+Elias's. The last dream he had as a child.
 
 5
 00:00:51,000 --> 00:00:59,500
@@ -24,7 +24,7 @@ A dream is never lost. It's only kept.
 
 7
 00:01:21,000 --> 00:01:29,500
-Look. The Shadow was born from his fear.
+Look. Umbra was born from his fear.
 
 8
 00:01:31,000 --> 00:01:39,500
@@ -32,5 +32,5 @@ Don't be afraid. Look at me.
 
 9
 00:01:51,000 --> 00:01:59,500
-Now the Shadow's weakness was clear.
+Now Umbra's weakness was clear.
 

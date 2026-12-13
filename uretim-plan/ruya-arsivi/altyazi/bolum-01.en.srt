@@ -1,22 +1,22 @@
 1
 00:00:01,000 --> 00:00:09,500
-Every night, millions of people dream.
+Every night, everyone in the world dreams.
 
 2
 00:00:11,000 --> 00:00:19,500
-And every dream goes somewhere. To the Dream Archive.
+And before morning, every dream is carried somewhere. To the Dream Archive.
 
 3
 00:00:21,000 --> 00:00:29,500
-Is this it... is this really the place?
+The invitation had no address... but I found it.
 
 4
 00:00:31,000 --> 00:00:39,500
-Welcome, Mira. The night shift has been waiting for you.
+Right on time, Nora. The night shift is about to begin.
 
 5
 00:00:41,000 --> 00:00:49,500
-Each sphere is one person's night. Don't break it, don't open it, just keep it.
+Each sphere is one person's night. Don't break it, don't open it... just keep it.
 
 6
 00:00:51,000 --> 00:00:59,500
@@ -24,11 +24,11 @@ Is it forbidden to look inside? — Looking is allowed. Entering is forbidden.
 
 7
 00:01:01,000 --> 00:01:09,500
-This key is yours now. Don't lose it.
+This key opens every shelf. Never lose it.
 
 8
 00:01:21,000 --> 00:01:29,500
-Mr. Selim?.. Is someone there?
+Elias?.. Is someone there?
 
 9
 00:01:41,000 --> 00:01:49,500
@@ -36,5 +36,5 @@ You can see me... can't you?
 
 10
 00:01:51,000 --> 00:01:59,500
-That night, a dream escaped from the archive.
+That night, for the first time, a dream escaped from the archive.
 

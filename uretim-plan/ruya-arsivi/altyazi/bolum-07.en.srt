@@ -12,7 +12,7 @@ Stop! I summoned you, and I will stop you!
 
 4
 00:01:01,000 --> 00:01:09,500
-Mr. Selim!
+Elias!
 
 5
 00:01:21,000 --> 00:01:29,500
@@ -28,5 +28,5 @@ Then we'll get him out of there.
 
 8
 00:01:51,000 --> 00:01:59,500
-Mira was the Archivist now.
+Nora was the Archivist now.
 

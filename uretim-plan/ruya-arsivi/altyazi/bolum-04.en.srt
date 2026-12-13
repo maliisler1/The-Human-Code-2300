@@ -12,7 +12,7 @@ Don't look at them!
 
 4
 00:00:31,000 --> 00:00:39,500
-What are you hiding, Mr. Selim?
+What are you hiding, Elias?
 
 5
 00:00:41,000 --> 00:00:49,500
@@ -32,7 +32,7 @@ Remember what?
 
 9
 00:01:31,000 --> 00:01:39,500
-It's here. Quick, give me the key, Mira!
+It's here. Quick, give me the key, Nora!
 
 10
 00:01:41,000 --> 00:01:49,500
@@ -40,5 +40,5 @@ No.
 
 11
 00:01:51,000 --> 00:01:59,500
-And for the first time, Mira broke the rule.
+And for the first time, Nora broke the rule.
 

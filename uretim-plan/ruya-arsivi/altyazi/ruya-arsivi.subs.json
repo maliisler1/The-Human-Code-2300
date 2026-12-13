@@ -44,28 +44,28 @@
   ],
   "text": {
    "tr": [
-    "Her gece milyonlarca insan rüya görür.",
-    "Ve her rüya bir yere gider. Rüya Arşivi'ne.",
-    "Burası mı... gerçekten burası mı?",
-    "Hoş geldin Mira. Gece vardiyası seni bekliyordu.",
-    "Her küre bir insanın bir gecesi. Kırma, açma, sadece sakla.",
-    "İçlerine bakmak yasak mı? — Bakmak serbest. Girmek yasak.",
-    "Bu anahtar seninle. Kaybetme.",
-    "Selim Bey?.. Orada biri mi var?",
-    "Beni görebiliyorsun... değil mi?",
-    "O gece arşivden bir rüya kaçtı."
+    "Her gece, dünyadaki herkes rüya görür.",
+    "Ve her rüya, sabah olmadan bir yere taşınır. Rüya Arşivi'ne.",
+    "Davet mektubunda adres yoktu... ama buldum.",
+    "Tam vaktinde Nora. Gece vardiyası başlamak üzere.",
+    "Her küre bir insanın bir gecesi. Kırma, açma... sadece sakla.",
+    "İçine bakmak yasak mı? — Bakmak serbest. Girmek yasak.",
+    "Bu anahtar bütün rafları açar. Asla kaybetme.",
+    "Elias?.. Orada biri mi var?",
+    "Sen beni görebiliyorsun... değil mi?",
+    "O gece, arşivden ilk kez bir rüya kaçtı."
    ],
    "en": [
-    "Every night, millions of people dream.",
-    "And every dream goes somewhere. To the Dream Archive.",
-    "Is this it... is this really the place?",
-    "Welcome, Mira. The night shift has been waiting for you.",
-    "Each sphere is one person's night. Don't break it, don't open it, just keep it.",
+    "Every night, everyone in the world dreams.",
+    "And before morning, every dream is carried somewhere. To the Dream Archive.",
+    "The invitation had no address... but I found it.",
+    "Right on time, Nora. The night shift is about to begin.",
+    "Each sphere is one person's night. Don't break it, don't open it... just keep it.",
     "Is it forbidden to look inside? — Looking is allowed. Entering is forbidden.",
-    "This key is yours now. Don't lose it.",
-    "Mr. Selim?.. Is someone there?",
+    "This key opens every shelf. Never lose it.",
+    "Elias?.. Is someone there?",
     "You can see me... can't you?",
-    "That night, a dream escaped from the archive."
+    "That night, for the first time, a dream escaped from the archive."
    ]
   }
  },
@@ -116,25 +116,25 @@
    "tr": [
     "Bir rüya nasıl kaçar ki?",
     "İsim yok. Tarih yok. Bu rüya kimin?",
-    "Bazı rüyaların sahibi olmaz Mira. Onları unut.",
+    "Bazı rüyaların sahibi olmaz Nora. Onları unut.",
     "Biri bu sayfayı yırtmış.",
     "Buradayım!",
     "Dur! Sana zarar vermeyeceğim!",
     "Beni geri koyacak mısın?",
     "Bilmiyorum. Önce kim olduğunu söyle.",
-    "Ben senin rüyandım Mira. Çok uzun zaman önce.",
+    "Ben senin rüyandım Nora. Çok uzun zaman önce.",
     "Benim mi?.."
    ],
    "en": [
     "How can a dream escape?",
     "No name. No date. Whose dream is this?",
-    "Some dreams have no owner, Mira. Forget them.",
+    "Some dreams have no owner, Nora. Forget them.",
     "Someone tore out this page.",
     "I'm here!",
     "Wait! I won't hurt you!",
     "Are you going to put me back?",
     "I don't know. First tell me who you are.",
-    "I was your dream, Mira. A long, long time ago.",
+    "I was your dream, Nora. A long, long time ago.",
     "Mine?.."
    ]
   }
@@ -180,7 +180,7 @@
     "Bu... olmaz.",
     "Ben dışarı çıktığımdan beri kapı aralık kaldı.",
     "Hangi kapı? — Rüyalarla gerçeğin arasındaki.",
-    "Gölge... beni buldu.",
+    "Umbra... beni buldu.",
     "Saklan. Ben buradayım.",
     "O neydi?",
     "Kaçan rüyaları silen şey. Ve şimdi seni de gördü."
@@ -190,7 +190,7 @@
     "This... can't be.",
     "Since I got out, the door has been left ajar.",
     "Which door? — The one between dreams and reality.",
-    "The Shadow... found me.",
+    "Umbra... found me.",
     "Hide. I'm here.",
     "What was that?",
     "The thing that erases escaped dreams. And now it has seen you too."
@@ -249,27 +249,27 @@
     "O gece bütün şehir aynı rüyayı gördü.",
     "Hepsi aynı... hepsi aynı kapıyı görüyor.",
     "Bakma onlara!",
-    "Ne saklıyorsunuz Selim Bey?",
+    "Ne saklıyorsunuz Elias?",
     "O kapı açılırsa insanlar bir daha uyanamaz.",
     "Yalan söylüyor. Kapı açılırsa insanlar hatırlar.",
     "Sen... sen silinmiştin.",
     "Neyi hatırlar?",
-    "Geldi. Çabuk, anahtarı ver Mira!",
+    "Geldi. Çabuk, anahtarı ver Nora!",
     "Hayır.",
-    "Ve Mira ilk kez kuralı çiğnedi."
+    "Ve Nora ilk kez kuralı çiğnedi."
    ],
    "en": [
     "That night, the whole city had the same dream.",
     "They're all the same... they all see the same door.",
     "Don't look at them!",
-    "What are you hiding, Mr. Selim?",
+    "What are you hiding, Elias?",
     "If that door opens, people will never wake up again.",
     "He's lying. If the door opens, people will remember.",
     "You... you were erased.",
     "Remember what?",
-    "It's here. Quick, give me the key, Mira!",
+    "It's here. Quick, give me the key, Nora!",
     "No.",
-    "And for the first time, Mira broke the rule."
+    "And for the first time, Nora broke the rule."
    ]
   }
  },
@@ -318,28 +318,28 @@
   ],
   "text": {
    "tr": [
-    "Burası arşivin eski kısmı. Selim buraya kimseyi almaz.",
+    "Burası arşivin eski kısmı. Elias buraya kimseyi almaz.",
     "Bu kız... bu benim.",
-    "'Mira, 7 yaşında. Son rüyası saklandı.'",
+    "'Nora, 7 yaşında. Son rüyası saklandı.'",
     "Sana söylememem gerekiyordu.",
     "Çocukken çok güçlü rüyalar görüyordun. Gerçeği değiştiriyorlardı.",
     "Ve siz onu benden aldınız.",
-    "Seni korumak için. Lumen senin en güçlü rüyandı.",
+    "Seni korumak için. Echo senin en güçlü rüyandı.",
     "Ben hep buradaydım. Seni bekledim.",
-    "Selim Bey... gölgeniz.",
-    "Gölge bana bağlı Mira. Onu ben yarattım."
+    "Elias... gölgeniz.",
+    "Umbra bana bağlı Nora. Onu ben yarattım."
    ],
    "en": [
-    "This is the old part of the archive. Selim lets no one in here.",
+    "This is the old part of the archive. Elias lets no one in here.",
     "This girl... it's me.",
-    "'Mira, age 7. Her last dream was archived.'",
+    "'Nora, age 7. Her last dream was archived.'",
     "I wasn't supposed to tell you.",
     "As a child, you had very powerful dreams. They were changing reality.",
     "And you took it from me.",
-    "To protect you. Lumen was your strongest dream.",
+    "To protect you. Echo was your strongest dream.",
     "I was always here. I waited for you.",
-    "Mr. Selim... your shadow.",
-    "The Shadow is bound to me, Mira. I created it."
+    "Elias... your shadow.",
+    "Umbra is bound to me, Nora. I created it."
    ]
   }
  },
@@ -384,26 +384,26 @@
   ],
   "text": {
    "tr": [
-    "Gölge'yi durdurmak istiyorsan bir rüyanın içine girmelisin.",
+    "Umbra'yı durdurmak istiyorsan bir rüyanın içine girmelisin.",
     "Girmek yasak, dedi. — Kuralları o koydu.",
     "Burası... kimin rüyası?",
-    "Selim'in. Küçükken gördüğü son rüya.",
+    "Elias'ın. Küçükken gördüğü son rüya.",
     "Annemin rüyasını kaybettim...",
     "Bir rüya kaybolmaz. Sadece saklanır.",
-    "Bak. Gölge onun korkusundan doğmuş.",
+    "Bak. Umbra onun korkusundan doğmuş.",
     "Korkma. Bak bana.",
-    "Gölge'nin zayıf noktası artık belliydi."
+    "Umbra'nın zayıf noktası artık belliydi."
    ],
    "en": [
-    "If you want to stop the Shadow, you must enter a dream.",
+    "If you want to stop Umbra, you must enter a dream.",
     "He said entering is forbidden. — He's the one who made the rules.",
     "This place... whose dream is it?",
-    "Selim's. The last dream he had as a child.",
+    "Elias's. The last dream he had as a child.",
     "I lost my mother's dream...",
     "A dream is never lost. It's only kept.",
-    "Look. The Shadow was born from his fear.",
+    "Look. Umbra was born from his fear.",
     "Don't be afraid. Look at me.",
-    "Now the Shadow's weakness was clear."
+    "Now Umbra's weakness was clear."
    ]
   }
  },
@@ -447,21 +447,21 @@
     "Rüyalar siliniyor!",
     "Rüyası silinen herkes bir şeyini unutuyordu.",
     "Dur! Seni ben çağırdım, ben de durduracağım!",
-    "Selim Bey!",
+    "Elias!",
     "Hayır... hayır...",
     "Onu yok etmedi. Kendi rüyasına hapsetti.",
     "O zaman onu oradan çıkaracağız.",
-    "Arşivci artık Mira'ydı."
+    "Arşivci artık Nora'ydı."
    ],
    "en": [
     "The dreams are being erased!",
     "Everyone whose dream was erased forgot something.",
     "Stop! I summoned you, and I will stop you!",
-    "Mr. Selim!",
+    "Elias!",
     "No... no...",
     "It didn't destroy him. It trapped him in his own dream.",
     "Then we'll get him out of there.",
-    "Mira was the Archivist now."
+    "Nora was the Archivist now."
    ]
   }
  },
@@ -514,24 +514,24 @@
     "Bir arşivin içinde... bir arşiv daha?",
     "Gerçek dünya da mı bir rüya?",
     "Belki. Ya da her rüya da bir dünya.",
-    "Mira... Kapıyı aç.",
+    "Nora... Kapıyı aç.",
     "Nasıl açarım?",
-    "Kendi rüyanı geri al. Lumen'i...",
+    "Kendi rüyanı geri al. Echo'yu...",
     "Seni geri alırsam ne olur?",
     "Ben sen olurum. Ve sen yeniden rüya görebilirsin.",
-    "Ama Gölge de dinliyordu."
+    "Ama Umbra de dinliyordu."
    ],
    "en": [
     "This mirror is the heart of the archive. Everything is recorded here.",
     "An archive inside an archive?",
     "Is the real world a dream too?",
     "Maybe. Or maybe every dream is a world.",
-    "Mira... Open the door.",
+    "Nora... Open the door.",
     "How do I open it?",
-    "Take back your own dream. Lumen...",
+    "Take back your own dream. Echo...",
     "What happens if I take you back?",
     "I become you. And you can dream again.",
-    "But the Shadow was listening too."
+    "But Umbra was listening too."
    ]
   }
  },
@@ -568,19 +568,19 @@
   ],
   "text": {
    "tr": [
-    "Gölge son bir kez geldi.",
+    "Umbra son bir kez geldi.",
     "Senin korkudan doğduğunu biliyorum.",
     "Ben artık korkmuyorum.",
-    "Hazır mısın Mira?",
+    "Hazır mısın Nora?",
     "Eve gel.",
     "Seni affediyorum.",
     "Ve silinen her rüya geri döndü."
    ],
    "en": [
-    "The Shadow came one last time.",
+    "Umbra came one last time.",
     "I know you were born from fear.",
     "I'm not afraid anymore.",
-    "Are you ready, Mira?",
+    "Are you ready, Nora?",
     "Come home.",
     "I forgive you.",
     "And every erased dream came back."
@@ -625,7 +625,7 @@
   "text": {
    "tr": [
     "Başardın. — Başardık.",
-    "Lumen?",
+    "Echo?",
     "Burada. Hep buradaydı.",
     "O sabah herkes bir şeyi hatırladı.",
     "Arşiv artık senin. Kuralları da sen koy.",
@@ -635,7 +635,7 @@
    ],
    "en": [
     "You did it. — We did it.",
-    "Lumen?",
+    "Echo?",
     "Here. It was always here.",
     "That morning, everyone remembered something.",
     "The archive is yours now. You make the rules.",

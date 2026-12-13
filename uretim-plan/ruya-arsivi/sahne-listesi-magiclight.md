@@ -190,3 +190,10 @@ Mekân: **Rüya Arşivi** — sonsuz yükselen raflar, her rafta içinde dönen 
 | 10 | Etikete yazıyor: "Nora — Son Kayıt" | Nora: "Son kayıt... ya da ilk." |
 | 11 | Nora küreyi rafa koyuyor, dönüyor | — |
 | 12 | Arkasında raflardan bir küre çatlıyor, içinden yeni bir ışık süzülüyor | Anlatıcı: "Ve o gece... arşivden bir rüya daha kaçtı." |
+
+---
+
+## Üretim notları
+- **Nora referans portresi** (MagicLight Image · GPT Image 2, 13 Aralık 2026):
+  https://skillsrc.octask.ai/gpt-image-2/7537883084013826048/2708fabf-dd89-3d34-d15a-37ad28e4270c_0.png
+  Nora'nın geçtiği her çekime "Add references" ile eklenir.

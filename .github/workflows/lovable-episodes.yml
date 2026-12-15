@@ -126,3 +126,4 @@ jobs:
               except urllib.error.HTTPError as e:
                   print('HATA', f, e.code, e.read()[:200])
           PY
+# eşitleme 2026-12-15

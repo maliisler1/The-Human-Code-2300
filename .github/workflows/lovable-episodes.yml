@@ -127,3 +127,4 @@ jobs:
                   print('HATA', f, e.code, e.read()[:200])
           PY
 # eşitleme 2026-12-15
+# eşitleme 2026-12-15T0921

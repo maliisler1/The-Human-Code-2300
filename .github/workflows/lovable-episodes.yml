@@ -68,6 +68,12 @@ jobs:
               print(file, 'uygulamada güncellendi')
           PY
 
+
+  altyazi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
       - name: Altyazıları yükle
         env:
           APP_ENDPOINT: https://aimultiversecinema.com/api/public/github-subtitles

@@ -38,7 +38,7 @@ jobs:
                   return json.load(response)
 
           # Aktarılan diziler (yeni dizi eklenince buraya ve aşağıdaki altyazı adımına yazılır).
-          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri']
+          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri','lumi']
           files = []
           for slug in SERIES:
               files += sorted(glob.glob('diziler/' + slug + '/assets/out/Bolum*.mp4'), key=lambda p: int(re.search(r'Bolum(\d+)', p).group(1)))[:20]

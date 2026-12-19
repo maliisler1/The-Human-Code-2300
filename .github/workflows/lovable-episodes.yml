@@ -97,7 +97,7 @@ jobs:
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0
           vtts = []
-          for slug in ['yarinin-mucitleri']:
+          for slug in ['lumi']:
               vtts += sorted(glob.glob('diziler/' + slug + '/assets/altyazi/bolum-*/*.vtt'))
           for f in vtts:
               if os.path.basename(f)[:-4] not in LANGS: continue

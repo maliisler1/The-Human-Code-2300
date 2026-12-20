@@ -2,7 +2,7 @@ const sl=ms=>new Promise(r=>setTimeout(r,ms));
 const src=await (await fetch('https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/7cd88d4f1acfcbf3c027bb01afaabb79e4cc5e61/gh/ss/runep.js')).text();
 await new (Object.getPrototypeOf(async function(){}).constructor)(src)();
 const B='https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/ref-gecici/gh/cb/';
-window.__YM=[];for(let n=1;n<=1;n++){window.__YM=window.__YM.concat(await (await fetch(B+'ep'+n+'_scenes.json',{cache:'no-store'})).json())}
+window.__YM=[];for(let n=1;n<=20;n++){window.__YM=window.__YM.concat(await (await fetch(B+'ep'+n+'_scenes.json',{cache:'no-store'})).json())}
 window.__H=window.__H||{};
 if(!window.__hk3){window.__hk3=true;const o=XMLHttpRequest.prototype.open,s=XMLHttpRequest.prototype.setRequestHeader;XMLHttpRequest.prototype.open=function(m,u){this.__u=String(u);return o.apply(this,arguments)};XMLHttpRequest.prototype.setRequestHeader=function(k,v){if(/animated-image\/query/.test(this.__u||''))window.__H[k]=v;return s.apply(this,arguments)}}
 const lab=[...document.querySelectorAll('*')].find(e=>e.children.length===0&&/^In Progress$/i.test(e.textContent.trim()));let cb=null,p=lab;for(let i=0;i<4&&!cb;i++){p=p.parentElement;cb=p.querySelector('input[type=checkbox]')}const t=cb||lab;t.click();await sl(2500);t.click();await sl(3000);

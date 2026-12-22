@@ -34,8 +34,12 @@ jobs:
 
           def call(body):
               request = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
-              with urllib.request.urlopen(request, timeout=60) as response:
-                  return json.load(response)
+              try:
+                  with urllib.request.urlopen(request, timeout=60) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as e:
+                  print('API HATASI', e.code, repr(e.read()[:500]), flush=True)
+                  raise
 
           # Aktarılan diziler (yeni dizi eklenince buraya ve aşağıdaki altyazı adımına yazılır).
           SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri','lumi','kurtarma-ekibi','pip','juno']

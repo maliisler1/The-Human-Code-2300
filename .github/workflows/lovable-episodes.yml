@@ -26,23 +26,27 @@ jobs:
           python3 - <<'PY'
           import glob, hashlib, json, os, re, subprocess, urllib.request, urllib.error, urllib.parse
 
+          import time as _t
           endpoint = os.environ['APP_ENDPOINT']
           oidc_url = os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'] + '&audience=lovable-episode-import'
-          oidc_request = urllib.request.Request(oidc_url, headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']})
-          with urllib.request.urlopen(oidc_request, timeout=30) as response:
-              token = json.load(response)['value']
+          _tok = {'v': None, 't': 0}
+          def token():
+              if _t.time() - _tok['t'] > 150:
+                  rq = urllib.request.Request(oidc_url, headers={'Authorization': 'Bearer ' + os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']})
+                  with urllib.request.urlopen(rq, timeout=30) as rp: _tok['v'] = json.load(rp)['value']
+                  _tok['t'] = _t.time()
+              return _tok['v']
 
-          import time as _t
           def call(body):
-              for deneme in range(8):
-                  request = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
+              for deneme in range(6):
+                  request = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token(), 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
                   try:
                       with urllib.request.urlopen(request, timeout=60) as response:
                           return json.load(response)
                   except urllib.error.HTTPError as e:
                       govde = e.read()[:300]
-                      if e.code in (403, 429, 502, 503) and deneme < 7:
-                          print('bekle', e.code, deneme, flush=True); _t.sleep(60 * (deneme + 1)); continue
+                      if e.code in (403, 429, 502, 503) and deneme < 5:
+                          print('bekle', e.code, deneme, flush=True); _t.sleep(45); continue
                       print('API HATASI', e.code, repr(govde), flush=True)
                       raise
 
@@ -101,13 +105,13 @@ jobs:
                   tok['t'] = time.time()
               return tok['v']
           def call(body):
-              for deneme in range(8):
+              for deneme in range(6):
                   q = urllib.request.Request(endpoint, data=json.dumps(body).encode(), headers={'Authorization': 'Bearer ' + token(), 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)', 'Accept': 'application/json'}, method='POST')
                   try:
                       with urllib.request.urlopen(q, timeout=60) as resp: return json.load(resp)
                   except urllib.error.HTTPError as e:
-                      if e.code in (403, 429, 502, 503) and deneme < 7:
-                          print('bekle', e.code, deneme, flush=True); time.sleep(60 * (deneme + 1)); continue
+                      if e.code in (403, 429, 502, 503) and deneme < 5:
+                          print('bekle', e.code, deneme, flush=True); time.sleep(45); continue
                       raise
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0

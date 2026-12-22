@@ -1,7 +1,7 @@
 const sl=ms=>new Promise(r=>setTimeout(r,ms));
 const src=await (await fetch('https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/7cd88d4f1acfcbf3c027bb01afaabb79e4cc5e61/gh/ss/runep.js')).text();
 await new (Object.getPrototypeOf(async function(){}).constructor)(src)();
-const B='https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/ref-gecici/gh/j2/';
+const B='https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/ref-gecici/gh/j3/';
 window.__YM=[];for(let n=1;n<=1;n++){window.__YM=window.__YM.concat(await (await fetch(B+'j3_scenes.json',{cache:'no-store'})).json())}
 window.__H=window.__H||{};
 if(!window.__hk3){window.__hk3=true;const o=XMLHttpRequest.prototype.open,s=XMLHttpRequest.prototype.setRequestHeader;XMLHttpRequest.prototype.open=function(m,u){this.__u=String(u);return o.apply(this,arguments)};XMLHttpRequest.prototype.setRequestHeader=function(k,v){if(/animated-image\/query/.test(this.__u||''))window.__H[k]=v;return s.apply(this,arguments)}}

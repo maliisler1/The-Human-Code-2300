@@ -1,0 +1,14 @@
+const sl=ms=>new Promise(r=>setTimeout(r,ms));
+const src=await (await fetch('https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/7cd88d4f1acfcbf3c027bb01afaabb79e4cc5e61/gh/ss/runep.js')).text();
+await new (Object.getPrototypeOf(async function(){}).constructor)(src)();
+const B='https://raw.githubusercontent.com/maliisler1/The-Human-Code-2300/ref-gecici/gh/oyun/';
+window.__YM=[];for(let n=1;n<=1;n++){window.__YM=window.__YM.concat(await (await fetch(B+'d3_scenes.json',{cache:'no-store'})).json())}
+window.__H=window.__H||{};
+if(!window.__hk3){window.__hk3=true;const o=XMLHttpRequest.prototype.open,s=XMLHttpRequest.prototype.setRequestHeader;XMLHttpRequest.prototype.open=function(m,u){this.__u=String(u);return o.apply(this,arguments)};XMLHttpRequest.prototype.setRequestHeader=function(k,v){if(/animated-image\/query/.test(this.__u||''))window.__H[k]=v;return s.apply(this,arguments)}}
+const lab=[...document.querySelectorAll('*')].find(e=>e.children.length===0&&/^In Progress$/i.test(e.textContent.trim()));let cb=null,p=lab;for(let i=0;i<4&&!cb;i++){p=p.parentElement;cb=p.querySelector('input[type=checkbox]')}const t=cb||lab;t.click();await sl(2500);t.click();await sl(3000);
+window.__q=async(p,ps)=>{const r=await fetch('https://api.magiclight.ai/api/animated-image/query',{method:'POST',headers:window.__H,body:JSON.stringify({page:p,pageSize:ps})});const j=await r.json();return (j.data&&(j.data.data||j.data.list||j.data))||[]};
+window.__ymScan=async(pages)=>{let a=[];for(let p=1;p<=pages;p++){a=a.concat(await window.__q(p,50));await sl(300)}const idx={};for(const s of window.__YM)idx[s.p]=s.n;window.__ymOut={};window.__ymSeen=new Set();let pend=0;for(const it of a){const n=idx[it.image2videoPrompt];if(!n)continue;window.__ymSeen.add(n);if(it.videoUrl){if(!window.__ymOut[n])window.__ymOut[n]=it.id.slice(0,5)+'|'+it.id.slice(5)+'_'+it.videoUrl.split('_').pop().replace('.mp4','')}else pend++}return Object.keys(window.__ymOut).length+' seen '+window.__ymSeen.size+' pend '+pend};
+window.__vsub=async(s)=>{const c0=(await window.__q(1,20)).filter(it=>it.image2videoPrompt===s.p).length;const ok=await window.__sub2(s.p,s.n);if(!ok)return false;for(let k=0;k<6;k++){await sl(3000);const c=(await window.__q(1,20)).filter(it=>it.image2videoPrompt===s.p).length;if(c>c0)return true}return false};
+window.__ymRun=async()=>{for(const s of window.__YM){if(window.__ymDone[s.n])continue;let ok=false,a=0;while(!ok&&!window.__stop){try{ok=await window.__vsub(s)}catch(e){}if(!ok){a++;window.__ymLog=['retry '+s.n+' '+a];await sl(a<2?8000:45000)}}if(window.__stop)return;window.__ymDone[s.n]=Date.now();await sl(500)}window.__ymLog=['ALLDONE']};
+const r=await window.__ymScan(5);window.__ymDone={};for(const n of window.__ymSeen)window.__ymDone[n]=1;window.__stop=false;window.__ymLog=[];window.__ymRun();
+window.__ymInit='H'+Object.keys(window.__H).length+' '+r;

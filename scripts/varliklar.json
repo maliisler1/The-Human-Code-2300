@@ -6877,30 +6877,6 @@
   "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7535996754816311296/7535996754816311296_dfcd46.mp4"
  },
  {
-  "hedef": "karakterler/raw-oh6",
-  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032174330691584/7536032174330691584_489620.mp4"
- },
- {
-  "hedef": "karakterler/raw-oh5",
-  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032154436759552/7536032154436759552_deb115.mp4"
- },
- {
-  "hedef": "karakterler/raw-oh4",
-  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032134487224320/7536032134487224320_278eb7.mp4"
- },
- {
-  "hedef": "karakterler/raw-oh3",
-  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032114636136448/7536032114636136448_daf1a4.mp4"
- },
- {
-  "hedef": "karakterler/raw-oh2",
-  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032094571995136/7536032094571995136_60efb2.mp4"
- },
- {
-  "hedef": "karakterler/raw-oh1",
-  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032074082283520/7536032074082283520_e95004.mp4"
- },
- {
   "hedef": "karakterler/raw-op8",
   "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7536032010711687168/7536032010711687168_3e238c.mp4"
  },
@@ -22543,5 +22519,21 @@
  {
   "hedef": "karakterler/raw-ok04",
   "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7541422335921864704/7541422335921864704_61f332.mp4"
+ },
+ {
+  "hedef": "karakterler/raw-oh01",
+  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7541442195143589888/7541442195143589888_a8dbaf.mp4"
+ },
+ {
+  "hedef": "karakterler/raw-oh02",
+  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7541442246451585024/7541442246451585024_1f836a.mp4"
+ },
+ {
+  "hedef": "karakterler/raw-oh03",
+  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7541442291910057984/7541442291910057984_02650b.mp4"
+ },
+ {
+  "hedef": "karakterler/raw-oh04",
+  "ham": "https://cdn.brmgo.cn/image-to-video-files-prod-intl/7541442343195426816/7541442343195426816_d2fedb.mp4"
  }
 ]

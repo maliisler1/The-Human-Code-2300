@@ -166,6 +166,17 @@ function Index() {
           </div>
         </section>
       )}
+          {/* Elira: dikkat çeksin diye büyük kart. */}
+          <Link to="/oyun" hash="elira" className="relative mx-3 mt-4 block h-52 overflow-hidden rounded-3xl border border-gold/60">
+            <img src="/oyunlar/elira/cover.webp" alt="" className="absolute inset-0 h-full w-full object-cover" />
+            <span className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
+            <span className="absolute left-3 top-3 rounded-full bg-neon px-3 py-1 text-[10px] font-extrabold uppercase text-primary-foreground">{s("Yeni oyun", "New game")}</span>
+            <span className="absolute inset-x-4 bottom-3">
+              <span className="block text-2xl font-extrabold text-gold">ELIRA</span>
+              <span className="block text-sm font-bold text-white">The Light That Remembers</span>
+              <span className="block text-xs text-white/80">Hatırlayan Işık · Sırrı 60 saniyede bulabilir misin?</span>
+            </span>
+          </Link>
           {/* Oyunlar: kayan vitrinin hemen altında. */}
           <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
             <span>

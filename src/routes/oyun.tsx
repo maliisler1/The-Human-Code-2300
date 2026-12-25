@@ -10,6 +10,8 @@ const GAMES_URL = `${GAMES_ORIGIN}/oyna`;
 
 // Rüya Arşivi oyunları uygulamanın içinde durur (public/oyunlar/...), internetten bağımsız açılır.
 const RUYA_GAMES = [
+  // Elira siteden açılır: yeni bölümler Play güncellemesi olmadan gelir.
+  { key: "elira", title: "Elira: The Light That Remembers", sub: "Hatırlayan Işık · Feneri gezdir, 60 saniyede sırrı bul.", cover: "/oyunlar/elira/cover.webp" },
   { key: "ruya-kanadi", title: "Rüya Kanadı", sub: "Karakterini ve aracını seç, iki dünyada uç ve savaş. Sonsuz mod.", cover: "/oyunlar/ruya-kanadi/assets/cv_kanat.webp" },
   { key: "yanki-dongusu", title: "Yankı Döngüsü", sub: "3B zaman döngüsü bulmacası: kendi yankılarınla kapıları aç.", cover: "/oyunlar/yanki-dongusu/cover.webp" },
   { key: "ruya-avcisi", title: "Rüya Avcısı", sub: "Kaçan rüyaları yakala, Umbra'nın dumanından kaç.", cover: "/oyunlar/ruya-avcisi/assets/cv_avci.webp" },
@@ -30,7 +32,11 @@ function GamesPage() {
     typeof navigator === "undefined" ? true : navigator.onLine,
   );
   const [attempt, setAttempt] = useState(0);
-  const [ruya, setRuya] = useState<string | null>(null);
+  const [ruya, setRuya] = useState<string | null>(() => {
+    // Ana ekrandaki Elira kartı oyunu doğrudan açar.
+    if (typeof window === "undefined" || window.location.hash !== "#elira") return null;
+    return "elira";
+  });
 
   const send = () =>
     frame.current?.contentWindow?.postMessage({ type: "amc-access", owned }, GAMES_ORIGIN);
@@ -64,7 +70,7 @@ function GamesPage() {
           <span className="text-sm font-extrabold text-gold">{RUYA_GAMES.find((g) => g.key === ruya)?.title}</span>
         </div>
         <iframe
-          src={`/oyunlar/${ruya}/index.html`}
+          src={ruya === "elira" ? `${GAMES_ORIGIN}/oyunlar/elira/index.html` : `/oyunlar/${ruya}/index.html`}
           title="Rüya Arşivi oyunu"
           allow="fullscreen; autoplay"
           className="block w-full border-0"

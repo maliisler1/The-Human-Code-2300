@@ -1,0 +1,87 @@
+name: Android sürümünü kalıcı sakla
+
+on:
+  workflow_run:
+    workflows: ["Android sürümü üret"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Başarılı Android sürümü üret işleminin numarası"
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: android-persistent-release
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_ID: ${{ inputs.run_id || github.event.workflow_run.id }}
+    steps:
+      # No checkout and no execution of code from the upstream artifact.
+      - name: Kaynak işlemi doğrula ve sürüm bilgisini oku
+        id: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]] || { echo 'Geçersiz işlem numarası'; exit 1; }
+          gh api "repos/$GH_REPO/actions/runs/$RUN_ID" > "$RUNNER_TEMP/android-run.json"
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          from pathlib import Path
+          run = json.loads((Path(os.environ['RUNNER_TEMP']) / 'android-run.json').read_text())
+          assert run['workflow_id'] == 417327479, 'Yanlış kaynak işlem'
+          assert run['head_repository']['id'] == 1417285979, 'Yanlış kaynak depo'
+          assert run['head_branch'] == 'main', 'Yalnızca main kabul edilir'
+          assert run['event'] == 'workflow_dispatch', 'Yanlış tetikleyici'
+          assert run['status'] == 'completed' and run['conclusion'] == 'success', 'Android hazırlığı başarıyla tamamlanmamış'
+          sha = run['head_sha']
+          assert re.fullmatch(r'[a-f0-9]{40}', sha)
+          gradle = subprocess.check_output(['gh', 'api', f"repos/{os.environ['GH_REPO']}/contents/android/app/build.gradle?ref={sha}", '-H', 'Accept: application/vnd.github.raw+json'], text=True)
+          version = re.search(r'versionName\s+"([0-9]+\.[0-9]+\.[0-9]+)"', gradle).group(1)
+          code = re.search(r'versionCode\s+([0-9]+)', gradle).group(1)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'sha={sha}\nversion={version}\ncode={code}\nfile=AI-Multiverse-Cinema-{version}.aab\n')
+          PY
+
+      - name: Hazır Android paketini indir
+        env:
+          FILE: ${{ steps.source.outputs.file }}
+        run: |
+          set -euo pipefail
+          gh run download "$RUN_ID" --repo "$GH_REPO" --name "$FILE" --dir "$RUNNER_TEMP/android-package"
+          test -s "$RUNNER_TEMP/android-package/$FILE"
+
+      - name: GitHub Sürümler bölümüne kalıcı kaydet
+        env:
+          FILE: ${{ steps.source.outputs.file }}
+          VERSION: ${{ steps.source.outputs.version }}
+          CODE: ${{ steps.source.outputs.code }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/android-package"
+          sha256sum "$FILE" > "$FILE.sha256"
+          tag="android-v$VERSION-build-$CODE"
+          notes="$RUNNER_TEMP/android-release-notes.md"
+          printf 'Android %s (sürüm kodu %s)\n\nKaynak: %s\nİşlem: https://github.com/%s/actions/runs/%s\n\nİmzalı Android paketi ve SHA-256 özeti kalıcı olarak eklenmiştir. Google Play yayını ayrıca yapılmalıdır.\n' "$VERSION" "$CODE" "$SOURCE_SHA" "$GH_REPO" "$RUN_ID" > "$notes"
+          if gh release view "$tag" --repo "$GH_REPO" >/dev/null 2>&1; then
+            # Reruns never overwrite a previously archived package.
+            gh release download "$tag" --repo "$GH_REPO" --pattern "$FILE" --dir "$RUNNER_TEMP/previous-release"
+            cmp "$FILE" "$RUNNER_TEMP/previous-release/$FILE"
+          else
+            gh release create "$tag" "$FILE" "$FILE.sha256" --repo "$GH_REPO" --target "$SOURCE_SHA" --title "Android $VERSION (sürüm kodu $CODE)" --notes-file "$notes"
+          fi
+          gh release view "$tag" --repo "$GH_REPO" --json url --jq '.url' >> "$GITHUB_STEP_SUMMARY"

@@ -24195,5 +24195,21 @@
  {
   "hedef": "karakterler/elira-s2a",
   "ham": "https://skillsrc.octask.ai/gpt-image-2/7542220836918317056/bb117b62-dc7d-0caf-c26a-ab352dc50645_0.png"
+ },
+ {
+  "hedef": "karakterler/elira-muzik",
+  "ses": "https://skillsrc.octask.ai/suno-d/7542231943034028032/a4e3e656-e5a4-3eaa-2f87-11f08b12d93a_1_ff7d33.mp3"
+ },
+ {
+  "hedef": "karakterler/elira-e2s1b",
+  "ham": "https://skillsrc.octask.ai/gpt-image-2/7542231723365516672/3a776c42-b49a-a3f6-c659-6652b42d3efc_0.png"
+ },
+ {
+  "hedef": "karakterler/elira-e2s2b",
+  "ham": "https://skillsrc.octask.ai/gpt-image-2/7542231762477555712/4b964ac3-802a-e9a1-cf0b-44dad0a28ec9_0.png"
+ },
+ {
+  "hedef": "karakterler/elira-e2s3b",
+  "ham": "https://skillsrc.octask.ai/gpt-image-2/7542231797375516672/c05cf08e-d6be-43fb-d158-1073e4a4d53c_0.png"
  }
 ]

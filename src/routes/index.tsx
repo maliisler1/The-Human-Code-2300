@@ -1,3 +1,4 @@
+import { seriesNames } from "@/lib/names";
 import type { SubTrack } from "@/lib/characters";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
@@ -84,6 +85,7 @@ function Index() {
   // Devam edenler: en yeni dizi (en yüksek sıra) en başta. Şeritte en çok 20 dizi durur.
   const SERIT_SINIRI = 20;
   const goingSorted = [...going].sort((x, y) => y.sort - x.sort);
+  const goingNewestFirst = goingSorted.slice(0, SERIT_SINIRI);
   // "Sizin için seçtiklerimiz": şeride sığmayan eski diziler; henüz taşan yoksa en eski 8 dizi.
   const tasanlar = goingSorted.slice(SERIT_SINIRI);
   const sectiklerimiz = tasanlar.length > 0 ? tasanlar : goingSorted.slice(1).slice(-8);
@@ -144,7 +146,7 @@ function Index() {
       <FeaturedCharacters
         tr={tr}
         onPlay={setPlay}
-        spots={spotList.map((sp) => ({ key: sp.slug, title: sp.title, sub: seriesTextOf(sp, lang).tagline ?? "", poster: BUNDLED_POSTERS[sp.slug] ?? trailerUrl(`${sp.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: sp.slug } }) }))}
+        spots={spotList.map((sp) => ({ key: sp.slug, title: seriesNames(sp.slug, sp.title).en, sub: [seriesNames(sp.slug, sp.title).tr, seriesTextOf(sp, lang).tagline].filter(Boolean).join(" · "), poster: BUNDLED_POSTERS[sp.slug] ?? trailerUrl(`${sp.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: sp.slug } }) }))}
         lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
         afterHero={<>
           {/* Günlük giriş ödülü: her gün yıldız, yıldızla kilitli bölüm. */}
@@ -157,7 +159,8 @@ function Index() {
             {sectiklerimiz.map((g) => (
               <Link key={g.slug} to="/dizi/$slug" params={{ slug: g.slug }} className="relative w-28 shrink-0 text-start">
                 <img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
-                <p className="mt-2 line-clamp-2 text-xs font-semibold">{g.title}</p>
+                <p className="mt-2 line-clamp-2 text-xs font-semibold">{seriesNames(g.slug, g.title).en}</p>
+                <p className="text-[10px] text-gold/80">{seriesNames(g.slug, g.title).tr}</p>
               </Link>
             ))}
           </div>
@@ -182,14 +185,14 @@ function Index() {
           <h2 className="font-display text-lg font-bold text-gold">{s("Devam edenler", "Ongoing series")}</h2>
           <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni bölümler geldikçe burada.", "New episodes arrive here.")}</p>
           <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
-            {going.map((g) => {
+            {goingNewestFirst.map((g) => {
               const nm = nextMonthAll.find((u) => u.key === g.slug);
               return (
                 <Link key={g.slug} to="/dizi/$slug" params={{ slug: g.slug }} className="relative w-28 shrink-0 text-start">
                   <img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
                   <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Devam ediyor", "Ongoing")}</span>
-                  <p className="mt-2 line-clamp-2 text-xs font-semibold">{nm ? loc({ tr: nm.title, en: nm.titleEn, loc: nm.loc }) : g.title}</p>
-                  <p className="text-[10px] text-muted-foreground">{s("Bölümleri izle", "Watch episodes")}</p>
+                  <p className="mt-2 line-clamp-2 text-xs font-semibold">{seriesNames(g.slug, nm?.titleEn ?? g.title).en}</p>
+                  <p className="text-[10px] text-gold/80">{seriesNames(g.slug, g.title).tr}</p>
                 </Link>
               );
             })}

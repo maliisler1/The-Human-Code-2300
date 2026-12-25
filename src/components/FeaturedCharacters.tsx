@@ -1,5 +1,5 @@
 import { Lock, Play, Search, Star, Tv, X, Zap } from "lucide-react";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { toast } from "sonner";
 import { AnimationSubscribeButton, useAnimationAccess, useSubscriptionOffer } from "@/components/AnimationSubscribe";
 import { useRewards } from "@/components/DailyReward";
@@ -57,11 +57,15 @@ export function FeaturedCharacters({
   const shelves = useShelves();
   const progress = useProgress();
 
-  // Vitrin 4 saniyede bir sıradaki diziye geçer.
+  // Vitrin 3 saniyede bir sıradaki diziye geçer; kullanıcı seçince sayaç baştan başlar, parmak üstündeyken durur.
+  const [holding, setHolding] = useState(false);
+  const touchX = useRef<number | null>(null);
+  const swiped = useRef(false);
   useEffect(() => {
-    const id = setInterval(() => setSlideAt((i) => i + 1), 4000);
-    return () => clearInterval(id);
-  }, []);
+    if (holding) return;
+    const id = setTimeout(() => setSlideAt((i) => i + 1), 3000);
+    return () => clearTimeout(id);
+  }, [slideAt, holding]);
 
   const allowed = (ch: UpcomingCharacter, n: number, a = access) => hasCharacterAccess(ch.key, n, a, state.seasonOwned);
 
@@ -150,14 +154,26 @@ export function FeaturedCharacters({
   const freshKeys = new Set(shelves.find((sh) => sh.key === "yeni")?.members ?? []);
   const freshSlides = FEATURED_CHARACTERS.filter((ch) => freshKeys.has(ch.key)).map(toSlide);
   const charSlides = FEATURED_CHARACTERS.slice(0, 4).filter((ch) => !freshKeys.has(ch.key)).map(toSlide);
+  // En yeni dizi her zaman ilk karede; ardından yeni karakterler ve diğer diziler. Vitrinde en çok 20 kare durur.
+  const spotSlides = (spots ?? []).map((sp) => ({ key: `spot-${sp.key}`, title: sp.title, sub: sp.sub, poster: sp.poster, go: sp.onOpen }));
   const slides = [
+    ...spotSlides.slice(0, 1),
     ...freshSlides,
-    ...(spots ?? []).map((sp) => ({ key: `spot-${sp.key}`, title: sp.title, sub: sp.sub, poster: sp.poster, go: sp.onOpen })),
+    ...spotSlides.slice(1),
     ...charSlides.slice(0, 1),
     ...(lead ? [{ key: "lead", title: lead.title, sub: lead.sub, poster: lead.poster, go: lead.onOpen }] : []),
     ...charSlides.slice(1),
-  ];
+  ].slice(0, 20);
   const slide = slides.length ? slides[slideAt % slides.length]! : null;
+  const swipeEnd = (x: number) => {
+    const from = touchX.current;
+    touchX.current = null;
+    setHolding(false);
+    if (from === null || Math.abs(x - from) < 40) return;
+    swiped.current = true;
+    const step = x < from ? 1 : -1;
+    setSlideAt((i) => ((i % slides.length) + step + slides.length) % slides.length);
+  };
 
   const recent = recentKeys(progress)
     .map((k) => byKey.get(k))
@@ -258,7 +274,13 @@ export function FeaturedCharacters({
       {!searching && (<>
       {slide && (
         <section className="px-4 pt-1">
-          <button onClick={slide.go} className="relative block h-[30vh] min-h-[200px] w-full overflow-hidden rounded-2xl border border-gold/30 text-start" aria-label={slide.title}>
+          <button
+            onTouchStart={(e) => { touchX.current = e.touches[0]?.clientX ?? null; swiped.current = false; setHolding(true); }}
+            onTouchEnd={(e) => swipeEnd(e.changedTouches[0]?.clientX ?? 0)}
+            onTouchCancel={() => { touchX.current = null; setHolding(false); }}
+            onClick={() => { if (!swiped.current) slide.go(); swiped.current = false; }}
+            style={{ touchAction: "pan-y" }}
+            className="relative block h-[30vh] min-h-[200px] w-full overflow-hidden rounded-2xl border border-gold/30 text-start" aria-label={slide.title}>
             <img key={slide.key} src={slide.poster} alt="" className="absolute inset-0 h-full w-full object-cover" />
             <span className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/25 to-transparent" />
             <span className="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3">

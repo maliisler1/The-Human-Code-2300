@@ -81,6 +81,12 @@ function Index() {
   const nextMonth = solo ? nextMonthAll.filter((u) => !going.some((g) => g.slug === u.key)) : [];
   // Yeni çıkan diziler kayan vitrinin başına gelir: en yeni ilk karede, eskileri arkasında sırayla.
   const spotList = going.length > 1 ? [...going].sort((x, y) => y.sort - x.sort) : [];
+  // Devam edenler: en yeni dizi (en yüksek sıra) en başta. Şeritte en çok 20 dizi durur.
+  const SERIT_SINIRI = 20;
+  const goingSorted = [...going].sort((x, y) => y.sort - x.sort);
+  // "Sizin için seçtiklerimiz": şeride sığmayan eski diziler; henüz taşan yoksa en eski 8 dizi.
+  const tasanlar = goingSorted.slice(SERIT_SINIRI);
+  const sectiklerimiz = tasanlar.length > 0 ? tasanlar : goingSorted.slice(1).slice(-8);
   const offline = () => toast.info(s("Video şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.", "The video could not be loaded. Check your connection and try again."));
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());
   const earlyAccess = (ch: UpcomingCharacter) =>
@@ -143,6 +149,20 @@ function Index() {
         afterHero={<>
           {/* Günlük giriş ödülü: her gün yıldız, yıldızla kilitli bölüm. */}
           <DailyReward />
+      {/* Sizin için seçtiklerimiz: günlük ödülün hemen altında. */}
+      {sectiklerimiz.length > 0 && (
+        <section className="mt-4 px-4">
+          <h2 className="font-display text-lg font-bold text-gold">{s("Sizin için seçtiklerimiz", "Picked for you")}</h2>
+          <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
+            {sectiklerimiz.map((g) => (
+              <Link key={g.slug} to="/dizi/$slug" params={{ slug: g.slug }} className="relative w-28 shrink-0 text-start">
+                <img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
+                <p className="mt-2 line-clamp-2 text-xs font-semibold">{g.title}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
           {/* Oyunlar: kayan vitrinin hemen altında. */}
           <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
             <span>

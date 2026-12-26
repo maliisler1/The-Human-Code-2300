@@ -8,6 +8,8 @@ import { ArrowLeft, X, Loader2 } from "lucide-react";
 import { toast } from "sonner";
 import { AppShell } from "@/components/AppShell";
 import { episodeListQuery, seriesListQuery, signedUrl, trackStatus, episodeTitle } from "@/lib/catalog";
+import { DoorChoice } from "@/components/DoorChoice";
+import { doorsFor } from "@/lib/doors";
 import { FREE_EPISODES } from "@/lib/data";
 import { useAppState } from "@/lib/store";
 import { useT, LANG_NAMES, LANGS, SUB_LANGS, SUB_NAMES, type Lang, type SubLang } from "@/lib/i18n";
@@ -47,6 +49,8 @@ export function Player() {
   const [retry, setRetry] = useState(0);
   const [autoplay, setAutoplay] = useState(() => localStorage.getItem("amc-autoplay") !== "false");
   const [countdown, setCountdown] = useState<number | null>(null);
+  const [doorsOpen, setDoorsOpen] = useState(false);
+  const doors = doorsFor(slug, n);
   // Dikey bölümler ekranı uygulamanın içinde tam kaplar. Telefonun kendi tam ekranı bölüm
   // değişirken kapanıp videoyu küçülttüğü için kullanılmaz; böylece bölümler arasında boyut değişmez.
   const [tall, setTall] = useState(slug === SNOOZE_SLUG);
@@ -70,7 +74,7 @@ export function Player() {
     let live = true;
     let subBlob: string | null = null;
     let timer: ReturnType<typeof setTimeout>;
-    setSrc(null); setSubSrc(null); setAudioSrc(null); setFailed(false); setBuffering(true); setCountdown(null);
+    setSrc(null); setSubSrc(null); setAudioSrc(null); setFailed(false); setBuffering(true); setCountdown(null); setDoorsOpen(false);
     completed.current = false;
     mutedFallback.current = false;
     seek.current = ep ? state.resume[ep.id] ?? 0 : 0;
@@ -188,11 +192,12 @@ export function Player() {
             onLoadedMetadata={e=>{const el=e.currentTarget;if(el.videoWidth&&el.videoHeight)setTall(el.videoHeight>el.videoWidth);setFailed(false);setBuffering(false);if(seek.current>5 && seek.current<e.currentTarget.duration)e.currentTarget.currentTime=seek.current;}}
             onError={()=>setFailed(true)} onWaiting={()=>setBuffering(true)} onPlaying={()=>setBuffering(false)} onCanPlay={e=>{setBuffering(false);const v=e.currentTarget;if(v&&!mutedFallback.current){void v.play().catch(()=>{mutedFallback.current=true;v.muted=true;void v.play().catch(()=>{});});}}}
             onPlay={syncAudio} onPause={()=>{audio.current?.pause();save();}} onSeeking={syncAudio} onTimeUpdate={syncAudio} onRateChange={syncAudio} onVolumeChange={syncAudio}
-            onEnded={()=>{audio.current?.pause();save(true); void ads.atEpisodeEnd(); if(next && autoplay)setCountdown(3);}}
+            onEnded={()=>{audio.current?.pause();save(true); void ads.atEpisodeEnd(); if(doors){setDoorsOpen(true);}else if(next && autoplay)setCountdown(3);}}
           >{subSrc && <track kind="subtitles" src={subSrc} srcLang={state.subLang} label={SUB_NAMES[state.subLang as SubLang]} default/>}</video>
           {buffering && <div className="pointer-events-none absolute inset-0 grid place-items-center bg-black/50"><Loader2 className="h-10 w-10 animate-spin text-white"/></div>}
         </> : <div className={tall ? "grid h-[100dvh] w-full place-items-center" : "grid aspect-video place-items-center"}><Loader2 className="h-8 w-8 animate-spin text-white"/></div>}
         {audioSrc && <audio ref={audio} src={audioSrc} preload="auto" onError={()=>{setAudioSrc(null);toast.info(tr("Dublaj yüklenemedi; mevcut ses kullanılacak.","Dubbing unavailable; using original audio."));}}/>}
+        {doors && doorsOpen && <DoorChoice key={`${slug}-${n}`} doors={doors} tr={tr} subLang={state.subLang} autoplay={autoplay} muted={video.current?.muted ?? false} volume={video.current?.volume ?? 1} onNext={next ? goNext : undefined} onClose={()=>setDoorsOpen(false)}/>}
         {countdown !== null && <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-background/90 p-3">
           <p className="text-xs">{t("next_in",{n:countdown})}</p>
           <button onClick={goNext} className="rounded-full bg-primary p-2 text-xs">{t("watch_now")}</button>

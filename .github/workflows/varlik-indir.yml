@@ -1,4 +1,12 @@
-# GEÇİCİ: Kapıyı Çalan Kedi ham sahnelerini depoyu indirmeden alır, "gecici-kapi" dalına koyar.
+# Animasyon dosyalarını (video ve afiş) indirir, küçültür ve depo/ klasörüne işler.
+#
+# scripts/varliklar.json dosyasındaki her kayıt için kaynağı indirir:
+#   görsel -> depo/<hedef>.webp (540 piksel genişlik)
+#   video  -> depo/<hedef>.mp4  (480 piksel genişlik, H.264 + AAC)
+# Daha önce indirilmiş dosyaları atlar. Sonucu çalıştığı dala işler. depo/ klasörü uygulamanın içine girmez;
+# dosyalar web sitesindeki Yönetim → "GitHub'dan eşitle" ile depolama alanına yüklenir (bkz. depo/README.md).
+#
+# Çalıştırma: GitHub → Actions → "Varlıkları indir" → Run workflow
 name: Varlıkları indir
 
 on:
@@ -6,6 +14,11 @@ on:
 
 permissions:
   contents: write
+  actions: read
+
+concurrency:
+  group: varlik-indir
+  cancel-in-progress: false
 
 jobs:
   indir:
@@ -13,27 +26,89 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with:
-          sparse-checkout: scripts
-          filter: blob:none
-      - name: İndir ve gecici-kapi dalına koy
+
+      - name: ffmpeg kur
+        run: |
+          which ffmpeg jq || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq)
+
+      - name: İndir ve küçült
         run: |
           set -euo pipefail
-          url="$(git remote get-url origin)"
-          auth="$(git config --get http.https://github.com/.extraheader)"
-          out="$RUNNER_TEMP/kapi"
-          if git ls-remote --exit-code --heads origin gecici-kapi >/dev/null; then
-            git -c http.https://github.com/.extraheader="$auth" clone -q --depth 1 -b gecici-kapi "$url" "$out"
-          else
-            git init -q -b gecici-kapi "$out"; git -C "$out" remote add origin "$url"
+          tmp="$(mktemp -d)"
+          count="$(jq 'length' scripts/varliklar.json)"
+          for i in $(seq 0 $((count - 1))); do
+            hedef="$(jq -r ".[$i].hedef" scripts/varliklar.json)"
+            gorsel="$(jq -r ".[$i].gorsel // empty" scripts/varliklar.json)"
+            video="$(jq -r ".[$i].video // empty" scripts/varliklar.json)"
+            sesurl="$(jq -r ".[$i].ses // empty" scripts/varliklar.json)"
+            hamurl="$(jq -r ".[$i].ham // empty" scripts/varliklar.json)"
+            if [ -n "$hamurl" ] && [ ! -f "depo/$hedef.mp4" ]; then
+              mkdir -p "depo/$(dirname "$hedef")"
+              curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 3 --max-time 300 -o "depo/$hedef.mp4" -- "$hamurl"
+              echo "ham: depo/$hedef.mp4 ($(stat -c %s "depo/$hedef.mp4") bayt)"
+            fi
+            if [ -n "$sesurl" ] && [ ! -f "depo/$hedef.mp3" ]; then
+              mkdir -p "depo/$(dirname "$hedef")"
+              curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 3 --max-time 300 -o "depo/$hedef.mp3" -- "$sesurl"
+              echo "ses: depo/$hedef.mp3 ($(stat -c %s "depo/$hedef.mp3") bayt)"
+            fi
+            # Hedef yalnızca depo/ altında, harf-rakam-tire içeren bir yol olabilir.
+            if ! printf '%s' "$hedef" | grep -Eq '^[a-z0-9-]+/[a-z0-9-]+$'; then
+              echo "::error::Geçersiz hedef: $hedef"; exit 1
+            fi
+            mkdir -p "depo/$(dirname "$hedef")"
+            if [ -n "$gorsel" ] && [ ! -f "depo/$hedef.webp" ]; then
+              curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 3 --max-time 180 -o "$tmp/g" -- "$gorsel"
+              ffmpeg -loglevel error -y -i "$tmp/g" -vf "scale=540:-2" -quality 80 "depo/$hedef.webp"
+              echo "görsel: depo/$hedef.webp ($(stat -c %s "depo/$hedef.webp") bayt)"
+            fi
+            if [ -n "$video" ] && [ ! -f "depo/$hedef.mp4" ]; then
+              curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 3 --max-time 300 -o "$tmp/v" -- "$video"
+              olcek=480; crf=29; ses=64k
+              case "$hedef" in *tmp-hd*) olcek=720; crf=20; ses=160k;; esac
+              ffmpeg -loglevel error -y -i "$tmp/v" -vf "scale=$olcek:-2" -c:v libx264 -crf $crf -preset slow \
+                -pix_fmt yuv420p -c:a aac -b:a $ses -movflags +faststart "depo/$hedef.mp4"
+              echo "video: depo/$hedef.mp4 ($(stat -c %s "depo/$hedef.mp4") bayt)"
+              ffmpeg -loglevel error -y -ss 4 -i "$tmp/v" -frames:v 1 -q:v 2 "depo/$hedef-k4.jpg" || true
+              ffmpeg -loglevel error -y -ss 7.6 -i "$tmp/v" -frames:v 1 -q:v 2 "depo/$hedef-son.jpg" || true
+            fi
+          done
+          du -sh depo
+
+      - name: Sürüm paketini al (geçici)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -f scripts/aab-run.txt ]; then
+            run="$(cat scripts/aab-run.txt)"
+            mkdir -p depo/kare "$RUNNER_TEMP/aab"
+            gh run download "$run" -R "$GITHUB_REPOSITORY" -D "$RUNNER_TEMP/aab"
+            find "$RUNNER_TEMP/aab" -name '*.aab' -exec cp {} depo/kare/surum.aab \;
+            ls -la depo/kare/surum.aab; sha256sum depo/kare/surum.aab
           fi
-          git -C "$out" config http.https://github.com/.extraheader "$auth"
-          while read -r ad u; do
-            [ -f "$out/$ad.mp4" ] || curl -fsSL --http1.1 --retry 5 --retry-all-errors --max-time 300 -o "$out/$ad.mp4" -- "$u"
-          done < scripts/kapi.txt
-          cd "$out"
+
+      - name: Android paketini al (geçici)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f scripts/aab-run.txt ]; then
+            run=$(tr -cd '0-9' < scripts/aab-run.txt)
+            mkdir -p depo/tmp-aab
+            gh run download "$run" -R "$GITHUB_REPOSITORY" -D /tmp/aab
+            find /tmp/aab -name '*.aab' -exec cp {} depo/tmp-aab/ \;
+            ls -la depo/tmp-aab
+          fi
+
+      - name: Depoya işle
+        run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || git commit -qm "kapi sahneleri"
-          git push -q origin gecici-kapi
+          git add depo
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+          else
+            git commit -m "Depo: yeni animasyon dosyaları (otomatik indirme)"
+            git push
+          fi

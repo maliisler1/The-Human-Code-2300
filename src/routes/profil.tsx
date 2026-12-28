@@ -1,8 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useSyncExternalStore } from "react";
 import { LogOut } from "lucide-react";
 import { AppShell, TokenBadge } from "@/components/AppShell";
 import { LocalPrivacy } from "@/components/LocalPrivacy";
 import { useAppState } from "@/lib/store";
+import { getAgeGroup, subscribeAgeGroup } from "@/lib/age";
 
 // Hesap sayfası. "Başrol Ol" (yüz fotoğrafı yükleme ve afiş önizlemesi) uygulamadan kaldırıldı.
 export const Route = createFileRoute("/profil")({
@@ -20,6 +22,7 @@ export const Route = createFileRoute("/profil")({
 
 function Profile() {
   const { user, signOut } = useAppState();
+  const child = useSyncExternalStore(subscribeAgeGroup, getAgeGroup, () => "adult" as const) === "child";
 
   return (
     <AppShell>
@@ -39,6 +42,11 @@ function Profile() {
             >
               <LogOut className="h-4 w-4" /> Çıkış Yap
             </button>
+          </>
+        ) : child ? (
+          <>
+            <p className="text-sm font-semibold">Hesap gerekmez</p>
+            <p className="mt-1 text-xs text-muted-foreground">İlerlemen yalnızca bu cihazda saklanır.</p>
           </>
         ) : (
           <>

@@ -86,8 +86,8 @@ export function AppShell({ children }: { children: ReactNode }) {
     })();
   }, [ready, update]);
   useEffect(() => {
-    // Yaş ekranı geçildikten sonra "yeni bölüm" bildirimleri için izin iste (bir kez).
-    const tryPush = () => { if (getAgeGroup() !== "unknown") void push.start(); };
+    // "Yeni bölüm" bildirimi yalnızca 13 yaş ve üstüne sorulur; çocuktan cihaz kaydı alınmaz.
+    const tryPush = () => { if (getAgeGroup() === "adult") void push.start(); };
     tryPush();
     return subscribeAgeGroup(tryPush);
   }, []);

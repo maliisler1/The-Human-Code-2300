@@ -11,10 +11,10 @@ const GAMES_URL = `${GAMES_ORIGIN}/oyna`;
 // Rüya Arşivi oyunları uygulamanın içinde durur (public/oyunlar/...), internetten bağımsız açılır.
 const RUYA_GAMES = [
   // Elira siteden açılır: yeni bölümler Play güncellemesi olmadan gelir.
-  { key: "elira", title: "Elira: The Light That Remembers", sub: "Hatırlayan Işık · Feneri gezdir, 60 saniyede sırrı bul.", cover: "/oyunlar/elira/cover.webp" },
-  { key: "ruya-kanadi", title: "Rüya Kanadı", sub: "Karakterini ve aracını seç, iki dünyada uç ve savaş. Sonsuz mod.", cover: "/oyunlar/ruya-kanadi/assets/cv_kanat.webp" },
-  { key: "yanki-dongusu", title: "Yankı Döngüsü", sub: "3B zaman döngüsü bulmacası: kendi yankılarınla kapıları aç.", cover: "/oyunlar/yanki-dongusu/cover.webp" },
-  { key: "ruya-avcisi", title: "Rüya Avcısı", sub: "Kaçan rüyaları yakala, Umbra'nın dumanından kaç.", cover: "/oyunlar/ruya-avcisi/assets/cv_avci.webp" },
+  { key: "elira", title: "Elira: The Light That Remembers", sub: "Move the lantern and find the secret in 60 seconds.", cover: "/oyunlar/elira/cover.webp" },
+  { key: "ruya-kanadi", title: "Dream Wing", sub: "Pick your hero and ride, and fly through two worlds. Endless mode.", cover: "/oyunlar/ruya-kanadi/assets/cv_kanat.webp" },
+  { key: "yanki-dongusu", title: "Echo Loop", sub: "A 3D time-loop puzzle: open doors with your own echoes.", cover: "/oyunlar/yanki-dongusu/cover.webp" },
+  { key: "ruya-avcisi", title: "Dream Catcher", sub: "Catch the runaway dreams and escape Umbra's smoke.", cover: "/oyunlar/ruya-avcisi/assets/cv_avci.webp" },
 ] as const;
 
 export const Route = createFileRoute("/oyun")({
@@ -66,12 +66,12 @@ function GamesPage() {
     return (
       <AppShell>
         <div className="flex items-center justify-between px-3 py-2">
-          <button onClick={() => setRuya(null)} className="rounded-full border border-gold/40 px-4 py-2 text-sm font-bold">← Oyunlar</button>
+          <button onClick={() => setRuya(null)} className="rounded-full border border-gold/40 px-4 py-2 text-sm font-bold">← Games</button>
           <span className="text-sm font-extrabold text-gold">{RUYA_GAMES.find((g) => g.key === ruya)?.title}</span>
         </div>
         <iframe
           src={ruya === "elira" ? `${GAMES_ORIGIN}/oyunlar/elira/index.html` : `/oyunlar/${ruya}/index.html`}
-          title="Rüya Arşivi oyunu"
+          title="Dream Archive game"
           allow="fullscreen; autoplay"
           className="block w-full border-0"
           style={{ height: "calc(100dvh - 9rem)" }}
@@ -83,7 +83,7 @@ function GamesPage() {
   return (
     <AppShell>
       <section className="mx-3 mt-3 rounded-3xl border border-gold/30 bg-gradient-to-b from-primary/15 via-card/40 to-transparent p-3">
-        <p className="px-1 text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">Rüya Arşivi Oyunları</p>
+        <p className="px-1 text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">Dream Archive Games</p>
         <div className="mt-2 grid gap-3 sm:grid-cols-3">
           {RUYA_GAMES.map((g) => (
             <button key={g.key} onClick={() => setRuya(g.key)} className="overflow-hidden rounded-2xl border border-white/10 bg-card text-left transition hover:border-gold/60">

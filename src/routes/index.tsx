@@ -111,7 +111,7 @@ function Index() {
       <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
         <span>
           <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Games</span>
-          <span className="text-lg font-extrabold">✨ Rüya Kanadı · Yankı Döngüsü · Rüya Avcısı</span>
+          <span className="text-lg font-extrabold">✨ Dream Wing · Echo Loop · Dream Catcher</span>
           <span className="block text-xs text-muted-foreground">Dream Archive games and more.</span>
         </span>
         <span className="grid h-12 w-12 place-items-center rounded-full bg-neon text-primary-foreground shadow-neon"><Play className="h-6 w-6" /></span>

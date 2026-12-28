@@ -6,7 +6,7 @@ import table from "./phrases.json";
  * Etkin dil, useT() her çağrıldığında güncellenir.
  */
 const TABLE = table as Record<string, Record<string, string>>;
-let current = "tr";
+let current = "en";
 
 export function setPhraseLang(lang: string) {
   current = lang;
@@ -25,11 +25,6 @@ export function s(trText: string, enText: string, vars?: Record<string, string |
   return fill(base, vars);
 }
 
-/** Ana sayfa yalnızca İngilizce: s() ve loc() ile aynı kullanım, her zaman İngilizce metin. */
-export function sEn(_trText: string, enText: string, vars?: Record<string, string | number>) {
-  return fill(enText, vars);
-}
-
 export type Localized = { tr: string; en: string; loc?: Record<string, string> | undefined };
 
 /** Katalogdaki çok dilli metin: önce kendi çevirisi, sonra ortak tablo, en son İngilizce. */
@@ -37,10 +32,6 @@ export function loc(o: Localized) {
   if (current === "tr") return o.tr;
   if (current === "en") return o.en;
   return o.loc?.[current] ?? TABLE[o.en]?.[current] ?? o.en;
-}
-
-export function locEn(o: Localized) {
-  return o.en;
 }
 
 /** Depodan gelen "loc" alanını doğrular: yalnızca dil kodu → metin çiftleri kalır. */

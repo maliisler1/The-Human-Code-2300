@@ -39,7 +39,7 @@ function Picker({ label, value, onChange, allowOff, offLabel, subs, dub }: {
 
 function Settings() {
   const { state, update } = useAppState();
-  const { t } = useT();
+  const { t, lang } = useT();
   return (
     <AppShell>
       <header className="flex items-center justify-between px-5 pt-6">
@@ -48,7 +48,7 @@ function Settings() {
       </header>
       <p className="mt-2 px-5 text-sm text-muted-foreground">{t("settings_note")}</p>
       <div className="mt-6 space-y-5 px-5">
-        <Picker label={t("ui_lang")} value={state.uiLang} onChange={(v) => update((s) => ({ ...s, uiLang: v as Lang, langChosen: true }))} />
+        <Picker label={t("ui_lang")} value={lang} onChange={(v) => update((s) => ({ ...s, uiLang: v as Lang, langChosen: true }))} />
         <Picker dub label={t("audio_lang")} value={state.audioLang} onChange={(v) => update((s) => ({ ...s, audioLang: v as Lang }))} />
         <Picker label={t("sub_lang")} value={state.subLang} allowOff subs offLabel={t("sub_off")} onChange={(v) => update((s) => ({ ...s, subLang: v as SubLang | "off" }))} />
       </div>

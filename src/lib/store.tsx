@@ -39,7 +39,7 @@ const initial: State = {
   resume: {},
   photo: null,
   name: "",
-  uiLang: DEFAULT_UI,
+  uiLang: "en",
   audioLang: DEFAULT_UI,
   // Altyazı varsayılan kapalı; kullanıcı dilerse açar.
   subLang: "off",

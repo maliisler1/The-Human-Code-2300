@@ -1,0 +1,10 @@
+/** Ana ekran menüsündeki türler. Bir dizi birden çok türde yer alabilir. */
+export const GENRES = [
+  { key: "drama", tr: "Drama", en: "Drama", slugs: ["cat-who-knocks", "fener-yolu", "juno", "kagittan-turna", "saatcinin-kizi", "yapay-aile", "sessiz-sehir"] },
+  { key: "fantasy", tr: "Fantastik", en: "Fantasy", slugs: ["sky-under-ice", "cat-who-knocks", "fener-yolu", "yildiz-haritasi", "kayip-tren", "ruya-arsivi", "son-kutuphaneci", "saatcinin-kizi"] },
+  { key: "scifi", tr: "Bilim Kurgu", en: "Sci-Fi", slugs: ["the-human-code-2300", "the-human-code-2099", "gezegen-hatasi", "yapay-aile", "robot-okulu", "sessiz-sehir", "kucuk-robot", "ruya-arsivi", "yarinin-mucitleri"] },
+  { key: "comedy", tr: "Komedi", en: "Comedy", slugs: ["gezegen-hatasi", "robot-okulu", "pip", "kucuk-robot"] },
+] as const;
+
+/** Herkese açık yeni dramalar (ana sayfa). Listede olmayan diziler "Büyümeyen Çocuklar"da durur. */
+export const NEW_DRAMA_SLUGS: string[] = ["letter-door-7", "the-midnight-key"];

@@ -97,6 +97,14 @@
 .app-ad-space { padding-bottom: calc(6rem + var(--ad-banner-height, 0px) + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px))); }
 .app-ad-nav { bottom: var(--ad-banner-height, 0px); }
 
+/* Dizi adları: süslü yazı, hafif altın ışıltı */
+@utility text-epic-soft {
+  font-family: var(--font-epic);
+  font-weight: 700;
+  color: #FFF4D6;
+  text-shadow: 0 0 12px rgb(245 184 65 / 55%);
+}
+
 /* Parlayan altın başlık ve bölüm numaraları */
 @utility text-epic {
   font-family: var(--font-epic);
@@ -104,3 +112,7 @@
   color: #FFF4D6;
   text-shadow: 0 0 16px rgb(245 184 65 / 85%), 0 0 40px rgb(219 39 119 / 50%);
 }
+
+/* Afiş önizlemesi: küçükten büyüyerek öne çıkar. */
+@keyframes preview-pop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.preview-pop { animation: preview-pop 0.25s ease-out; }

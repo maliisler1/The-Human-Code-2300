@@ -14,8 +14,11 @@ import { Route as AyarlarRouteImport } from './routes/ayarlar'
 import { Route as GirisRouteImport } from './routes/giris'
 import { Route as JetonRouteImport } from './routes/jeton'
 import { Route as KapsulRouteImport } from './routes/kapsul'
+import { Route as ListemRouteImport } from './routes/listem'
+import { Route as OdullerRouteImport } from './routes/oduller'
 import { Route as OyunRouteImport } from './routes/oyun'
 import { Route as ProfilRouteImport } from './routes/profil'
+import { Route as SeninIcinRouteImport } from './routes/senin-icin'
 import { Route as YonetimRouteImport } from './routes/yonetim'
 import { Route as DiziSlugRouteImport } from './routes/dizi.$slug'
 import { Route as IzleSlugNRouteImport } from './routes/izle.$slug.$n'
@@ -45,6 +48,16 @@ const KapsulRoute = KapsulRouteImport.update({
   path: '/kapsul',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ListemRoute = ListemRouteImport.update({
+  id: '/listem',
+  path: '/listem',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OdullerRoute = OdullerRouteImport.update({
+  id: '/oduller',
+  path: '/oduller',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const OyunRoute = OyunRouteImport.update({
   id: '/oyun',
   path: '/oyun',
@@ -53,6 +66,11 @@ const OyunRoute = OyunRouteImport.update({
 const ProfilRoute = ProfilRouteImport.update({
   id: '/profil',
   path: '/profil',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SeninIcinRoute = SeninIcinRouteImport.update({
+  id: '/senin-icin',
+  path: '/senin-icin',
   getParentRoute: () => rootRouteImport,
 } as any)
 const YonetimRoute = YonetimRouteImport.update({
@@ -77,8 +95,11 @@ export interface FileRoutesByFullPath {
   '/giris': typeof GirisRoute
   '/jeton': typeof JetonRoute
   '/kapsul': typeof KapsulRoute
+  '/listem': typeof ListemRoute
+  '/oduller': typeof OdullerRoute
   '/oyun': typeof OyunRoute
   '/profil': typeof ProfilRoute
+  '/senin-icin': typeof SeninIcinRoute
   '/yonetim': typeof YonetimRoute
   '/dizi/$slug': typeof DiziSlugRoute
   '/izle/$slug/$n': typeof IzleSlugNRoute
@@ -89,8 +110,11 @@ export interface FileRoutesByTo {
   '/giris': typeof GirisRoute
   '/jeton': typeof JetonRoute
   '/kapsul': typeof KapsulRoute
+  '/listem': typeof ListemRoute
+  '/oduller': typeof OdullerRoute
   '/oyun': typeof OyunRoute
   '/profil': typeof ProfilRoute
+  '/senin-icin': typeof SeninIcinRoute
   '/yonetim': typeof YonetimRoute
   '/dizi/$slug': typeof DiziSlugRoute
   '/izle/$slug/$n': typeof IzleSlugNRoute
@@ -102,8 +126,11 @@ export interface FileRoutesById {
   '/giris': typeof GirisRoute
   '/jeton': typeof JetonRoute
   '/kapsul': typeof KapsulRoute
+  '/listem': typeof ListemRoute
+  '/oduller': typeof OdullerRoute
   '/oyun': typeof OyunRoute
   '/profil': typeof ProfilRoute
+  '/senin-icin': typeof SeninIcinRoute
   '/yonetim': typeof YonetimRoute
   '/dizi/$slug': typeof DiziSlugRoute
   '/izle/$slug/$n': typeof IzleSlugNRoute
@@ -116,8 +143,11 @@ export interface FileRouteTypes {
     | '/giris'
     | '/jeton'
     | '/kapsul'
+    | '/listem'
+    | '/oduller'
     | '/oyun'
     | '/profil'
+    | '/senin-icin'
     | '/yonetim'
     | '/dizi/$slug'
     | '/izle/$slug/$n'
@@ -128,8 +158,11 @@ export interface FileRouteTypes {
     | '/giris'
     | '/jeton'
     | '/kapsul'
+    | '/listem'
+    | '/oduller'
     | '/oyun'
     | '/profil'
+    | '/senin-icin'
     | '/yonetim'
     | '/dizi/$slug'
     | '/izle/$slug/$n'
@@ -140,8 +173,11 @@ export interface FileRouteTypes {
     | '/giris'
     | '/jeton'
     | '/kapsul'
+    | '/listem'
+    | '/oduller'
     | '/oyun'
     | '/profil'
+    | '/senin-icin'
     | '/yonetim'
     | '/dizi/$slug'
     | '/izle/$slug/$n'
@@ -153,8 +189,11 @@ export interface RootRouteChildren {
   GirisRoute: typeof GirisRoute
   JetonRoute: typeof JetonRoute
   KapsulRoute: typeof KapsulRoute
+  ListemRoute: typeof ListemRoute
+  OdullerRoute: typeof OdullerRoute
   OyunRoute: typeof OyunRoute
   ProfilRoute: typeof ProfilRoute
+  SeninIcinRoute: typeof SeninIcinRoute
   YonetimRoute: typeof YonetimRoute
   DiziSlugRoute: typeof DiziSlugRoute
   IzleSlugNRoute: typeof IzleSlugNRoute
@@ -197,6 +236,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KapsulRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/listem': {
+      id: '/listem'
+      path: '/listem'
+      fullPath: '/listem'
+      preLoaderRoute: typeof ListemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oduller': {
+      id: '/oduller'
+      path: '/oduller'
+      fullPath: '/oduller'
+      preLoaderRoute: typeof OdullerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/oyun': {
       id: '/oyun'
       path: '/oyun'
@@ -209,6 +262,13 @@ declare module '@tanstack/react-router' {
       path: '/profil'
       fullPath: '/profil'
       preLoaderRoute: typeof ProfilRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/senin-icin': {
+      id: '/senin-icin'
+      path: '/senin-icin'
+      fullPath: '/senin-icin'
+      preLoaderRoute: typeof SeninIcinRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/yonetim': {
@@ -241,8 +301,11 @@ const rootRouteChildren: RootRouteChildren = {
   GirisRoute: GirisRoute,
   JetonRoute: JetonRoute,
   KapsulRoute: KapsulRoute,
+  ListemRoute: ListemRoute,
+  OdullerRoute: OdullerRoute,
   OyunRoute: OyunRoute,
   ProfilRoute: ProfilRoute,
+  SeninIcinRoute: SeninIcinRoute,
   YonetimRoute: YonetimRoute,
   DiziSlugRoute: DiziSlugRoute,
   IzleSlugNRoute: IzleSlugNRoute,

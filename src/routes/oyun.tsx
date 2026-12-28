@@ -64,9 +64,10 @@ function GamesPage() {
 
   if (ruya) {
     return (
-      <AppShell>
-        <div className="flex items-center justify-between px-3 py-2">
-          <button onClick={() => setRuya(null)} className="rounded-full border border-gold/40 px-4 py-2 text-sm font-bold">← Games</button>
+      <AppShell brand={false}>
+        <div className="flex items-center justify-between gap-2 px-3 py-2">
+          <img src="/marka/ejderha.webp" alt="AI Multiverse Cinema" className="h-9 w-9 shrink-0 rounded-full border-2 border-gold object-cover" />
+          <button onClick={() => setRuya(null)} className="mr-auto shrink-0 whitespace-nowrap rounded-full border border-gold/40 px-4 py-2 text-sm font-bold">← Games</button>
           <span className="text-sm font-extrabold text-gold">{RUYA_GAMES.find((g) => g.key === ruya)?.title}</span>
         </div>
         <iframe

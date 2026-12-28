@@ -2,7 +2,7 @@ import { useAnimationAccess } from "@/components/AnimationSubscribe";
 import { refreshSubscription } from "@/lib/animations";
 import { push } from "@/lib/push";
 import { getAgeGroup, subscribeAgeGroup } from "@/lib/age";
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { Hop as Home, User, Crown, Languages, ShieldCheck, Gamepad2, Gift, Heart, Sparkles } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { useAppState } from "@/lib/store";
@@ -12,6 +12,7 @@ import { s } from "@/lib/phrases";
 import { Bi } from "@/components/Bi";
 import { Splash } from "@/components/Splash";
 import { AgeGate } from "@/components/AgeGate";
+import { BrandLogo } from "@/components/BrandLogo";
 import { ads } from "@/lib/ads";
 import { season } from "@/lib/season";
 
@@ -68,7 +69,7 @@ function LanguageSuggestion() {
   );
 }
 
-export function AppShell({ children }: { children: ReactNode }) {
+export function AppShell({ children, brand = true }: { children: ReactNode; brand?: boolean }) {
   const { t, lang } = useT();
   const { state, update, ready, user } = useAppState();
   // Sezonu satın alan ya da animasyon abonesi olan kullanıcıya reklam gösterilmez.
@@ -95,6 +96,8 @@ export function AppShell({ children }: { children: ReactNode }) {
     document.documentElement.lang = lang;
     document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
   }, [lang]);
+  // Ana sayfanın başlığı (logo + arama) kendi içinde; diğer bütün sayfalarda logo en üstte durur.
+  const home = useLocation().pathname === "/";
   const nav = [
     { to: "/", en: "Home", tr: "Ana Sayfa", icon: Home },
     { to: "/senin-icin", en: "For You", tr: "Senin İçin", icon: Sparkles },
@@ -105,6 +108,13 @@ export function AppShell({ children }: { children: ReactNode }) {
   ] as const;
   return (
     <div className="mx-auto min-h-screen max-w-md bg-background app-safe-top app-ad-space">
+      {!home && brand && (
+        <div className="app-brand-bar bg-background/95 px-4 pb-2 backdrop-blur">
+          <Link to="/" className="flex w-fit" aria-label="AI Multiverse Cinema">
+            <BrandLogo />
+          </Link>
+        </div>
+      )}
       {children}
       {/* Dil seçeneği: her sayfanın en altında. */}
       <div className="flex justify-center px-4 pb-2 pt-6">

@@ -187,8 +187,8 @@ export function FeaturedCharacters({
   const found = q ? all.filter((ch) => `${ch.name} ${ch.hook.tr} ${ch.hook.en} ${loc(ch.hook)}`.toLocaleLowerCase(tr ? "tr" : "en").includes(q)) : all;
   const tile = "flex min-h-[54px] min-w-0 flex-col items-center justify-center gap-1 rounded-2xl border px-0.5 py-1.5 text-center text-[11px] font-bold leading-[1.1]";
   const goTab = (key: string) => { setTab(key); window.scrollTo(0, 0); };
-  const searchBar = (
-    <div className="px-4 pb-2 pt-3">
+  const searchBar = (<>
+    <div className="app-brand-bar bg-background/95 px-4 pb-2 backdrop-blur">
       <div className="flex items-center gap-2">
         {searching ? (
           <label className="flex flex-1 items-center gap-2 rounded-full border border-gold/40 bg-card px-3 py-2">
@@ -213,8 +213,9 @@ export function FeaturedCharacters({
           {searching ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
         </button>
       </div>
+    </div>
       {!searching && (
-        <div className="mt-3 grid grid-cols-5 gap-1.5">
+        <div className="grid grid-cols-5 gap-1.5 px-4 pb-2 pt-1">
           {([
             { key: "new", en: "New", icon: Sparkles },
             { key: "popular", en: "Popular", icon: Flame },
@@ -234,8 +235,7 @@ export function FeaturedCharacters({
           <Link to="/jeton" className={`${tile} border-gold bg-card text-gold`}><Crown className="h-5 w-5 fill-gold text-gold" />VIP</Link>
         </div>
       )}
-    </div>
-  );
+  </>);
 
   return (
     <>

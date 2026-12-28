@@ -15,7 +15,7 @@ import { FeaturedCharacters } from "@/components/FeaturedCharacters";
 import { FEATURED_SLUG, SOLO_SLUG } from "@/lib/data";
 import { BUNDLED_POSTERS } from "@/lib/posters";
 import { useT } from "@/lib/i18n";
-import { NEW_DRAMA_SLUGS } from "@/lib/genres";
+import { GENRES, NEW_DRAMA_SLUGS } from "@/lib/genres";
 import { SERIES_TRAILERS, UPCOMING, trailerUrl } from "@/lib/trailers";
 import { TrailerModal } from "@/components/TrailerModal";
 import { useState } from "react";
@@ -117,28 +117,30 @@ function Index() {
         <span className="grid h-12 w-12 place-items-center rounded-full bg-neon text-primary-foreground shadow-neon"><Play className="h-6 w-6" /></span>
       </Link>
   </>);
-  // Kayan dizi şeridi: ana sayfada "Kids at Heart", kendi sekmesinde "Ongoing Series".
+  // Şeritteki tek kart: İngilizce ad üstte, Türkçesi altta.
+  const stripCard = (g: SeriesRow, width: string) => {
+    const nm = nextMonthAll.find((u) => u.key === g.slug);
+    return (
+      <button key={g.slug} onClick={() => setPeek(g)} className={`relative flex shrink-0 snap-start flex-col text-center transition-transform active:scale-105 ${width}`}>
+        <span className="relative block"><img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-xl border border-gold/50 shadow-neon bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" /><PosterMarks slug={g.slug} compact /></span>
+        <p className="mt-1 line-clamp-2 text-center text-[10px] leading-tight text-epic-soft">{seriesNames(g.slug, nm?.titleEn ?? g.title).en}</p>
+        <p className="mt-0.5 line-clamp-2 text-center font-display text-[9px] font-bold leading-tight text-gold">{seriesNames(g.slug, g.title).tr}</p>
+      </button>
+    );
+  };
+  // Büyümeyen Çocuklar sekmesinin en üstündeki kayan şerit.
   const ongoing = (title: string) => older.length > 0 && (
         <section id="yeni" className="mt-1 scroll-mt-4 px-4">
           <h2 className="text-xl text-epic-soft">{title}</h2>
           <AutoStrip className="mt-2 gap-1.5 pb-1">
-            {goingNewestFirst.map((g) => {
-              const nm = nextMonthAll.find((u) => u.key === g.slug);
-              return (
-                <button key={g.slug} onClick={() => setPeek(g)} className="relative flex flex-col transition-transform active:scale-105 w-[calc((100%-18px)/4)] shrink-0 snap-start text-center">
-                  <span className="relative block"><img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-xl border border-gold/50 shadow-neon bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" /><PosterMarks slug={g.slug} compact /></span>
-                  <p className="mt-1 line-clamp-2 text-center text-[10px] leading-tight text-epic-soft">{seriesNames(g.slug, nm?.titleEn ?? g.title).en}</p>
-                  <p className="mt-0.5 line-clamp-2 text-center font-display text-[9px] font-bold leading-tight text-gold">{seriesNames(g.slug, g.title).tr}</p>
-                </button>
-              );
-            })}
+            {goingNewestFirst.map((g) => stripCard(g, "w-[calc((100%-18px)/4)]"))}
           </AutoStrip>
         </section>
   );
   // Yetişkin dramaları: listede olmayan her dizi Kids at Heart'ta.
   const newDramas = goingSorted.filter((g) => NEW_DRAMA_SLUGS.includes(g.slug));
-  const home = (<>
-    <section className="mt-1 px-4">
+  const grownUps = (<>
+    <section className="mt-5 px-4">
       <h2 className="text-xl text-epic-soft">Grown-Ups</h2>
       <p className="text-xs text-muted-foreground">New drama series are on the way.</p>
     </section>
@@ -151,6 +153,58 @@ function Index() {
       </button>
     </section>
   </>);
+  // Kategoriler: en yeni dizi her zaman başta.
+  const inCategory = (key: string) => {
+    if (key === "new") return goingSorted.slice(0, 12);
+    const slugs: readonly string[] = GENRES.find((g) => g.key === key)?.slugs ?? [];
+    return goingSorted.filter((g) => slugs.includes(g.slug));
+  };
+  const row = (key: string, title: string, list: SeriesRow[], go: (tab: string) => void) => {
+    if (list.length === 0) return null;
+    const cards = list.slice(0, SERIT_SINIRI).map((g) => stripCard(g, "w-[29%]"));
+    return (
+      <section key={key} className="mt-5 px-4">
+        <div className="flex items-end justify-between gap-2">
+          <h2 className="text-lg text-epic-soft">{title}</h2>
+          <button onClick={() => go(key)} className="shrink-0 py-1 text-xs font-bold text-gold">See all ›</button>
+        </div>
+        {key === "new"
+          ? <AutoStrip className="mt-2 gap-2 pb-1">{cards}</AutoStrip>
+          : <div className="mt-2 flex snap-x gap-2 overflow-x-auto pb-1">{cards}</div>}
+      </section>
+    );
+  };
+  const titles: Record<string, string> = { new: "New", fantasy: "Fantasy", drama: "Drama", comedy: "Comedy", scifi: "Sci-Fi" };
+  const browse = (tab: string, go: (tab: string) => void) => {
+    if (tab === "adults") return grownUps;
+    if (tab === "popular")
+      return (<>
+        {/* Kapak: tek dizi değil, birçok diziden oluşan resim. */}
+        <button onClick={() => go("new")} className="relative mx-3 mt-1 block aspect-[20/11] w-[calc(100%-24px)] overflow-hidden rounded-3xl border border-gold/50 shadow-neon">
+          <img src="/kapak/anasayfa.webp" alt="" className="absolute inset-0 h-full w-full object-cover" />
+          <span className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/30 to-transparent" />
+          <span className="absolute inset-x-3 bottom-2.5 block text-center">
+            <span className="block text-[21px] leading-tight text-epic">Step Into Another World</span>
+            <span className="mt-0.5 block text-xs font-bold text-white/90">Cinematic short series</span>
+          </span>
+        </button>
+        {Object.keys(titles).map((key) => row(key, titles[key]!, inCategory(key), go))}
+        {row("kids", "Kids at Heart", older.slice(12), go)}
+        {grownUps}
+        <button onClick={() => go("kids")} className="mx-auto mt-5 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">
+          All series &amp; games
+        </button>
+      </>);
+    const list = inCategory(tab);
+    return (<>
+      <section className="mt-1 px-4">
+        <h2 className="text-xl text-epic-soft">{titles[tab]}</h2>
+        {list.length === 0 && <p className="py-8 text-center text-sm text-muted-foreground">New series are on the way.</p>}
+      </section>
+      {list.length > 0 && <SeriesGrid series={list} badge={tab === "new" ? "New" : undefined} />}
+      {tab === "drama" && grownUps}
+    </>);
+  };
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());
   const earlyAccess = (ch: UpcomingCharacter) =>
     toast.info(s("{name} yakında geliyor. Erken izleme açıldığında burada görünecek.", "{name} is coming soon. Early access will appear here when it opens.", { name: ch.name }));
@@ -207,8 +261,7 @@ function Index() {
       <FeaturedCharacters
         tr={tr}
         onPlay={setPlay}
-        home={home}
-        kidsStrip={ongoing("Kids at Heart")}
+        browse={browse}
         beforeHero={ongoing("Ongoing Series")}
         afterHero={<>
       {/* Yeni gelenler: en yeni dört dizi büyük afişle. */}

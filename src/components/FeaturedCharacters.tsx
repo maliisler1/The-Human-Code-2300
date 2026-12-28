@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { BrandLogo } from "@/components/BrandLogo";
 import { Bi } from "@/components/Bi";
-import { Lock, Play, Search, Star, Tv, X, Zap } from "lucide-react";
+import { Clapperboard, Crown, Drama, Flame, Gamepad2, Laugh, Lock, Play, Rocket, Search, Sparkles, Star, ToyBrick, Tv, WandSparkles, X, Zap } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { toast } from "sonner";
 import { AnimationSubscribeButton, useAnimationAccess, useSubscriptionOffer } from "@/components/AnimationSubscribe";
@@ -30,18 +30,15 @@ type Playing = { src: string; title: string; poster?: string | undefined; subs?:
 export function FeaturedCharacters({
   tr,
   onPlay,
-  home,
-  kidsStrip,
+  browse,
   beforeHero,
   afterHero,
   middle,
 }: {
   tr: boolean;
   onPlay: (p: Playing | null) => void;
-  /** Ana sayfa, "Yetişkinler" ve "Drama" sekmeleri: yetişkin dramaları. */
-  home?: ReactNode;
-  /** Ana sayfanın altındaki "Büyümeyen Çocuklar" kayan şeridi. */
-  kidsStrip?: ReactNode;
+  /** Ana sayfa ve tür sekmelerinin içeriği; "go" başka sekmeye geçirir. */
+  browse?: (tab: string, go: (tab: string) => void) => ReactNode;
   /** En üstte: kayan dizi şeridi. */
   beforeHero?: ReactNode;
   afterHero?: ReactNode;
@@ -188,7 +185,8 @@ export function FeaturedCharacters({
   // Arama: karakter adı ve açıklamasında (iki dilde) geçenleri bulur.
   const q = query.trim().toLocaleLowerCase(tr ? "tr" : "en");
   const found = q ? all.filter((ch) => `${ch.name} ${ch.hook.tr} ${ch.hook.en} ${loc(ch.hook)}`.toLocaleLowerCase(tr ? "tr" : "en").includes(q)) : all;
-  const pill = "flex shrink-0 flex-col items-center justify-center rounded-full px-4 py-1.5 text-center text-sm font-bold leading-tight";
+  const tile = "flex min-h-[54px] min-w-0 flex-col items-center justify-center gap-1 rounded-2xl border px-0.5 py-1.5 text-center text-[11px] font-bold leading-[1.1]";
+  const goTab = (key: string) => { setTab(key); window.scrollTo(0, 0); };
   const searchBar = (
     <div className="px-4 pb-2 pt-3">
       <div className="flex items-center gap-2">
@@ -214,25 +212,26 @@ export function FeaturedCharacters({
         >
           {searching ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
         </button>
-        <Link to="/jeton" className="shrink-0 rounded-full bg-gold px-4 py-2 text-xs font-extrabold text-black">VIP</Link>
       </div>
       {!searching && (
-        <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
-          {[
-            { key: "popular", label: <Bi en="Popular" tr="Popüler" /> },
-            { key: "kids", label: <Bi en="Kids at Heart" tr="Büyümeyen Çocuklar" /> },
-            { key: "adults", label: <Bi en="Grown-Ups" tr="Yetişkinler" /> },
-            { key: "drama", label: <Bi en="Drama" tr="Drama" /> },
-            { key: "fantasy", label: <Bi en="Fantasy" tr="Fantastik" /> },
-            { key: "scifi", label: <Bi en="Sci-Fi" tr="Bilim Kurgu" /> },
-            { key: "comedy", label: <Bi en="Comedy" tr="Komedi" /> },
-          ].map((m) => (
-            <button key={m.key} onClick={() => setTab(m.key)} aria-pressed={tab === m.key} className={`${pill} ${tab === m.key ? "bg-gold text-black" : "bg-card text-foreground"}`}>
-              {m.label}
+        <div className="mt-3 grid grid-cols-5 gap-1.5">
+          {([
+            { key: "new", en: "New", icon: Sparkles },
+            { key: "popular", en: "Popular", icon: Flame },
+            { key: "drama", en: "Drama", icon: Drama },
+            { key: "fantasy", en: "Fantasy", icon: WandSparkles },
+            { key: "scifi", en: "Sci-Fi", icon: Rocket },
+            { key: "comedy", en: "Comedy", icon: Laugh },
+            { key: "kids", en: "Kids at Heart", icon: ToyBrick },
+            { key: "adults", en: "Grown-Ups", icon: Clapperboard },
+          ] as const).map((m) => (
+            <button key={m.key} onClick={() => setTab(m.key)} aria-pressed={tab === m.key} className={`${tile} ${tab === m.key ? "border-gold bg-gold text-black" : "border-gold/25 bg-card text-foreground"}`}>
+              <m.icon className={`h-5 w-5 ${tab === m.key ? "text-black" : "text-gold"}`} />
+              {m.en}
             </button>
           ))}
-          <Link to="/oyun" className={`${pill} bg-card text-foreground`}><Bi en="Games" tr="Oyunlar" /></Link>
-          <Link to="/jeton" className={`${pill} border border-gold text-gold`}>VIP</Link>
+          <Link to="/oyun" className={`${tile} border-gold/25 bg-card text-foreground`}><Gamepad2 className="h-5 w-5 text-gold" />Games</Link>
+          <Link to="/jeton" className={`${tile} border-gold bg-card text-gold`}><Crown className="h-5 w-5 fill-gold text-gold" />VIP</Link>
         </div>
       )}
     </div>
@@ -251,20 +250,7 @@ export function FeaturedCharacters({
           <div className="mt-3 grid grid-cols-3 gap-x-2.5 gap-y-4">{found.map((ch) => card(ch))}</div>
         </section>
       )}
-      {!searching && (tab === "popular" || tab === "adults" || tab === "drama") && (
-        <div className="pb-2">
-          {home}
-          {tab === "popular" && (<>
-            <div className="mt-7">{kidsStrip}</div>
-            <button onClick={() => { setTab("kids"); window.scrollTo(0, 0); }} className="mx-auto mt-4 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">
-              All series &amp; games
-            </button>
-          </>)}
-        </div>
-      )}
-      {!searching && (tab === "fantasy" || tab === "scifi" || tab === "comedy") && (
-        <p className="px-4 py-10 text-center text-sm text-muted-foreground">New series are on the way.</p>
-      )}
+      {!searching && tab !== "kids" && <div className="pb-2">{browse?.(tab, goTab)}</div>}
       {!searching && tab === "kids" && (<>
       {beforeHero}
       {recent.length > 0 &&

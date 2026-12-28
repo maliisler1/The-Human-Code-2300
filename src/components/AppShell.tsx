@@ -2,13 +2,16 @@ import { useAnimationAccess } from "@/components/AnimationSubscribe";
 import { refreshSubscription } from "@/lib/animations";
 import { push } from "@/lib/push";
 import { getAgeGroup, subscribeAgeGroup } from "@/lib/age";
-import { AgeGate } from "@/components/AgeGate";
 import { Link } from "@tanstack/react-router";
-import { Hop as Home, User, Crown, Languages, ShieldCheck, Gamepad2 } from "lucide-react";
+import { Hop as Home, User, Crown, Languages, ShieldCheck, Gamepad2, Gift, Heart, Sparkles } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { useAppState } from "@/lib/store";
 import { useT, detectDeviceLang, LANG_NAMES, RTL, translate, type Lang } from "@/lib/i18n";
 
+import { s } from "@/lib/phrases";
+import { Bi } from "@/components/Bi";
+import { Splash } from "@/components/Splash";
+import { AgeGate } from "@/components/AgeGate";
 import { ads } from "@/lib/ads";
 import { season } from "@/lib/season";
 
@@ -67,7 +70,7 @@ function LanguageSuggestion() {
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { t, lang } = useT();
-  const { state, update, ready } = useAppState();
+  const { state, update, ready, user } = useAppState();
   // Sezonu satın alan ya da animasyon abonesi olan kullanıcıya reklam gösterilmez.
   const subscribed = useAnimationAccess().owned;
   const adFree = state.seasonOwned || subscribed;
@@ -93,26 +96,35 @@ export function AppShell({ children }: { children: ReactNode }) {
     document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
   }, [lang]);
   const nav = [
-    { to: "/", label: t("nav_home"), icon: Home },
-    { to: "/oyun", label: "Games", icon: Gamepad2 },
-    { to: "/jeton", label: t("nav_season"), icon: Crown },
-    { to: "/ayarlar", label: t("nav_settings"), icon: Languages },
+    { to: "/", en: "Home", tr: "Ana Sayfa", icon: Home },
+    { to: "/senin-icin", en: "For You", tr: "Senin İçin", icon: Sparkles },
+    { to: "/listem", en: "My List", tr: "Listem", icon: Heart },
+    { to: "/oduller", en: "Rewards", tr: "Ödüller", icon: Gift },
+    { to: "/oyun", en: "Games", tr: "Oyunlar", icon: Gamepad2 },
+    { to: user ? "/profil" : "/giris", en: "Profile", tr: "Profil", icon: User },
   ] as const;
   return (
     <div className="mx-auto min-h-screen max-w-md bg-background app-safe-top app-ad-space">
       {children}
-      <AgeGate tr={lang === "tr"} />
+      {/* Dil seçeneği: her sayfanın en altında. */}
+      <div className="flex justify-center px-4 pb-2 pt-6">
+        <Link to="/ayarlar" className="flex items-center gap-2 rounded-full border border-gold/40 px-5 py-2 text-sm font-bold text-gold">
+          <Languages className="h-4 w-4" /> <span className="text-center"><Bi en="Subtitles & Language" tr="Altyazı ve Dil" />: {LANG_NAMES[lang]}</span>
+        </Link>
+      </div>
+      <AgeGate />
+      <Splash />
       <nav className="fixed inset-x-0 bottom-0 z-50 mx-auto max-w-md glass border-t app-safe-bottom app-ad-nav">
-        <div className="grid grid-cols-4">
-          {nav.map(({ to, label, icon: Icon }) => (
+        <div className="grid grid-cols-6">
+          {nav.map(({ to, en, tr, icon: Icon }) => (
             <Link
               key={to}
               to={to}
               activeOptions={{ exact: true }}
-              className="flex flex-col items-center gap-1 py-3 text-xs text-muted-foreground data-[status=active]:text-primary"
+              className="flex flex-col items-center gap-1 py-3 text-center text-[10px] leading-tight text-muted-foreground data-[status=active]:text-primary"
             >
               <Icon className="h-5 w-5" />
-              {label}
+              <span><Bi en={en} tr={tr} /></span>
             </Link>
           ))}
         </div>

@@ -1,4 +1,8 @@
-import { AnimationSubscribeButton, useAnimationAccess, useSubscriptionOffer } from "@/components/AnimationSubscribe";
+import {
+  AnimationSubscribeButton,
+  useAnimationAccess,
+  useSubscriptionOffer,
+} from "@/components/AnimationSubscribe";
 import { SNOOZE_SLUG, ownsSeries } from "@/lib/animations";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { useSuspenseQuery } from "@tanstack/react-query";
@@ -14,7 +18,15 @@ import {
   Tv,
   Download,
   CheckCircle2,
+  MoreVertical,
+  Share2,
+  Heart,
 } from "lucide-react";
+import { seriesNames } from "@/lib/names";
+import { useMyList } from "@/lib/mylist";
+import { s as phrase } from "@/lib/phrases";
+import { Capacitor } from "@capacitor/core";
+import { Share } from "@capacitor/share";
 import { toast } from "sonner";
 import { AppShell, TokenBadge } from "@/components/AppShell";
 import {
@@ -32,12 +44,24 @@ import { ads } from "@/lib/ads";
 import { offline, useOffline } from "@/lib/offline";
 import { BUNDLED_POSTERS } from "@/lib/posters";
 import { episodeHook, episodeThumb } from "@/lib/episodeArt";
-import { SERIES_TRAILERS } from "@/lib/trailers";
+import { SERIES_TRAILERS, trailerUrl } from "@/lib/trailers";
 import { TrailerModal } from "@/components/TrailerModal";
 import { useAppState } from "@/lib/store";
 import { useT, LANG_NAMES, SUB_NAMES } from "@/lib/i18n";
 
 /** Bir dizinin afişi, açıklaması, dil durumu ve bölüm listesi. Ana sayfa ve dizi sayfası paylaşır. */
+async function shareSeries(slug: string, title: string) {
+  const url = `https://aimultiversecinema.com/dizi/${slug}`;
+  const tr = typeof navigator !== "undefined" && navigator.language?.startsWith("tr");
+  const text = tr ? `${title} — AI Multiverse Cinema'da izle!` : `Watch ${title} on AI Multiverse Cinema!`;
+  try {
+    if (Capacitor.isNativePlatform()) { await Share.share({ title, text, url, dialogTitle: tr ? "Paylaş" : "Share" }); return; }
+    if (navigator.share) { await navigator.share({ title, text, url }); return; }
+    await navigator.clipboard.writeText(`${text} ${url}`);
+    toast.success(tr ? "Bağlantı kopyalandı." : "Link copied.");
+  } catch { /* iptal */ }
+}
+
 export function SeriesView({
   id,
   slug,
@@ -57,11 +81,12 @@ export function SeriesView({
   const [adBusy, setAdBusy] = useState(false);
   const [downloading, setDownloading] = useState<string | null>(null);
   const [showTrailer, setShowTrailer] = useState(false);
+  const [menu, setMenu] = useState(false);
   const { t, lang } = useT();
   const nav = useNavigate();
   const s = all.find((x) => x.id === id) as SeriesRow;
   const tx = seriesTextOf(s, lang);
-  const poster = BUNDLED_POSTERS[s.slug];
+  const poster = BUNDLED_POSTERS[s.slug] ?? trailerUrl(`${s.slug}_poster.jpg`);
   const trailer = SERIES_TRAILERS[s.slug];
   const st = (v: string) =>
     t(v === "ready" ? "st_ready" : v === "planned" ? "st_planned" : "st_none");
@@ -162,6 +187,9 @@ export function SeriesView({
             width={768}
             height={1152}
             className="aspect-[4/5] w-full object-cover"
+            onError={(ev) => {
+              ev.currentTarget.style.visibility = "hidden";
+            }}
           />
         ) : (
           <div className="grid aspect-[4/5] w-full place-items-center bg-gradient-to-br from-primary/30 via-card to-accent/20" />
@@ -177,7 +205,17 @@ export function SeriesView({
               <ArrowLeft className="h-5 w-5 rtl:rotate-180" />
             </Link>
           )}
-          <TokenBadge />
+          <div className="flex items-center gap-2">
+            <TokenBadge />
+            <div className="relative">
+              <button onClick={() => setMenu((m) => !m)} className="rounded-full glass p-2" aria-label="menu"><MoreVertical className="h-5 w-5" /></button>
+              {menu && <div className="absolute right-0 top-11 z-30 min-w-40 overflow-hidden rounded-2xl border bg-card shadow-xl">
+                <button className="flex w-full items-center gap-2 px-4 py-3 text-sm hover:bg-secondary" onClick={() => { setMenu(false); void shareSeries(s.slug, seriesNames(s.slug, s.title).en); }}>
+                  <Share2 className="h-4 w-4" /> {(typeof navigator !== "undefined" && navigator.language?.startsWith("tr")) ? "Paylaş" : "Share"}
+                </button>
+              </div>}
+            </div>
+          </div>
         </div>
       </div>
 
@@ -185,8 +223,12 @@ export function SeriesView({
         <span className="rounded-full bg-neon px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-primary-foreground">
           {t(`cat_${s.category}`)}
         </span>
-        <h1 className="mt-3 text-[2rem] leading-[1.05] text-epic">{s.title}</h1>
+        <h1 className="mt-3 text-[2rem] leading-[1.05] text-epic">{seriesNames(s.slug, s.title).en}</h1>
+        {seriesNames(s.slug, s.title).tr && seriesNames(s.slug, s.title).tr !== seriesNames(s.slug, s.title).en && (
+          <p className="mt-1 font-display text-lg font-semibold text-gold/90">{seriesNames(s.slug, s.title).tr}</p>
+        )}
         <p className="mt-3 text-sm leading-relaxed text-foreground/85">{tx.description}</p>
+        <MyListButton slug={s.slug} />
         {first && (
           <button
             onClick={() => open(first.n, first.id, first.status === "ready" && !!first.video_url)}
@@ -204,7 +246,12 @@ export function SeriesView({
           </button>
         )}
         {trailer && showTrailer && (
-          <TrailerModal src={trailer.video} poster={trailer.poster} title={s.title} onClose={() => setShowTrailer(false)} />
+          <TrailerModal
+            src={trailer.video}
+            poster={trailer.poster}
+            title={s.title}
+            onClose={() => setShowTrailer(false)}
+          />
         )}
         {first && eps.length > 1 && (
           <button
@@ -274,12 +321,24 @@ export function SeriesView({
                   className="relative block aspect-video w-full overflow-hidden rounded-2xl border border-primary/35 bg-card text-start shadow-[0_14px_34px_rgba(0,0,0,0.55)]"
                 >
                   {thumb ? (
-                    <img src={thumb} alt="" width={480} height={270} loading="lazy" onError={(ev) => { ev.currentTarget.style.display = "none"; }} className="absolute inset-0 h-full w-full object-cover" />
+                    <img
+                      src={thumb}
+                      alt=""
+                      width={480}
+                      height={270}
+                      loading="lazy"
+                      className="absolute inset-0 h-full w-full object-cover"
+                      onError={(ev) => {
+                        ev.currentTarget.style.display = "none";
+                      }}
+                    />
                   ) : (
                     <span className="absolute inset-0 bg-gradient-to-br from-secondary via-card to-accent/20" />
                   )}
                   <span className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background/95" />
-                  <span className="absolute left-3 top-1 text-5xl text-epic">{String(e.n).padStart(2, "0")}</span>
+                  <span className="absolute left-3 top-1 text-5xl text-epic">
+                    {String(e.n).padStart(2, "0")}
+                  </span>
                   {ready && !unlocked && (
                     <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-background/70 px-2.5 py-1 text-[11px] font-semibold text-gold">
                       <Lock className="h-3.5 w-3.5" /> {t("watch_ad")}
@@ -297,10 +356,14 @@ export function SeriesView({
                   )}
                   <span className="absolute inset-x-4 bottom-3">
                     <span className="block font-display text-xl font-bold leading-tight text-[#FFF4D6] [text-shadow:0_2px_12px_rgba(0,0,0,0.8),0_0_20px_rgba(245,184,65,0.45)]">
-                      {title || `${t("episode")} ${e.n}`}
+                      {e.titles.find((x) => x.lang === "en")?.title || title || `${t("episode")} ${e.n}`}
                     </span>
+                    {e.titles.find((x) => x.lang === "tr") && e.titles.find((x) => x.lang === "tr")!.title !== (e.titles.find((x) => x.lang === "en")?.title ?? "") && (
+                      <span className="block text-sm font-semibold text-[#FFF4D6]/80 [text-shadow:0_2px_10px_rgba(0,0,0,0.8)]">{e.titles.find((x) => x.lang === "tr")!.title}</span>
+                    )}
                     <span className="mt-0.5 block text-xs text-foreground/80">
-                      {hook ? `${hook} · ` : ""}{e.minutes} {t("min")}
+                      {hook ? `${hook} · ` : ""}
+                      {e.minutes} {t("min")}
                     </span>
                   </span>
                 </button>
@@ -364,8 +427,12 @@ export function SeriesView({
                 <Tv className="h-4 w-4" /> {adBusy ? "…" : t("watch_ad")}
               </button>
             )}
-{animated && subOffer ? (
-              <AnimationSubscribeButton tr={lang === "tr"} offer={subOffer} onSubscribed={() => setLocked(null)} />
+            {animated && subOffer ? (
+              <AnimationSubscribeButton
+                tr={lang === "tr"}
+                offer={subOffer}
+                onSubscribed={() => setLocked(null)}
+              />
             ) : !animated ? (
               <Link
                 to="/jeton"
@@ -378,5 +445,15 @@ export function SeriesView({
         </div>
       )}
     </AppShell>
+  );
+}
+
+function MyListButton({ slug }: { slug: string }) {
+  const { list, toggle } = useMyList();
+  const on = list.includes(slug);
+  return (
+    <button onClick={() => toggle(slug)} aria-pressed={on} className="mt-4 inline-flex items-center gap-2 rounded-full border border-gold/60 px-4 py-2 text-sm font-bold text-gold">
+      <Heart className={`h-4 w-4 ${on ? "fill-gold" : ""}`} /> {on ? phrase("Listemde", "In my list") : phrase("Listeme ekle", "Add to my list")}
+    </button>
   );
 }

@@ -11,6 +11,7 @@ import { episodeListQuery, seriesListQuery, signedUrl, trackStatus, episodeTitle
 import { DoorChoice } from "@/components/DoorChoice";
 import { doorsFor } from "@/lib/doors";
 import { FREE_EPISODES } from "@/lib/data";
+import { markWatched } from "@/lib/progress";
 import { useAppState } from "@/lib/store";
 import { useT, LANG_NAMES, LANGS, SUB_LANGS, SUB_NAMES, type Lang, type SubLang } from "@/lib/i18n";
 import { supabase } from "@/integrations/supabase/client";
@@ -67,8 +68,11 @@ export function Player() {
 
   // İzlenme sayacı: izin verilen bölüm açıldığında bir kez sayılır.
   useEffect(() => {
-    if (allowed) countWatch(slug, n);
-  }, [allowed, slug, n]);
+    if (!allowed) return;
+    countWatch(slug, n);
+    // Ana ekrandaki ilerleme çizgisi için.
+    markWatched(slug, n, Date.now(), eps.length);
+  }, [allowed, slug, n, eps.length]);
 
   useEffect(() => {
     let live = true;

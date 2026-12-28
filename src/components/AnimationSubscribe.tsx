@@ -1,8 +1,6 @@
 import { Crown } from "lucide-react";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { toast } from "sonner";
-import { ParentGate } from "@/components/ParentGate";
-import { isChild } from "@/lib/age";
 import { animations, getAnimationAccess, setAnimationAccess, subscribeAnimationAccess, type SubscriptionOffer } from "@/lib/animations";
 import { s } from "@/lib/phrases";
 
@@ -38,11 +36,10 @@ export function useSubscriptionOffer() {
 
 /**
  * "Abone ol" düğmesi: fiyatı, yenilenme koşulunu ve varsa ücretsiz denemeyi açıkça yazar.
- * 13 yaş ve altında önce ebeveyn kontrolü ister. Teklif yoksa hiçbir şey göstermez.
+ * Teklif yoksa hiçbir şey göstermez.
  */
 export function AnimationSubscribeButton({ tr, offer, onSubscribed }: { tr: boolean; offer: SubscriptionOffer | null; onSubscribed?: () => void }) {
   const [busy, setBusy] = useState(false);
-  const [gate, setGate] = useState(false);
   if (!offer) return null;
 
   const subscribe = async () => {
@@ -67,18 +64,8 @@ export function AnimationSubscribeButton({ tr, offer, onSubscribed }: { tr: bool
 
   return (
     <>
-      {gate && (
-        <ParentGate
-          tr={tr}
-          onCancel={() => setGate(false)}
-          onPass={() => {
-            setGate(false);
-            void subscribe();
-          }}
-        />
-      )}
       <button
-        onClick={() => (isChild() ? setGate(true) : void subscribe())}
+        onClick={() => void subscribe()}
         disabled={busy}
         className="mt-2 flex w-full items-center justify-center gap-2 rounded-2xl bg-neon py-3.5 text-sm font-extrabold text-primary-foreground shadow-neon disabled:opacity-60"
       >

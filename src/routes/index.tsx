@@ -4,18 +4,23 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
 import { Sparkles, Orbit, Play, Film, CalendarDays } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
+import { AutoStrip } from "@/components/AutoStrip";
+import { Bi } from "@/components/Bi";
+import { SeriesGrid } from "@/components/SeriesGrid";
+import { SeriesPreview } from "@/components/SeriesPreview";
+import { PosterMarks } from "@/components/PosterMarks";
 import { episodeListQuery, episodeTitle, seriesListQuery, seriesTextOf, type SeriesRow } from "@/lib/catalog";
 import { useCharacters, useNextMonth, useSpotlight, type UpcomingCharacter } from "@/lib/characters";
-import { DailyReward } from "@/components/DailyReward";
 import { FeaturedCharacters } from "@/components/FeaturedCharacters";
 import { FEATURED_SLUG, SOLO_SLUG } from "@/lib/data";
 import { BUNDLED_POSTERS } from "@/lib/posters";
 import { useT } from "@/lib/i18n";
+import { NEW_DRAMA_SLUGS } from "@/lib/genres";
 import { SERIES_TRAILERS, UPCOMING, trailerUrl } from "@/lib/trailers";
 import { TrailerModal } from "@/components/TrailerModal";
 import { useState } from "react";
 import { toast } from "sonner";
-import { loc, s } from "@/lib/phrases";
+import { locEn as loc, sEn as s } from "@/lib/phrases";
 
 /**
  * Tek dizi modunun dizisi. Bölümleri ve afişi uygulamayla birlikte geldiği için
@@ -70,6 +75,7 @@ function Index() {
   const featured = pickFeatured(all);
   const { soon: SOON_CHARACTERS } = useCharacters();
   const navigate = useNavigate();
+  const [peek, setPeek] = useState<SeriesRow | null>(null);
   const [play, setPlay] = useState<{ src: string; title: string; poster?: string | undefined; subsKey?: string | undefined; subs?: SubTrack | undefined; vertical?: boolean; next?: (() => void) | undefined } | null>(null);
   const eps = useQuery({ ...episodeListQuery(featured?.id ?? "", featured?.slug ?? ""), enabled: !!featured }).data ?? [];
   const epCount = eps.length;
@@ -80,16 +86,71 @@ function Index() {
   // Devam edenler: bölümü yayında olan diziler. Bunlar "Vizyona girecekler"den düşer.
   const going = solo ? all.filter((x) => x.status === "published" && x.slug !== SOLO_SLUG) : [];
   const nextMonth = solo ? nextMonthAll.filter((u) => !going.some((g) => g.slug === u.key)) : [];
-  // Yeni çıkan diziler kayan vitrinin başına gelir: en yeni ilk karede, eskileri arkasında sırayla.
-  const spotList = going.length > 1 ? [...going].sort((x, y) => y.sort - x.sort) : [];
   // Devam edenler: en yeni dizi (en yüksek sıra) en başta. Şeritte en çok 20 dizi durur.
   const SERIT_SINIRI = 20;
   const goingSorted = [...going].sort((x, y) => y.sort - x.sort);
-  const goingNewestFirst = goingSorted.slice(0, SERIT_SINIRI);
-  // "Sizin için seçtiklerimiz": şeride sığmayan eski diziler; henüz taşan yoksa en eski 8 dizi.
-  const tasanlar = goingSorted.slice(SERIT_SINIRI);
-  const sectiklerimiz = tasanlar.length > 0 ? tasanlar : goingSorted.slice(1).slice(-8);
+  const older = goingSorted.filter((g) => !NEW_DRAMA_SLUGS.includes(g.slug));
+  const goingNewestFirst = older.slice(0, SERIT_SINIRI);
   const offline = () => toast.info(s("Video şu an yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.", "The video could not be loaded. Check your connection and try again."));
+  // Oyun kartları "Büyümeyen Çocuklar" sekmesinde görünür.
+  const games = (<>
+      {/* Elira: ana ekranda büyük oyun kartı, doğrudan oyunu açar. */}
+      <Link to="/oyun" hash="elira" className="relative mx-3 mt-4 block h-52 overflow-hidden rounded-3xl border border-gold/60 shadow-neon">
+        <img src="/oyunlar/elira/cover.webp" alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <span className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
+        <span lang="en" className="absolute left-3 top-3 rounded-full bg-gold px-2.5 py-0.5 text-[11px] font-bold uppercase text-black">New game</span>
+        <span className="absolute inset-x-4 bottom-3 flex items-end justify-between gap-3">
+          <span>
+            <span className="block font-display text-3xl font-bold tracking-[0.2em] text-gold">ELIRA</span>
+            <span className="block text-sm font-bold text-white">Can you find the secret in 60 seconds?</span>
+          </span>
+          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-gold text-black"><Play className="h-6 w-6 fill-black" /></span>
+        </span>
+      </Link>
+      {/* Oyunlar: kayan vitrinin hemen altında. */}
+      <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
+        <span>
+          <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Games</span>
+          <span className="text-lg font-extrabold">✨ Rüya Kanadı · Yankı Döngüsü · Rüya Avcısı</span>
+          <span className="block text-xs text-muted-foreground">Dream Archive games and more.</span>
+        </span>
+        <span className="grid h-12 w-12 place-items-center rounded-full bg-neon text-primary-foreground shadow-neon"><Play className="h-6 w-6" /></span>
+      </Link>
+  </>);
+  // Kayan dizi şeridi: ana sayfada "Kids at Heart", kendi sekmesinde "Ongoing Series".
+  const ongoing = (title: string) => older.length > 0 && (
+        <section id="yeni" className="mt-1 scroll-mt-4 px-4">
+          <h2 className="text-xl text-epic-soft">{title}</h2>
+          <AutoStrip className="mt-2 gap-1.5 pb-1">
+            {goingNewestFirst.map((g) => {
+              const nm = nextMonthAll.find((u) => u.key === g.slug);
+              return (
+                <button key={g.slug} onClick={() => setPeek(g)} className="relative flex flex-col transition-transform active:scale-105 w-[calc((100%-18px)/4)] shrink-0 snap-start text-center">
+                  <span className="relative block"><img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-xl border border-gold/50 shadow-neon bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" /><PosterMarks slug={g.slug} compact /></span>
+                  <p className="mt-1 line-clamp-2 text-center text-[10px] leading-tight text-epic-soft">{seriesNames(g.slug, nm?.titleEn ?? g.title).en}</p>
+                  <p className="mt-0.5 line-clamp-2 text-center font-display text-[9px] font-bold leading-tight text-gold">{seriesNames(g.slug, g.title).tr}</p>
+                </button>
+              );
+            })}
+          </AutoStrip>
+        </section>
+  );
+  // Yetişkin dramaları: listede olmayan her dizi Kids at Heart'ta.
+  const newDramas = goingSorted.filter((g) => NEW_DRAMA_SLUGS.includes(g.slug));
+  const home = (<>
+    <section className="mt-1 px-4">
+      <h2 className="text-xl text-epic-soft">Grown-Ups</h2>
+      <p className="text-xs text-muted-foreground">New drama series are on the way.</p>
+    </section>
+    {newDramas.length > 0 && <SeriesGrid series={newDramas} cols={2} badge="New" />}
+    {/* Yakında: henüz bölümü yayında olmayan yeni dizi, yalnızca afişiyle. */}
+    <section className="mt-3 px-4">
+      <button onClick={() => toast.info(s("{name} yakında geliyor. Erken izleme açıldığında burada görünecek.", "{name} is coming soon. Early access will appear here when it opens.", { name: "The Letter at Door 7" }))} className="relative block w-32 text-start">
+        <img src="/trailers/letter-door-7_poster.jpg" alt="The Letter at Door 7 · 7 Numaradaki Mektup" loading="lazy" className="aspect-[2/3] w-full rounded-2xl object-cover" />
+        <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">Coming soon</span>
+      </button>
+    </section>
+  </>);
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());
   const earlyAccess = (ch: UpcomingCharacter) =>
     toast.info(s("{name} yakında geliyor. Erken izleme açıldığında burada görünecek.", "{name} is coming soon. Early access will appear here when it opens.", { name: ch.name }));
@@ -142,78 +203,37 @@ function Index() {
       </>)}
 
       {/* Tek dizi modu: ana dizinin bölümleri yan yana, altında yakında gelecek karakterlerin fragmanları. */}
-      {solo && (<>
+      {solo && (<div lang="en">
       <FeaturedCharacters
         tr={tr}
         onPlay={setPlay}
-        spots={spotList.map((sp) => ({ key: sp.slug, title: seriesNames(sp.slug, sp.title).en, sub: [seriesNames(sp.slug, sp.title).tr, seriesTextOf(sp, lang).tagline].filter(Boolean).join(" · "), poster: BUNDLED_POSTERS[sp.slug] ?? trailerUrl(`${sp.slug}_poster.jpg`), onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: sp.slug } }) }))}
-        lead={poster ? { title: featured.title, sub: tx.tagline ?? "", poster, onOpen: () => void navigate({ to: "/dizi/$slug", params: { slug: featured.slug } }) } : undefined}
+        home={home}
+        kidsStrip={ongoing("Kids at Heart")}
+        beforeHero={ongoing("Ongoing Series")}
         afterHero={<>
-          {/* Günlük giriş ödülü: her gün yıldız, yıldızla kilitli bölüm. */}
-          <DailyReward />
-      {/* Sizin için seçtiklerimiz: günlük ödülün hemen altında. */}
-      {sectiklerimiz.length > 0 && (
-        <section className="mt-4 px-4">
-          <h2 className="font-display text-lg font-bold text-gold">{s("Sizin için seçtiklerimiz", "Picked for you")}</h2>
-          <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
-            {sectiklerimiz.map((g) => (
-              <Link key={g.slug} to="/dizi/$slug" params={{ slug: g.slug }} className="relative w-28 shrink-0 text-start">
-                <img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
-                <p className="mt-2 line-clamp-2 text-xs font-semibold">{seriesNames(g.slug, g.title).en}</p>
-                <p className="text-[10px] text-gold/80">{seriesNames(g.slug, g.title).tr}</p>
-              </Link>
-            ))}
-          </div>
+      {/* Yeni gelenler: en yeni dört dizi büyük afişle. */}
+      {older.length > 0 && (
+        <section className="mt-4">
+          <h2 className="px-4 text-xl text-epic-soft"><Bi en="New Arrivals" tr="Yeni Gelenler" /></h2>
+          <SeriesGrid series={older.slice(0, 4)} cols={2} badge="New" />
         </section>
       )}
-          {/* Elira: dikkat çeksin diye büyük kart. */}
-          <Link to="/oyun" hash="elira" className="relative mx-3 mt-4 block h-52 overflow-hidden rounded-3xl border border-gold/60">
-            <img src="/oyunlar/elira/cover.webp" alt="" className="absolute inset-0 h-full w-full object-cover" />
-            <span className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
-            <span className="absolute left-3 top-3 rounded-full bg-neon px-3 py-1 text-[10px] font-extrabold uppercase text-primary-foreground">{s("Yeni oyun", "New game")}</span>
-            <span className="absolute inset-x-4 bottom-3">
-              <span className="block text-2xl font-extrabold text-gold">ELIRA</span>
-              <span className="block text-sm font-bold text-white">The Light That Remembers</span>
-              <span className="block text-xs text-white/80">Hatırlayan Işık · Sırrı 60 saniyede bulabilir misin?</span>
-            </span>
-          </Link>
-          {/* Oyunlar: kayan vitrinin hemen altında. */}
-          <Link to="/oyun" className="mx-3 mt-2 flex items-center justify-between rounded-3xl border border-gold/40 bg-gradient-to-r from-primary/25 via-card to-gold/20 p-4">
-            <span>
-              <span className="block text-xs font-semibold uppercase tracking-wide text-gold">Games</span>
-              <span className="text-lg font-extrabold">✨ Rüya Kanadı · Yankı Döngüsü · Rüya Avcısı</span>
-              <span className="block text-xs text-muted-foreground">Rüya Arşivi oyunları ve daha fazlası</span>
-            </span>
-            <span className="grid h-12 w-12 place-items-center rounded-full bg-neon text-primary-foreground shadow-neon"><Play className="h-6 w-6" /></span>
-          </Link>
+      {/* Sizin için seçtiklerimiz: bütün diziler kare kare, yan yana ve alt alta. */}
+      {older.length > 0 && (
+        <section className="mt-4">
+          <h2 className="px-4 text-xl text-epic-soft"><Bi en="Picked for You" tr="Sizin için seçtiklerimiz" /></h2>
+          <SeriesGrid series={older} />
+        </section>
+      )}
+      {games}
       {/* Diziler: yetişkin dizileri çocuk animasyonlarından ayrı, en üstte durur. */}
-      {(going.length > 0 || nextMonth.length > 0) && (
+      {nextMonth.length > 0 && (
         <div className="mx-3 mt-5 rounded-3xl border border-gold/30 bg-gradient-to-b from-primary/15 via-card/40 to-transparent pb-3">
           <p className="px-4 pt-4 text-[11px] font-bold uppercase tracking-[0.2em] text-gold/80">{s("Diziler", "Series")}</p>
-      {/* Devam edenler: The Human Code: 2300 bölümleriyle yayında; kart dizi sayfasını açar. */}
-      {going.length > 0 && (
-        <section className="mt-3 px-4">
-          <h2 className="font-display text-lg font-bold text-gold">{s("Devam edenler", "Ongoing series")}</h2>
-          <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni bölümler geldikçe burada.", "New episodes arrive here.")}</p>
-          <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
-            {goingNewestFirst.map((g) => {
-              const nm = nextMonthAll.find((u) => u.key === g.slug);
-              return (
-                <Link key={g.slug} to="/dizi/$slug" params={{ slug: g.slug }} className="relative w-28 shrink-0 text-start">
-                  <img src={BUNDLED_POSTERS[g.slug] ?? trailerUrl(`${g.slug}_poster.jpg`)} alt="" loading="lazy" className="aspect-[2/3] w-full rounded-2xl bg-gradient-to-br from-primary/30 via-card to-accent/20 object-cover" />
-                  <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Devam ediyor", "Ongoing")}</span>
-                  <p className="mt-2 line-clamp-2 text-xs font-semibold">{seriesNames(g.slug, nm?.titleEn ?? g.title).en}</p>
-                  <p className="text-[10px] text-gold/80">{seriesNames(g.slug, g.title).tr}</p>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-      )}
       {/* Vizyona girecekler: depodaki "nextMonth" listesindeki diziler yalnızca fragmanlarıyla durur. */}
       {nextMonth.length > 0 && (
         <section className="mt-3 px-4">
-          <h2 className="font-display text-lg font-bold text-gold">{s("Vizyona girecekler", "Coming soon")}</h2>
+          <h2 className="font-display text-lg font-bold text-gold"><Bi en="Coming to Screens" tr="Vizyona girecekler" /></h2>
           <p className="mt-0.5 text-xs text-muted-foreground">{s("Yeni diziler yolda. Fragmanlarını izle.", "New series are on the way. Watch the trailers.")}</p>
           <div className="mt-3 flex gap-3 overflow-x-auto pb-2">
             {nextMonth.map((u) => (
@@ -263,7 +283,7 @@ function Index() {
       )}
         </>}
       />
-      </>)}
+      </div>)}
 
       {/* Tek dizi modunda eski fragmanlar, takvim ve kapsül ana ekranda gizlenir; kodları arşivde kalır. */}
       {!solo && (<>
@@ -339,7 +359,8 @@ function Index() {
                         <span className="px-3 text-center text-xs font-bold uppercase tracking-widest text-muted-foreground">{s.title}</span>
                       </div>
                     )}
-                    <p className="mt-2 line-clamp-2 text-xs font-semibold">{s.title}</p>
+                    <p className="mt-2 line-clamp-2 text-xs font-semibold">{seriesNames(s.slug, s.title).en}</p>
+                    <p className="text-[10px] text-gold/80">{seriesNames(s.slug, s.title).tr}</p>
                   </Link>
                 );
               })}
@@ -348,6 +369,7 @@ function Index() {
         )}
         <div className="h-8" />
       </div>
+      {peek && <SeriesPreview series={peek} onClose={() => setPeek(null)} />}
       {play && <TrailerModal src={play.src} poster={play.poster} title={play.title} subsKey={play.subsKey} subs={play.subs} defaultLang={lang} vertical={play.vertical} onEnded={play.next} onClose={() => setPlay(null)} />}
     </AppShell>
   );

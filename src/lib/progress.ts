@@ -5,7 +5,7 @@ import { useSyncExternalStore } from "react";
  * ve ana ekrandaki "Kaldığın yerden devam et" rafını besler.
  */
 const KEY = "amc.progress.v1";
-export type Progress = Record<string, { n: number; at: number }>;
+export type Progress = Record<string, { n: number; at: number; of?: number }>;
 
 const listeners = new Set<() => void>();
 let cache: Progress | null = null;
@@ -17,8 +17,8 @@ export function parseProgress(raw: string | null): Progress {
     if (!json || typeof json !== "object" || Array.isArray(json)) return {};
     const out: Progress = {};
     for (const [k, v] of Object.entries(json as Record<string, unknown>)) {
-      const e = v as { n?: unknown; at?: unknown } | null;
-      if (/^[a-z0-9-]{1,40}$/.test(k) && e && Number.isInteger(e.n) && (e.n as number) > 0 && typeof e.at === "number") out[k] = { n: e.n as number, at: e.at };
+      const e = v as { n?: unknown; at?: unknown; of?: unknown } | null;
+      if (/^[a-z0-9-]{1,40}$/.test(k) && e && Number.isInteger(e.n) && (e.n as number) > 0 && typeof e.at === "number") out[k] = { n: e.n as number, at: e.at, ...(Number.isInteger(e.of) && (e.of as number) > 0 ? { of: e.of as number } : {}) };
     }
     return out;
   } catch {
@@ -36,8 +36,8 @@ export function getProgress(): Progress {
   return cache;
 }
 
-export function markWatched(key: string, n: number, now = Date.now()) {
-  cache = { ...getProgress(), [key]: { n, at: now } };
+export function markWatched(key: string, n: number, now = Date.now(), of?: number) {
+  cache = { ...getProgress(), [key]: { n, at: now, ...(of ? { of } : {}) } };
   try {
     localStorage.setItem(KEY, JSON.stringify(cache));
   } catch {

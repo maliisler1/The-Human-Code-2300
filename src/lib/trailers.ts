@@ -51,4 +51,4 @@ export const UPCOMING: Upcoming[] = [
     hook: { tr: "2300'den önce… 2099 vardı. Her şeyin başladığı yıl.", en: "Before 2300… there was 2099. The year it all began." } },
 ];
 
-export const trailerUrl = (file: string) => BASE + file;
+export const trailerUrl = (file: string) => BASE + file + "?v=20261215c";

@@ -1,5 +1,8 @@
+import { Link } from "@tanstack/react-router";
+import { BrandLogo } from "@/components/BrandLogo";
+import { Bi } from "@/components/Bi";
 import { Lock, Play, Search, Star, Tv, X, Zap } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { toast } from "sonner";
 import { AnimationSubscribeButton, useAnimationAccess, useSubscriptionOffer } from "@/components/AnimationSubscribe";
 import { useRewards } from "@/components/DailyReward";
@@ -11,33 +14,36 @@ import { countWatch } from "@/lib/watchCount";
 import type { SubTrack } from "@/lib/characters";
 import { markWatched, recentKeys, useProgress } from "@/lib/progress";
 import { useAppState } from "@/lib/store";
-import { loc, s } from "@/lib/phrases";
+import { locEn as loc, sEn as s } from "@/lib/phrases";
+
+/** Yatay bölüm afişi olan karakter dizileri: public/trailers/<key>_ep<N>.jpg */
+const EP_POSTER_KEYS = new Set(["leon"]);
 
 type Playing = { src: string; title: string; poster?: string | undefined; subs?: SubTrack | undefined; vertical?: boolean; next?: (() => void) | undefined };
 
 /**
- * Ana ekran: dönen vitrin, "kaldığın yerden devam et", temalı raflar ve bütün karakterlerin üçlü ızgarası.
+ * Ana ekran: "kaldığın yerden devam et", temalı raflar ve bütün karakterlerin üçlü ızgarası.
  * Bölümleri yayında olan karta dokununca bölüm listesi açılır; yalnızca fragmanı olan kartta fragman oynar.
  * Bölüm bitince sıradaki bölüm otomatik açılır.
  * İlk 2 bölüm ücretsiz; sonrakiler reklam izleyerek ya da aylık abonelikle açılır.
  */
-type Lead = { title: string; sub: string; poster: string; onOpen: () => void };
-
 export function FeaturedCharacters({
   tr,
   onPlay,
-  lead,
-  spots,
+  home,
+  kidsStrip,
+  beforeHero,
   afterHero,
   middle,
 }: {
   tr: boolean;
   onPlay: (p: Playing | null) => void;
-  /** Vitrinin ilk karesi: ana dizi. */
-  lead?: Lead | undefined;
-  /** Vitrinin hemen altında gösterilecek bölüm (ana dizinin bölümleri). */
-  /** Vitrinin en başına alınan diziler: en yeni dizi ilk karede, eskileri sırayla arkasında (kayarak diğer sıraya geçer). */
-  spots?: { key: string; title: string; sub: string; poster: string; onOpen: () => void }[] | undefined;
+  /** Ana sayfa, "Yetişkinler" ve "Drama" sekmeleri: yetişkin dramaları. */
+  home?: ReactNode;
+  /** Ana sayfanın altındaki "Büyümeyen Çocuklar" kayan şeridi. */
+  kidsStrip?: ReactNode;
+  /** En üstte: kayan dizi şeridi. */
+  beforeHero?: ReactNode;
   afterHero?: ReactNode;
   /** İlk temalı raftan sonra gösterilecek bölüm ("Önümüzdeki ay"). */
   middle?: ReactNode;
@@ -50,22 +56,12 @@ export function FeaturedCharacters({
   const [locked, setLocked] = useState<{ ch: UpcomingCharacter; n: number } | null>(null);
   const [busy, setBusy] = useState(false);
   const [open, setOpen] = useState<UpcomingCharacter | null>(null);
-  const [slideAt, setSlideAt] = useState(0);
   const [filter, setFilter] = useState("all");
+  const [tab, setTab] = useState("popular");
   const [searching, setSearching] = useState(false);
   const [query, setQuery] = useState("");
   const shelves = useShelves();
   const progress = useProgress();
-
-  // Vitrin 3 saniyede bir sıradaki diziye geçer; kullanıcı seçince sayaç baştan başlar, parmak üstündeyken durur.
-  const [holding, setHolding] = useState(false);
-  const touchX = useRef<number | null>(null);
-  const swiped = useRef(false);
-  useEffect(() => {
-    if (holding) return;
-    const id = setTimeout(() => setSlideAt((i) => i + 1), 3000);
-    return () => clearTimeout(id);
-  }, [slideAt, holding]);
 
   const allowed = (ch: UpcomingCharacter, n: number, a = access) => hasCharacterAccess(ch.key, n, a, state.seasonOwned);
 
@@ -148,33 +144,6 @@ export function FeaturedCharacters({
   };
   const openCard = (ch: UpcomingCharacter) => (ch.episodes ? setOpen(ch) : trailer(ch));
 
-  // Vitrin: önce listenin ilk dizisi (Abram, Kiri & Kori), sonra ana dizi (Tik), sonra sıradaki karakterler döner.
-  const toSlide = (ch: UpcomingCharacter) => ({ key: ch.key, title: ch.name, sub: loc(ch.hook), poster: ch.poster, go: () => play(ch, 1) });
-  // Her yeni olan başta: katalogdaki "yeni" rafında duran karakterler vitrinin ilk karesidir.
-  const freshKeys = new Set(shelves.find((sh) => sh.key === "yeni")?.members ?? []);
-  const freshSlides = FEATURED_CHARACTERS.filter((ch) => freshKeys.has(ch.key)).map(toSlide);
-  const charSlides = FEATURED_CHARACTERS.slice(0, 4).filter((ch) => !freshKeys.has(ch.key)).map(toSlide);
-  // En yeni dizi her zaman ilk karede; ardından yeni karakterler ve diğer diziler. Vitrinde en çok 20 kare durur.
-  const spotSlides = (spots ?? []).map((sp) => ({ key: `spot-${sp.key}`, title: sp.title, sub: sp.sub, poster: sp.poster, go: sp.onOpen }));
-  const slides = [
-    ...spotSlides.slice(0, 1),
-    ...freshSlides,
-    ...spotSlides.slice(1),
-    ...charSlides.slice(0, 1),
-    ...(lead ? [{ key: "lead", title: lead.title, sub: lead.sub, poster: lead.poster, go: lead.onOpen }] : []),
-    ...charSlides.slice(1),
-  ].slice(0, 20);
-  const slide = slides.length ? slides[slideAt % slides.length]! : null;
-  const swipeEnd = (x: number) => {
-    const from = touchX.current;
-    touchX.current = null;
-    setHolding(false);
-    if (from === null || Math.abs(x - from) < 40) return;
-    swiped.current = true;
-    const step = x < from ? 1 : -1;
-    setSlideAt((i) => ((i % slides.length) + step + slides.length) % slides.length);
-  };
-
   const recent = recentKeys(progress)
     .map((k) => byKey.get(k))
     .filter((ch): ch is UpcomingCharacter => !!ch?.episodes)
@@ -209,7 +178,7 @@ export function FeaturedCharacters({
     </button>
   );
 
-  const shelf = (key: string, title: string, items: UpcomingCharacter[], note?: (ch: UpcomingCharacter) => string) => (
+  const shelf = (key: string, title: ReactNode, items: UpcomingCharacter[], note?: (ch: UpcomingCharacter) => string) => (
     <section key={key} className="mt-6">
       <h2 className="px-4 font-display text-lg font-bold text-gold">{title}</h2>
       <div className="mt-2.5 flex snap-x gap-2.5 overflow-x-auto px-4 pb-1">{items.map((ch) => card(ch, true, note?.(ch)))}</div>
@@ -219,42 +188,53 @@ export function FeaturedCharacters({
   // Arama: karakter adı ve açıklamasında (iki dilde) geçenleri bulur.
   const q = query.trim().toLocaleLowerCase(tr ? "tr" : "en");
   const found = q ? all.filter((ch) => `${ch.name} ${ch.hook.tr} ${ch.hook.en} ${loc(ch.hook)}`.toLocaleLowerCase(tr ? "tr" : "en").includes(q)) : all;
+  const pill = "flex shrink-0 flex-col items-center justify-center rounded-full px-4 py-1.5 text-center text-sm font-bold leading-tight";
   const searchBar = (
-    <div className="flex items-center gap-2 px-4 pb-2 pt-1">
-      {searching ? (
-        <label className="flex flex-1 items-center gap-2 rounded-full border border-gold/40 bg-card px-3 py-2">
-          <Search className="h-4 w-4 shrink-0 text-gold" />
-          <input
-            autoFocus
-            value={query}
-            onChange={(ev) => setQuery(ev.target.value)}
-            placeholder={s("Karakter ara", "Search characters")}
-            aria-label={s("Karakter ara", "Search characters")}
-            className="min-w-0 flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground"
-          />
-        </label>
-      ) : (
-        <>
-          <span className="h-10 w-10 shrink-0" aria-hidden="true" />
-          <p className="flex flex-1 items-center justify-center gap-2.5 leading-none" aria-label="AI Multiverse Cinema">
-            <span className="relative grid h-9 w-9 shrink-0 place-items-center rounded-full border-2 border-gold text-gold" aria-hidden="true">
-              <Play className="ml-0.5 h-4 w-4 fill-gold" />
-              <span className="absolute -right-0.5 -top-1 h-2 w-2 rounded-full bg-[#C9B8FF]" />
-            </span>
-            <span>
-              <span className="block text-[10px] font-extrabold tracking-[0.45em] text-[#C9B8FF]">AI MULTIVERSE</span>
-              <span className="mt-0.5 block text-[22px] font-black tracking-[0.14em] text-gold" style={{ fontFamily: '"Cinzel Decorative", serif' }}>CINEMA</span>
-            </span>
-          </p>
-        </>
+    <div className="px-4 pb-2 pt-3">
+      <div className="flex items-center gap-2">
+        {searching ? (
+          <label className="flex flex-1 items-center gap-2 rounded-full border border-gold/40 bg-card px-3 py-2">
+            <Search className="h-4 w-4 shrink-0 text-gold" />
+            <input
+              autoFocus
+              value={query}
+              onChange={(ev) => setQuery(ev.target.value)}
+              placeholder={s("Karakter ara", "Search characters")}
+              aria-label={s("Karakter ara", "Search characters")}
+              className="min-w-0 flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground"
+            />
+          </label>
+        ) : (
+          <BrandLogo className="min-w-0 flex-1" />
+        )}
+        <button
+          onClick={() => { setSearching((v) => !v); setQuery(""); }}
+          aria-label={searching ? (s("Aramayı kapat", "Close search")) : s("Ara", "Search")}
+          className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/15 bg-card text-gold"
+        >
+          {searching ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
+        </button>
+        <Link to="/jeton" className="shrink-0 rounded-full bg-gold px-4 py-2 text-xs font-extrabold text-black">VIP</Link>
+      </div>
+      {!searching && (
+        <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+          {[
+            { key: "popular", label: <Bi en="Popular" tr="Popüler" /> },
+            { key: "kids", label: <Bi en="Kids at Heart" tr="Büyümeyen Çocuklar" /> },
+            { key: "adults", label: <Bi en="Grown-Ups" tr="Yetişkinler" /> },
+            { key: "drama", label: <Bi en="Drama" tr="Drama" /> },
+            { key: "fantasy", label: <Bi en="Fantasy" tr="Fantastik" /> },
+            { key: "scifi", label: <Bi en="Sci-Fi" tr="Bilim Kurgu" /> },
+            { key: "comedy", label: <Bi en="Comedy" tr="Komedi" /> },
+          ].map((m) => (
+            <button key={m.key} onClick={() => setTab(m.key)} aria-pressed={tab === m.key} className={`${pill} ${tab === m.key ? "bg-gold text-black" : "bg-card text-foreground"}`}>
+              {m.label}
+            </button>
+          ))}
+          <Link to="/oyun" className={`${pill} bg-card text-foreground`}><Bi en="Games" tr="Oyunlar" /></Link>
+          <Link to="/jeton" className={`${pill} border border-gold text-gold`}>VIP</Link>
+        </div>
       )}
-      <button
-        onClick={() => { setSearching((v) => !v); setQuery(""); }}
-        aria-label={searching ? (s("Aramayı kapat", "Close search")) : s("Ara", "Search")}
-        className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 bg-card text-gold"
-      >
-        {searching ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
-      </button>
     </div>
   );
 
@@ -271,49 +251,35 @@ export function FeaturedCharacters({
           <div className="mt-3 grid grid-cols-3 gap-x-2.5 gap-y-4">{found.map((ch) => card(ch))}</div>
         </section>
       )}
-      {!searching && (<>
-      {slide && (
-        <section className="px-4 pt-1">
-          <button
-            onTouchStart={(e) => { touchX.current = e.touches[0]?.clientX ?? null; swiped.current = false; setHolding(true); }}
-            onTouchEnd={(e) => swipeEnd(e.changedTouches[0]?.clientX ?? 0)}
-            onTouchCancel={() => { touchX.current = null; setHolding(false); }}
-            onClick={() => { if (!swiped.current) slide.go(); swiped.current = false; }}
-            style={{ touchAction: "pan-y" }}
-            className="relative block h-[30vh] min-h-[200px] w-full overflow-hidden rounded-2xl border border-gold/30 text-start" aria-label={slide.title}>
-            <img key={slide.key} src={slide.poster} alt="" className="absolute inset-0 h-full w-full object-cover" />
-            <span className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/25 to-transparent" />
-            <span className="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3">
-              <span className="min-w-0">
-                <span className="block truncate font-display text-2xl font-bold leading-tight text-[#FFF4D6] [text-shadow:0_2px_10px_#000]">{slide.title}</span>
-                <span className="mt-0.5 line-clamp-1 block text-xs text-foreground/85">{slide.sub}</span>
-              </span>
-              <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-gold px-4 py-2 text-xs font-bold text-black">
-                <Play className="h-3.5 w-3.5 fill-black" /> {s("İzle", "Watch")}
-              </span>
-            </span>
-          </button>
-          <div className="mt-2 flex justify-center gap-1.5">
-            {slides.map((sl, i) => (
-              <button key={sl.key} onClick={() => setSlideAt(i)} aria-label={`${i + 1}`} className={`h-1.5 rounded-full ${i === slideAt % slides.length ? "w-5 bg-gold" : "w-1.5 bg-white/25"}`} />
-            ))}
-          </div>
-        </section>
+      {!searching && (tab === "popular" || tab === "adults" || tab === "drama") && (
+        <div className="pb-2">
+          {home}
+          {tab === "popular" && (<>
+            <div className="mt-7">{kidsStrip}</div>
+            <button onClick={() => { setTab("kids"); window.scrollTo(0, 0); }} className="mx-auto mt-4 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">
+              All series &amp; games
+            </button>
+          </>)}
+        </div>
       )}
-
+      {!searching && (tab === "fantasy" || tab === "scifi" || tab === "comedy") && (
+        <p className="px-4 py-10 text-center text-sm text-muted-foreground">New series are on the way.</p>
+      )}
+      {!searching && tab === "kids" && (<>
+      {beforeHero}
       {recent.length > 0 &&
-        shelf("recent", s("Kaldığın yerden devam et", "Continue watching"), recent, (ch) => {
+        shelf("recent", <Bi en="Continue Watching" tr="Kaldığın yerden devam et" />, recent, (ch) => {
           const n = Math.min(progress[ch.key]?.n ?? 1, ch.episodes ?? 1);
           return s("{n}. bölüm", "Episode {n}", { n: n });
         })}
 
       {afterHero}
 
-      {shelfRows.slice(0, 1).map((sh) => shelf(sh.key, loc(sh), sh.items))}
+      {shelfRows.slice(0, 1).map((sh) => shelf(sh.key, <Bi en={sh.en} tr={loc(sh)} />, sh.items))}
 
       {middle}
 
-      {shelfRows.slice(1).map((sh) => shelf(sh.key, loc(sh), sh.items))}
+      {shelfRows.slice(1).map((sh) => shelf(sh.key, <Bi en={sh.en} tr={loc(sh)} />, sh.items))}
 
       <section className="mt-7">
         <h2 className="flex items-center gap-2 px-4 font-display text-lg font-bold text-gold">
@@ -352,9 +318,21 @@ export function FeaturedCharacters({
               </div>
             </div>
             <p className="mt-4 text-xs font-bold uppercase tracking-widest text-muted-foreground">{s("Bölümler", "Episodes")}</p>
-            <div className="mt-2 grid grid-cols-5 gap-2">
+            <div className={`mt-2 grid gap-2 ${EP_POSTER_KEYS.has(open.key) ? "grid-cols-2" : "grid-cols-5"}`}>
               {Array.from({ length: open.episodes ?? 0 }, (_, i) => i + 1).map((n) => {
                 const free = allowed(open, n);
+                if (EP_POSTER_KEYS.has(open.key))
+                  return (
+                    <button
+                      key={n}
+                      onClick={() => { const ch = open; setOpen(null); play(ch, n); }}
+                      aria-label={s("{name} {n}. bölüm", "{name} episode {n}", { name: open.name, n }) + (free ? "" : s(" (kilitli)", " (locked)"))}
+                      className={`relative grid aspect-video place-items-center overflow-hidden rounded-xl border text-lg font-bold ${free ? "border-gold/60 text-gold" : "border-white/20 text-muted-foreground"}`}
+                    >
+                      <img src={`/trailers/${open.key}_ep${n}.jpg`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" onError={(ev) => { ev.currentTarget.style.display = "none"; }} />
+                      <span className="absolute left-1.5 top-1.5 grid h-6 min-w-6 place-items-center rounded-full bg-background/80 px-1.5 text-xs">{free ? n : <Lock className="h-3 w-3" />}</span>
+                    </button>
+                  );
                 return (
                   <button
                     key={n}

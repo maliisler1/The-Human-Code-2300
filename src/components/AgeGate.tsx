@@ -3,7 +3,7 @@ import { useState, useSyncExternalStore } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { ads } from "@/lib/ads";
 import { ageGroupFromYear, getAgeGroup, setAgeGroup, subscribeAgeGroup } from "@/lib/age";
-import { sEn as s } from "@/lib/phrases";
+import { s } from "@/lib/phrases";
 
 /**
  * Tarafsız yaş ekranı: ilk açılışta doğum yılını sorar. Hangi cevabın ne anlama

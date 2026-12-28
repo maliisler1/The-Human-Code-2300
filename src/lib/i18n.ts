@@ -314,7 +314,8 @@ export function translate(lang: Lang, key: string, vars?: Record<string, string 
 
 export function useT() {
   const { state } = useAppState();
-  const lang = state.uiLang;
+  // Evrensel dil İngilizce: kullanıcı bir dil seçene kadar uygulama İngilizce durur.
+  const lang: Lang = state.langChosen ? state.uiLang : "en";
   setPhraseLang(lang);
   return { lang, t: (key: string, vars?: Record<string, string | number>) => translate(lang, key, vars) };
 }

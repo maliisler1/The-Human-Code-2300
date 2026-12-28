@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { BrandLogo } from "@/components/BrandLogo";
 import { Bi } from "@/components/Bi";
-import { Clapperboard, Crown, Drama, Flame, Gamepad2, Laugh, Lock, Play, Rocket, Search, Sparkles, Star, ToyBrick, Tv, WandSparkles, X, Zap } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import { Clapperboard, Crown, Drama, Flame, Gamepad2, Globe, Laugh, Lock, Play, Rocket, Search, Sparkles, Star, ToyBrick, Tv, WandSparkles, X, Zap } from "lucide-react";
+import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { toast } from "sonner";
 import { AnimationSubscribeButton, useAnimationAccess, useSubscriptionOffer } from "@/components/AnimationSubscribe";
 import { useRewards } from "@/components/DailyReward";
@@ -14,7 +14,9 @@ import { countWatch } from "@/lib/watchCount";
 import type { SubTrack } from "@/lib/characters";
 import { markWatched, recentKeys, useProgress } from "@/lib/progress";
 import { useAppState } from "@/lib/store";
-import { locEn as loc, sEn as s } from "@/lib/phrases";
+import { loc, s } from "@/lib/phrases";
+import { useT } from "@/lib/i18n";
+import { LanguageSheet } from "@/components/LanguageSheet";
 
 /** Yatay bölüm afişi olan karakter dizileri: public/trailers/<key>_ep<N>.jpg */
 const EP_POSTER_KEYS = new Set(["leon"]);
@@ -27,6 +29,30 @@ type Playing = { src: string; title: string; poster?: string | undefined; subs?:
  * Bölüm bitince sıradaki bölüm otomatik açılır.
  * İlk 2 bölüm ücretsiz; sonrakiler reklam izleyerek ya da aylık abonelikle açılır.
  */
+/** Kutu yazısı hiçbir dilde kelime ortasından bölünmesin diye sığana kadar küçülür. */
+function FitLabel({ text }: { text: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const fit = () => {
+      let size = 11;
+      el.style.overflowWrap = "normal";
+      el.style.fontSize = `${size}px`;
+      while (el.scrollWidth > el.clientWidth && size > 8) {
+        size -= 0.5;
+        el.style.fontSize = `${size}px`;
+      }
+      if (el.scrollWidth > el.clientWidth) el.style.overflowWrap = "anywhere";
+    };
+    fit();
+    void document.fonts?.ready.then(fit);
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }, [text]);
+  return <span ref={ref} className="block w-full break-keep leading-[1.15]">{text}</span>;
+}
+
 export function FeaturedCharacters({
   tr,
   onPlay,
@@ -46,6 +72,8 @@ export function FeaturedCharacters({
   middle?: ReactNode;
 }) {
   const { state } = useAppState();
+  useT();
+  const [langOpen, setLangOpen] = useState(false);
   const { featured: FEATURED_CHARACTERS, soon: SOON_CHARACTERS } = useCharacters();
   const access = useAnimationAccess();
   const offer = useSubscriptionOffer();
@@ -212,29 +240,35 @@ export function FeaturedCharacters({
         >
           {searching ? <X className="h-5 w-5" /> : <Search className="h-5 w-5" />}
         </button>
+        {!searching && (
+          <button onClick={() => setLangOpen(true)} aria-label={s("Dil", "Language")} className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-gold/50 bg-card text-gold">
+            <Globe className="h-5 w-5" />
+          </button>
+        )}
       </div>
     </div>
       {!searching && (
         <div className="grid grid-cols-5 gap-1.5 px-4 pb-2 pt-1">
           {([
-            { key: "new", en: "New", icon: Sparkles },
-            { key: "popular", en: "Popular", icon: Flame },
-            { key: "drama", en: "Drama", icon: Drama },
-            { key: "fantasy", en: "Fantasy", icon: WandSparkles },
-            { key: "scifi", en: "Sci-Fi", icon: Rocket },
-            { key: "comedy", en: "Comedy", icon: Laugh },
-            { key: "kids", en: "Kids at Heart", icon: ToyBrick },
-            { key: "adults", en: "Grown-Ups", icon: Clapperboard },
+            { key: "new", label: s("Yeni", "New"), icon: Sparkles },
+            { key: "popular", label: s("Popüler", "Popular"), icon: Flame },
+            { key: "drama", label: s("Drama", "Drama"), icon: Drama },
+            { key: "fantasy", label: s("Fantastik", "Fantasy"), icon: WandSparkles },
+            { key: "scifi", label: s("Bilim Kurgu", "Sci-Fi"), icon: Rocket },
+            { key: "comedy", label: s("Komedi", "Comedy"), icon: Laugh },
+            { key: "kids", label: s("Büyümeyen Çocuklar", "Kids at Heart"), icon: ToyBrick },
+            { key: "adults", label: s("Yetişkinler", "Grown-Ups"), icon: Clapperboard },
           ] as const).map((m) => (
             <button key={m.key} onClick={() => setTab(m.key)} aria-pressed={tab === m.key} className={`${tile} ${tab === m.key ? "border-gold bg-gold text-black" : "border-gold/25 bg-card text-foreground"}`}>
               <m.icon className={`h-5 w-5 ${tab === m.key ? "text-black" : "text-gold"}`} />
-              {m.en}
+              <FitLabel text={m.label} />
             </button>
           ))}
-          <Link to="/oyun" className={`${tile} border-gold/25 bg-card text-foreground`}><Gamepad2 className="h-5 w-5 text-gold" />Games</Link>
+          <Link to="/oyun" className={`${tile} border-gold/25 bg-card text-foreground`}><Gamepad2 className="h-5 w-5 text-gold" /><FitLabel text={s("Oyunlar", "Games")} /></Link>
           <Link to="/jeton" className={`${tile} border-gold bg-card text-gold`}><Crown className="h-5 w-5 fill-gold text-gold" />VIP</Link>
         </div>
       )}
+      {langOpen && <LanguageSheet onClose={() => setLangOpen(false)} />}
   </>);
 
   return (

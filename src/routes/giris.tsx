@@ -1,11 +1,12 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Capacitor } from "@capacitor/core";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { Mail, Lock, User, Chromium as Chrome, ArrowLeft } from "lucide-react";
 import { toast } from "sonner";
 import { AppShell } from "@/components/AppShell";
 import { useAppState } from "@/lib/store";
 import { useT } from "@/lib/i18n";
+import { getAgeGroup, subscribeAgeGroup } from "@/lib/age";
 
 export const Route = createFileRoute("/giris")({
   head: () => ({
@@ -22,7 +23,8 @@ export const Route = createFileRoute("/giris")({
 });
 
 function Auth() {
-  const { t } = useT();
+  const { t, lang } = useT();
+  const child = useSyncExternalStore(subscribeAgeGroup, getAgeGroup, () => "adult" as const) === "child";
   const nav = useNavigate();
   const { signIn, signUp, signInGoogle, user } = useAppState();
   const [mode, setMode] = useState<"in" | "up">("in");
@@ -64,6 +66,23 @@ function Auth() {
     if (mode === "up") toast.info(t("email_sent"));
     nav({ to: "/" });
   };
+
+  // 13 yaş altından e-posta ya da ad toplanmaz (Google Play Aile politikası, COPPA).
+  if (child) {
+    return (
+      <AppShell>
+        <div className="px-5 pt-10 text-center">
+          <p className="text-sm font-bold">{lang === "tr" ? "Hesap gerekmez" : "No account needed"}</p>
+          <p className="mt-1 text-sm text-muted-foreground">
+            {lang === "tr" ? "Hesap açmadan izleyip oynayabilirsin." : "You can watch and play without an account."}
+          </p>
+          <Link to="/" className="mt-6 inline-block rounded-full bg-neon px-6 py-3 text-sm font-bold text-primary-foreground shadow-neon">
+            {t("nav_home")}
+          </Link>
+        </div>
+      </AppShell>
+    );
+  }
 
   return (
     <AppShell>

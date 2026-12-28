@@ -93,6 +93,8 @@
 
 /* Capacitor 8 system bar insets, including Android 16 edge-to-edge. */
 .app-safe-top { padding-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px)); }
+/* Logo satırı kaydırırken de üstte kalır; durum çubuğunun arkasını da kapatır. */
+.app-brand-bar { position: sticky; top: 0; z-index: 40; margin-top: calc(-1 * var(--safe-area-inset-top, env(safe-area-inset-top, 0px))); padding-top: calc(var(--safe-area-inset-top, env(safe-area-inset-top, 0px)) + 0.75rem); }
 .app-safe-bottom { padding-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)); }
 .app-ad-space { padding-bottom: calc(6rem + var(--ad-banner-height, 0px) + var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px))); }
 .app-ad-nav { bottom: var(--ad-banner-height, 0px); }

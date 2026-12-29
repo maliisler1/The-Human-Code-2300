@@ -257,7 +257,7 @@ export function FeaturedCharacters({
             { key: "scifi", label: s("Bilim Kurgu", "Sci-Fi"), icon: Rocket },
             { key: "comedy", label: s("Komedi", "Comedy"), icon: Laugh },
             { key: "kids", label: s("Büyümeyen Çocuklar", "Kids at Heart"), icon: ToyBrick },
-            { key: "adults", label: s("Yetişkinler", "Grown-Ups"), icon: Clapperboard },
+            { key: "adults", label: s("Sinema", "Cinema"), icon: Clapperboard },
           ] as const).map((m) => (
             <button key={m.key} onClick={() => setTab(m.key)} aria-pressed={tab === m.key} className={`${tile} ${tab === m.key ? "border-gold bg-gold text-black" : "border-gold/25 bg-card text-foreground"}`}>
               <m.icon className={`h-5 w-5 ${tab === m.key ? "text-black" : "text-gold"}`} />

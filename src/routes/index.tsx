@@ -141,7 +141,7 @@ function Index() {
   const newDramas = goingSorted.filter((g) => NEW_DRAMA_SLUGS.includes(g.slug));
   const grownUps = (<>
     <section className="mt-5 px-4">
-      <h2 className="text-xl text-epic-soft">{s("Yetişkinler", "Grown-Ups")}</h2>
+      <h2 className="text-xl text-epic-soft">{s("Sinema", "Cinema")}</h2>
       <p className="text-xs text-muted-foreground">{s("Yeni drama dizileri yolda.", "New drama series are on the way.")}</p>
     </section>
     {newDramas.length > 0 && <SeriesGrid series={newDramas} cols={2} badge={s("Yeni", "New")} />}

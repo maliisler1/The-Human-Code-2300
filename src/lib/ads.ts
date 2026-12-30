@@ -97,7 +97,8 @@ export function createAdsController(
     if (!sdkReady) {
       await sdk.initialize(child
         ? { tagForChildDirectedTreatment: true, tagForUnderAgeOfConsent: true, maxAdContentRating: MaxAdContentRating.General }
-        : {});
+        // Aile uygulaması: yetişkin seçilse de telefonu çocuk kullanabilir, reklamlar herkese uygun olsun.
+        : { maxAdContentRating: MaxAdContentRating.General });
       sdkReady = true;
     }
     await addListeners();

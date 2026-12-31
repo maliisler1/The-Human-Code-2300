@@ -4,8 +4,10 @@ import { RouterProvider } from '@tanstack/react-router';
 import { App } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
 import { getRouter } from './router';
+import { loadSeriesLists } from '@/lib/series-lists';
 import './styles.css';
 
+void loadSeriesLists();
 const router = getRouter();
 if (Capacitor.isNativePlatform()) {
   void App.addListener('backButton', ({ canGoBack }) => {

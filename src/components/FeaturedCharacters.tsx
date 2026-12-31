@@ -64,7 +64,7 @@ export function FeaturedCharacters({
   tr: boolean;
   onPlay: (p: Playing | null) => void;
   /** Ana sayfa ve tür sekmelerinin içeriği; "go" başka sekmeye geçirir. */
-  browse?: (tab: string, go: (tab: string) => void) => ReactNode;
+  browse?: (tab: string, go: (tab: string) => void, minis?: ReactNode) => ReactNode;
   /** En üstte: kayan dizi şeridi. */
   beforeHero?: ReactNode;
   afterHero?: ReactNode;
@@ -206,7 +206,7 @@ export function FeaturedCharacters({
   const shelf = (key: string, title: ReactNode, items: UpcomingCharacter[], note?: (ch: UpcomingCharacter) => string) => (
     <section key={key} className="mt-6">
       <h2 className="px-4 font-display text-lg font-bold text-gold">{title}</h2>
-      <div className="mt-2.5 flex snap-x gap-2.5 overflow-x-auto px-4 pb-1">{items.map((ch) => card(ch, true, note?.(ch)))}</div>
+      <div className="mt-2.5 flex snap-x scroll-px-4 gap-2.5 overflow-x-auto px-4 pb-1">{items.map((ch) => card(ch, true, note?.(ch)))}</div>
     </section>
   );
 
@@ -284,7 +284,7 @@ export function FeaturedCharacters({
           <div className="mt-3 grid grid-cols-3 gap-x-2.5 gap-y-4">{found.map((ch) => card(ch))}</div>
         </section>
       )}
-      {!searching && tab !== "kids" && <div className="pb-2">{browse?.(tab, goTab)}</div>}
+      {!searching && tab !== "kids" && <div className="pb-2">{browse?.(tab, goTab, all.length > 0 ? shelf("minis", <span className="flex items-end justify-between gap-2">{s("15 Saniyelik Minikler", "15-Second Minis")}<button onClick={() => goTab("kids")} className="shrink-0 py-1 font-sans text-xs font-bold text-gold">{s("Tümü", "See all")} ›</button></span>, all.slice(0, 15)) : null)}</div>}
       {!searching && tab === "kids" && (<>
       {beforeHero}
       {recent.length > 0 &&
@@ -293,13 +293,12 @@ export function FeaturedCharacters({
           return s("{n}. bölüm", "Episode {n}", { n: n });
         })}
 
+      {/* Minik karakterler (15 saniyelik) dizilerden önce gelir. */}
+      {shelfRows.map((sh) => shelf(sh.key, <Bi en={sh.en} tr={loc(sh)} />, sh.items))}
+
       {afterHero}
 
-      {shelfRows.slice(0, 1).map((sh) => shelf(sh.key, <Bi en={sh.en} tr={loc(sh)} />, sh.items))}
-
       {middle}
-
-      {shelfRows.slice(1).map((sh) => shelf(sh.key, <Bi en={sh.en} tr={loc(sh)} />, sh.items))}
 
       <section className="mt-7">
         <h2 className="flex items-center gap-2 px-4 font-display text-lg font-bold text-gold">

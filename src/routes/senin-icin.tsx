@@ -4,6 +4,7 @@ import { AppShell } from "@/components/AppShell";
 import { SeriesGrid } from "@/components/SeriesGrid";
 import { SOLO_SLUG } from "@/lib/data";
 import { seriesListQuery } from "@/lib/catalog";
+import { useSeriesLists } from "@/lib/series-lists";
 import { GENRES } from "@/lib/genres";
 import { useT } from "@/lib/i18n";
 import { useMyList } from "@/lib/mylist";
@@ -16,6 +17,7 @@ export const Route = createFileRoute("/senin-icin")({
 
 function ForYou() {
   useT();
+  useSeriesLists();
   const all = useQuery(seriesListQuery).data ?? [];
   const { list } = useMyList();
   // Listedeki dizilerle aynı türde olanlar öne gelir; liste boşsa en yeniler.

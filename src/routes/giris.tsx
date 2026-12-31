@@ -14,7 +14,7 @@ export const Route = createFileRoute("/giris")({
       { title: "Giriş / Kayıt — AI Multiverse Cinema" },
       { name: "description", content: "Hesabını aç; jetonların, fotoğrafın ve ilerlemen her cihazda seninle gelsin." },
       { property: "og:title", content: "Hesabını aç — AI Multiverse Cinema" },
-      { property: "og:description", content: "Jetonların, yüz fotoğrafın ve izleme ilerlemen her cihazda seninle gelir." },
+      { property: "og:description", content: "Listen ve izleme ilerlemen her cihazda seninle gelir." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -60,7 +60,8 @@ function Auth() {
     const err = mode === "in" ? await signIn(email.trim(), password) : await signUp(email.trim(), password, name.trim());
     setBusy(false);
     if (err) {
-      toast.error(err);
+      if (err === "confirm_mail") toast.success(t("email_sent"));
+      else toast.error(err);
       return;
     }
     if (mode === "up") toast.info(t("email_sent"));
@@ -72,7 +73,7 @@ function Auth() {
     return (
       <AppShell>
         <div className="px-5 pt-10 text-center">
-          <p className="text-sm font-bold">{lang === "tr" ? "Hesap gerekmez" : "No account needed"}</p>
+          <p className="text-sm font-bold">{t("no_need")}</p>
           <p className="mt-1 text-sm text-muted-foreground">
             {lang === "tr" ? "Hesap açmadan izleyip oynayabilirsin." : "You can watch and play without an account."}
           </p>
@@ -102,7 +103,7 @@ function Auth() {
             <span className="text-xs font-semibold text-muted-foreground">{t("your_name")}</span>
             <div className="mt-1 flex items-center gap-2 rounded-2xl border bg-background px-3">
               <User className="h-4 w-4 text-muted-foreground" />
-              <input value={name} onChange={(e) => setName(e.target.value)} className="w-full bg-transparent py-3 text-sm outline-none" placeholder="Örn: Kaptan Nova" />
+              <input value={name} onChange={(e) => setName(e.target.value)} className="w-full bg-transparent py-3 text-sm outline-none" placeholder={t("your_name")} />
             </div>
           </label>
         )}
@@ -110,7 +111,7 @@ function Auth() {
           <span className="text-xs font-semibold text-muted-foreground">{t("email")}</span>
           <div className="mt-1 flex items-center gap-2 rounded-2xl border bg-background px-3">
             <Mail className="h-4 w-4 text-muted-foreground" />
-            <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" autoComplete="email" className="w-full bg-transparent py-3 text-sm outline-none" placeholder="ornek@eposta.com" />
+            <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" autoComplete="email" className="w-full bg-transparent py-3 text-sm outline-none" placeholder="name@example.com" />
           </div>
         </label>
         <label className="block">

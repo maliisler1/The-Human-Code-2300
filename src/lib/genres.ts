@@ -23,3 +23,26 @@ export function speechOf(slug: string): "en" | "tr" | null {
   if (slug === "kucuk-robot") return null;
   return slug === "the-human-code-2300" ? "tr" : "en";
 }
+
+/**
+ * Ana sayfa sıralarını karıştırır: her sıra, üstteki sıraların başında görünmeyen dizilerle başlar.
+ * Eşitlikte sıra her gün değişir (gün + sıra + dizi adından üretilen sabit sayı); aynı gün içinde yerinden oynamaz.
+ */
+export function mixRows<T extends { slug: string }>(first: readonly T[], rows: { key: string; list: readonly T[] }[], day: number, visible = 3): Record<string, T[]> {
+  const seen = new Map<string, number>();
+  const mark = (list: readonly T[]) => list.slice(0, visible).forEach((g) => seen.set(g.slug, (seen.get(g.slug) ?? 0) + 1));
+  const hash = (text: string) => {
+    let h = 2166136261;
+    for (const c of text) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+    h = Math.imul(h ^ (h >>> 15), 2246822507);
+    return (h ^ (h >>> 13)) >>> 0;
+  };
+  mark(first);
+  const out: Record<string, T[]> = {};
+  for (const { key, list } of rows) {
+    const mixed = [...list].sort((a, b) => (seen.get(a.slug) ?? 0) - (seen.get(b.slug) ?? 0) || hash(`${day}|${key}|${a.slug}`) - hash(`${day}|${key}|${b.slug}`));
+    mark(mixed);
+    out[key] = mixed;
+  }
+  return out;
+}

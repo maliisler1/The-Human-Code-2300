@@ -118,3 +118,6 @@
 /* Afiş önizlemesi: küçükten büyüyerek öne çıkar. */
 @keyframes preview-pop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 .preview-pop { animation: preview-pop 0.25s ease-out; }
+
+/* Bilgisayarda yatay şeritlerin altındaki gri çubuk yerine ince, altın renkli çubuk. */
+.overflow-x-auto { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, #f5b841 45%, transparent) transparent; }

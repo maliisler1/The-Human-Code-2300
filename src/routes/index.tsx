@@ -15,7 +15,7 @@ import { FeaturedCharacters } from "@/components/FeaturedCharacters";
 import { FEATURED_SLUG, SOLO_SLUG } from "@/lib/data";
 import { BUNDLED_POSTERS } from "@/lib/posters";
 import { useT } from "@/lib/i18n";
-import { GENRES, NEW_DRAMA_SLUGS, CINEMA_SLUGS } from "@/lib/genres";
+import { GENRES, NEW_DRAMA_SLUGS, CINEMA_SLUGS, mixRows } from "@/lib/genres";
 import { SERIES_TRAILERS, UPCOMING, trailerUrl } from "@/lib/trailers";
 import { TrailerModal } from "@/components/TrailerModal";
 import { useState } from "react";
@@ -170,6 +170,11 @@ function Index() {
     );
   };
   const titles: Record<string, string> = { new: s("Yeni", "New"), fantasy: s("Fantastik", "Fantasy"), drama: s("Drama", "Drama"), comedy: s("Komedi", "Comedy"), scifi: s("Bilim Kurgu", "Sci-Fi") };
+  // Ana sayfada alt alta aynı afişler dizilmesin: her sıra farklı dizilerle başlar, sıralama her gün değişir.
+  const mixed = mixRows(cinema, [
+    ...Object.keys(titles).map((key) => ({ key, list: inCategory(key) })),
+    { key: "kids", list: older.filter((g) => !CINEMA_SLUGS.includes(g.slug)) },
+  ], Math.floor(Date.now() / 86_400_000));
   const browse = (tab: string, go: (tab: string) => void) => {
     if (tab === "adults") return grownUps;
     if (tab === "popular")
@@ -193,8 +198,8 @@ function Index() {
             <AutoStrip className="mt-2 gap-2 pb-1">{cinema.map((g) => stripCard(g, "w-[31%]"))}</AutoStrip>
           </section>
         )}
-        {Object.keys(titles).map((key) => row(key, titles[key]!, inCategory(key), go))}
-        {row("kids", s("Büyümeyen Çocuklar", "Kids at Heart"), older.slice(12), go)}
+        {Object.keys(titles).map((key) => row(key, titles[key]!, mixed[key] ?? [], go))}
+        {row("kids", s("Büyümeyen Çocuklar", "Kids at Heart"), mixed["kids"] ?? [], go)}
         <button onClick={() => go("kids")} className="mx-auto mt-5 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">
           {s("Tüm diziler ve oyunlar", "All series & games")}
         </button>

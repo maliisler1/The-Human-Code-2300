@@ -216,7 +216,7 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
         await loadProfile(data.session.user.id);
         return null;
       }
-      return "E-posta onayı gerekiyor: gelen kutunuzu kontrol edin.";
+      return "confirm_mail";
     },
     [loadProfile],
   );

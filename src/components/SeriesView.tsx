@@ -222,7 +222,7 @@ export function SeriesView({
               <button onClick={() => setMenu((m) => !m)} className="rounded-full glass p-2" aria-label="menu"><MoreVertical className="h-5 w-5" /></button>
               {menu && <div className="absolute right-0 top-11 z-30 min-w-40 overflow-hidden rounded-2xl border bg-card shadow-xl">
                 <button className="flex w-full items-center gap-2 px-4 py-3 text-sm hover:bg-secondary" onClick={() => { setMenu(false); void shareSeries(s.slug, seriesNames(s.slug, s.title).en); }}>
-                  <Share2 className="h-4 w-4" /> {(typeof navigator !== "undefined" && navigator.language?.startsWith("tr")) ? "Paylaş" : "Share"}
+                  <Share2 className="h-4 w-4" /> {t("share")}
                 </button>
               </div>}
             </div>

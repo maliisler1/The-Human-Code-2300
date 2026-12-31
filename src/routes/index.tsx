@@ -15,7 +15,7 @@ import { FeaturedCharacters } from "@/components/FeaturedCharacters";
 import { FEATURED_SLUG, SOLO_SLUG } from "@/lib/data";
 import { BUNDLED_POSTERS } from "@/lib/posters";
 import { useT } from "@/lib/i18n";
-import { GENRES, NEW_DRAMA_SLUGS } from "@/lib/genres";
+import { GENRES, NEW_DRAMA_SLUGS, CINEMA_SLUGS } from "@/lib/genres";
 import { SERIES_TRAILERS, UPCOMING, trailerUrl } from "@/lib/trailers";
 import { TrailerModal } from "@/components/TrailerModal";
 import { useState } from "react";
@@ -137,14 +137,16 @@ function Index() {
           </AutoStrip>
         </section>
   );
-  // Yetişkin dramaları: listede olmayan her dizi Kids at Heart'ta.
-  const newDramas = goingSorted.filter((g) => NEW_DRAMA_SLUGS.includes(g.slug));
+  // Sinema Dizileri: gerçek film görünümlü diziler, en yenisi başta.
+  const cinema = goingSorted.filter((g) => CINEMA_SLUGS.includes(g.slug));
+  const cinemaTitle = s("Sinema Dizileri", "Cinema Series");
+  const cinemaNote = <p className="text-xs text-muted-foreground">{s("Film tadında, duygu dolu diziler.", "Heartfelt series that feel like films.")}</p>;
   const grownUps = (<>
-    <section className="mt-5 px-4">
-      <h2 className="text-xl text-epic-soft">{s("Sinema Dizileri", "Cinema Series")}</h2>
-      <p className="text-xs text-muted-foreground">{s("Film tadında, duygu dolu diziler.", "Heartfelt series that feel like films.")}</p>
+    <section className="mt-1 px-4">
+      <h2 className="text-xl text-epic-soft">{cinemaTitle}</h2>
+      {cinemaNote}
     </section>
-    {newDramas.length > 0 && <SeriesGrid series={newDramas} cols={2} badge={s("Yeni", "New")} />}
+    {cinema.length > 0 && <SeriesGrid series={cinema} cols={2} />}
   </>);
   // Kategoriler: en yeni dizi her zaman başta.
   const inCategory = (key: string) => {
@@ -181,7 +183,16 @@ function Index() {
             <span className="mt-0.5 block text-xs font-bold text-white/90">{s("Film gibi kısa diziler", "Cinematic short series")}</span>
           </span>
         </button>
-        {grownUps}
+        {cinema.length > 0 && (
+          <section className="mt-5 px-4">
+            <div className="flex items-end justify-between gap-2">
+              <h2 className="text-xl text-epic-soft">{cinemaTitle}</h2>
+              <button onClick={() => go("adults")} className="shrink-0 py-1 text-xs font-bold text-gold">{s("Tümü", "See all")} ›</button>
+            </div>
+            {cinemaNote}
+            <AutoStrip className="mt-2 gap-2 pb-1">{cinema.map((g) => stripCard(g, "w-[31%]"))}</AutoStrip>
+          </section>
+        )}
         {Object.keys(titles).map((key) => row(key, titles[key]!, inCategory(key), go))}
         {row("kids", s("Büyümeyen Çocuklar", "Kids at Heart"), older.slice(12), go)}
         <button onClick={() => go("kids")} className="mx-auto mt-5 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">

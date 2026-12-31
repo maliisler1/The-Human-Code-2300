@@ -84,7 +84,7 @@ jobs:
 
   altyazi:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Altyazıları yükle
@@ -116,7 +116,7 @@ jobs:
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0
           vtts = []
-          for slug in ['kagittan-turna','fener-yolu','sky-under-ice','cat-who-knocks','letter-door-7','the-girl-nobody-wanted']:
+          for slug in ['the-girl-nobody-wanted','letter-door-7','cat-who-knocks','sky-under-ice','fener-yolu','kagittan-turna']:
               vtts += sorted(glob.glob('diziler/' + slug + '/assets/altyazi/bolum-*/*.vtt'))
           for f in vtts:
               if os.path.basename(f)[:-4] not in LANGS: continue
@@ -128,7 +128,7 @@ jobs:
                   if p.get('skipped'): continue
                   up = urllib.request.Request(p['signedUrl'], data=content, headers={'Content-Type': 'text/vtt', 'x-upsert': 'true', 'User-Agent': 'Mozilla/5.0 (compatible; episode-import)'}, method='PUT')
                   with urllib.request.urlopen(up, timeout=60) as resp: resp.read()
-                  res = call({**body, 'action': 'complete'}); ok += 1
+                  res = call({**body, 'action': 'complete'}); ok += 1; print(f, 'yüklendi', flush=True)
               except urllib.error.HTTPError as e:
                   print('HATA', f, e.code, e.read()[:200])
           print('yüklenen altyazı:', ok)

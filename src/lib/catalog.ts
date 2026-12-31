@@ -104,17 +104,30 @@ export const episodeListQuery = (seriesId: string, slug: string) =>
       const remote: Record<string, string> =
         slug === SNOOZE_SLUG ? await signMedia(rows.map((e) => snoozeEpisodePath(e.n))).catch(() => ({})) : {};
       const list = rows.map((e) => {
-        const { episode_titles: titles, ...rest } = e;
+        const { episode_titles, ...rest } = e;
+        const titles = realTitles(slug, e.n, episode_titles ?? []);
         // Depodaki ya da örnek videolar yalnızca bölümün kendi videosu yokken kullanılır.
         const bundled = e.video_url ? null : (remote[snoozeEpisodePath(e.n)] ?? getBundledVideo(slug, e.n));
         if (bundled) {
-          return { ...rest, titles: titles ?? [], video_url: bundled, status: "ready" as const };
+          return { ...rest, titles, video_url: bundled, status: "ready" as const };
         }
-        return { ...rest, titles: titles ?? [] };
+        return { ...rest, titles };
       });
       return applySeason(slug, list);
     },
   });
+
+/** Veritabanında "2. Bölüm" gibi duran Kayıp Tren bölümlerinin gerçek adları. */
+const LOST_TRAIN: Record<number, [string, string]> = {
+  2: ["Saat Vagonu", "The Clock Carriage"], 3: ["Kırmızı Kapı", "The Red Door"], 4: ["Ağaçtaki Salıncak", "The Swing on the Tree"],
+  5: ["Son İstasyon", "The Last Station"], 6: ["Kırık Ray", "The Broken Rail"], 7: ["İsimler İstasyonu", "The Station of Names"],
+  8: ["Son Bilet", "The Last Ticket"], 9: ["Dedenin Sözü", "Grandfather's Promise"], 10: ["Eve Dönüş", "The Way Home"],
+};
+
+export function realTitles(slug: string, n: number, titles: EpisodeRow["titles"]): EpisodeRow["titles"] {
+  const own = slug === "kayip-tren" ? LOST_TRAIN[n] : undefined;
+  return own ? [{ lang: "tr", title: own[0] }, { lang: "en", title: own[1] }] : titles;
+}
 
 /** Bölümde istenen dilde ses/altyazı durumu. Kayıt yoksa "none". */
 export function trackStatus(ep: EpisodeRow, kind: "audio" | "subs", lang: string): TrackStatus {

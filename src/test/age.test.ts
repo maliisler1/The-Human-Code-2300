@@ -46,7 +46,7 @@ describe("yaşa göre reklam", () => {
   it("yetişkinde çocuk etiketi gönderilmez", async () => {
     const m = sdk();
     await createAdsController(m as unknown as typeof AdMob, () => true, () => 0, false, () => "adult").start();
-    expect(m.initialize).toHaveBeenCalledWith({});
+    expect(m.initialize).toHaveBeenCalledWith({ maxAdContentRating: "General" });
     expect(m.showBanner).toHaveBeenCalledWith(expect.objectContaining({ npa: false }));
   });
 });

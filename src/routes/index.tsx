@@ -15,7 +15,7 @@ import { FeaturedCharacters } from "@/components/FeaturedCharacters";
 import { FEATURED_SLUG, SOLO_SLUG } from "@/lib/data";
 import { BUNDLED_POSTERS } from "@/lib/posters";
 import { useT } from "@/lib/i18n";
-import { GENRES, NEW_DRAMA_SLUGS } from "@/lib/genres";
+import { GENRES, NEW_DRAMA_SLUGS, CINEMA_SLUGS, mixRows } from "@/lib/genres";
 import { SERIES_TRAILERS, UPCOMING, trailerUrl } from "@/lib/trailers";
 import { TrailerModal } from "@/components/TrailerModal";
 import { useState } from "react";
@@ -137,21 +137,16 @@ function Index() {
           </AutoStrip>
         </section>
   );
-  // Yetişkin dramaları: listede olmayan her dizi Kids at Heart'ta.
-  const newDramas = goingSorted.filter((g) => NEW_DRAMA_SLUGS.includes(g.slug));
+  // Sinema Dizileri: gerçek film görünümlü diziler, en yenisi başta.
+  const cinema = goingSorted.filter((g) => CINEMA_SLUGS.includes(g.slug));
+  const cinemaTitle = s("Sinema Dizileri", "Cinema Series");
+  const cinemaNote = <p className="text-xs text-muted-foreground">{s("Film tadında, duygu dolu diziler.", "Heartfelt series that feel like films.")}</p>;
   const grownUps = (<>
-    <section className="mt-5 px-4">
-      <h2 className="text-xl text-epic-soft">{s("Yetişkinler", "Grown-Ups")}</h2>
-      <p className="text-xs text-muted-foreground">{s("Yeni drama dizileri yolda.", "New drama series are on the way.")}</p>
+    <section className="mt-1 px-4">
+      <h2 className="text-xl text-epic-soft">{cinemaTitle}</h2>
+      {cinemaNote}
     </section>
-    {newDramas.length > 0 && <SeriesGrid series={newDramas} cols={2} badge={s("Yeni", "New")} />}
-    {/* Yakında: henüz bölümü yayında olmayan yeni dizi, yalnızca afişiyle. */}
-    <section className="mt-3 px-4">
-      <button onClick={() => toast.info(s("{name} yakında geliyor. Erken izleme açıldığında burada görünecek.", "{name} is coming soon. Early access will appear here when it opens.", { name: "The Letter at Door 7" }))} className="relative block w-32 text-start">
-        <img src="/trailers/letter-door-7_poster.jpg" alt="The Letter at Door 7 · 7 Numaradaki Mektup" loading="lazy" className="aspect-[2/3] w-full rounded-2xl object-cover" />
-        <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Yakında", "Coming soon")}</span>
-      </button>
-    </section>
+    {cinema.length > 0 && <SeriesGrid series={cinema} cols={2} />}
   </>);
   // Kategoriler: en yeni dizi her zaman başta.
   const inCategory = (key: string) => {
@@ -175,6 +170,11 @@ function Index() {
     );
   };
   const titles: Record<string, string> = { new: s("Yeni", "New"), fantasy: s("Fantastik", "Fantasy"), drama: s("Drama", "Drama"), comedy: s("Komedi", "Comedy"), scifi: s("Bilim Kurgu", "Sci-Fi") };
+  // Ana sayfada alt alta aynı afişler dizilmesin: her sıra farklı dizilerle başlar, sıralama her gün değişir.
+  const mixed = mixRows(cinema, [
+    ...Object.keys(titles).map((key) => ({ key, list: inCategory(key) })),
+    { key: "kids", list: older.filter((g) => !CINEMA_SLUGS.includes(g.slug)) },
+  ], Math.floor(Date.now() / 86_400_000));
   const browse = (tab: string, go: (tab: string) => void) => {
     if (tab === "adults") return grownUps;
     if (tab === "popular")
@@ -188,9 +188,18 @@ function Index() {
             <span className="mt-0.5 block text-xs font-bold text-white/90">{s("Film gibi kısa diziler", "Cinematic short series")}</span>
           </span>
         </button>
-        {Object.keys(titles).map((key) => row(key, titles[key]!, inCategory(key), go))}
-        {row("kids", s("Büyümeyen Çocuklar", "Kids at Heart"), older.slice(12), go)}
-        {grownUps}
+        {cinema.length > 0 && (
+          <section className="mt-5 px-4">
+            <div className="flex items-end justify-between gap-2">
+              <h2 className="text-xl text-epic-soft">{cinemaTitle}</h2>
+              <button onClick={() => go("adults")} className="shrink-0 py-1 text-xs font-bold text-gold">{s("Tümü", "See all")} ›</button>
+            </div>
+            {cinemaNote}
+            <AutoStrip className="mt-2 gap-2 pb-1">{cinema.map((g) => stripCard(g, "w-[31%]"))}</AutoStrip>
+          </section>
+        )}
+        {Object.keys(titles).map((key) => row(key, titles[key]!, mixed[key] ?? [], go))}
+        {row("kids", s("Büyümeyen Çocuklar", "Kids at Heart"), mixed["kids"] ?? [], go)}
         <button onClick={() => go("kids")} className="mx-auto mt-5 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">
           {s("Tüm diziler ve oyunlar", "All series & games")}
         </button>
@@ -201,8 +210,7 @@ function Index() {
         <h2 className="text-xl text-epic-soft">{titles[tab]}</h2>
         {list.length === 0 && <p className="py-8 text-center text-sm text-muted-foreground">{s("Yeni diziler yolda.", "New series are on the way.")}</p>}
       </section>
-      {list.length > 0 && <SeriesGrid series={list} badge={tab === "new" ? s("Yeni", "New") : undefined} />}
-      {tab === "drama" && grownUps}
+      {list.length > 0 && <SeriesGrid series={list} />}
     </>);
   };
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());

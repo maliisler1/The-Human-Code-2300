@@ -72,7 +72,7 @@ export function FeaturedCharacters({
   middle?: ReactNode;
 }) {
   const { state } = useAppState();
-  useT();
+  const { t } = useT();
   const [langOpen, setLangOpen] = useState(false);
   const { featured: FEATURED_CHARACTERS, soon: SOON_CHARACTERS } = useCharacters();
   const access = useAnimationAccess();
@@ -284,7 +284,7 @@ export function FeaturedCharacters({
           <div className="mt-3 grid grid-cols-3 gap-x-2.5 gap-y-4">{found.map((ch) => card(ch))}</div>
         </section>
       )}
-      {!searching && tab !== "kids" && <div className="pb-2">{browse?.(tab, goTab, all.length > 0 ? shelf("minis", <span className="flex items-end justify-between gap-2">{s("15 Saniyelik Minikler", "15-Second Minis")}<button onClick={() => goTab("kids")} className="shrink-0 py-1 font-sans text-xs font-bold text-gold">{s("Tümü", "See all")} ›</button></span>, all.slice(0, 15)) : null)}</div>}
+      {!searching && tab !== "kids" && <div className="pb-2">{browse?.(tab, goTab, all.length > 0 ? shelf("minis", <span className="flex items-end justify-between gap-2">{s("Mini Minikler", "Tiny Friends")}<button onClick={() => goTab("kids")} className="shrink-0 py-1 font-sans text-xs font-bold text-gold">{s("Tümü", "See all")} ›</button></span>, all.slice(0, 15)) : null)}</div>}
       {!searching && tab === "kids" && (<>
       {beforeHero}
       {recent.length > 0 &&
@@ -293,7 +293,7 @@ export function FeaturedCharacters({
           return s("{n}. bölüm", "Episode {n}", { n: n });
         })}
 
-      {/* Minik karakterler (15 saniyelik) dizilerden önce gelir. */}
+      {/* Mini Minikler dizilerden önce gelir. */}
       {shelfRows.map((sh) => shelf(sh.key, <Bi en={sh.en} tr={loc(sh)} />, sh.items))}
 
       {afterHero}
@@ -305,7 +305,7 @@ export function FeaturedCharacters({
           <Zap className="h-4 w-4 fill-gold" /> {s("Tüm animasyonlar · {n}", "All animations · {n}", { n: all.length })}
         </h2>
         <p className="mt-0.5 px-4 text-[11px] text-muted-foreground">
-          {s("15 saniyelik dizilerin ilk {n} bölümü ücretsiz.", "The first {n} episodes of the 15-second series are free.", { n: FREE_CHARACTER_EPISODES })}
+          {t("free_ep", { n: FREE_CHARACTER_EPISODES })}
         </p>
         <div className="mt-2.5 flex gap-2 overflow-x-auto px-4 pb-1">
           {[{ key: "all", tr: "Tümü", en: "All" }, ...shelfRows].map((c) => (

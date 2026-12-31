@@ -87,6 +87,12 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /diziler/*/assets/altyazi/
+            /diziler/*/dizi-metni.json
       - name: Altyazıları yükle
         env:
           APP_ENDPOINT: https://aimultiversecinema.com/api/public/github-subtitles

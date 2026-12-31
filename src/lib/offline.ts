@@ -3,7 +3,7 @@ import { Directory, Filesystem } from "@capacitor/filesystem";
 import { useSyncExternalStore } from "react";
 
 /** İnternetsiz izleme için cihaza indirilmiş bölüm dosyaları. */
-export type OfflineEntry = { video: string; audio?: string; audioLang?: string };
+export type OfflineEntry = { video: string; audio?: string; audioLang?: string; subs?: Record<string, string> };
 type Map = Record<string, OfflineEntry>;
 
 const KEY = "amc-offline-v1";
@@ -41,12 +41,16 @@ export const offline = {
   /** Cihazdaki dosyayı oynatıcının açabileceği adrese çevirir. */
   src: (fileUri: string) => Capacitor.convertFileSrc(fileUri),
 
-  async download(episodeId: string, videoUrl: string, audio?: { url: string; lang: string }) {
+  async download(episodeId: string, videoUrl: string, audio?: { url: string; lang: string }, subtitles: { url: string; lang: string }[] = []) {
     const video = await fetchTo(videoUrl, `episodes/${episodeId}.mp4`);
     const entry: OfflineEntry = { video };
     if (audio) {
       entry.audio = await fetchTo(audio.url, `episodes/${episodeId}.${audio.lang}.audio`);
       entry.audioLang = audio.lang;
+    }
+    for (const sub of subtitles) {
+      const uri = await fetchTo(sub.url, `episodes/${episodeId}.${sub.lang}.vtt`).catch(() => null);
+      if (uri) entry.subs = { ...entry.subs, [sub.lang]: uri };
     }
     write({ ...read(), [episodeId]: entry });
   },
@@ -54,7 +58,7 @@ export const offline = {
   async remove(episodeId: string) {
     const entry = read()[episodeId];
     if (!entry) return;
-    for (const uri of [entry.video, entry.audio]) {
+    for (const uri of [entry.video, entry.audio, ...Object.values(entry.subs ?? {})]) {
       if (uri) await Filesystem.deleteFile({ path: uri }).catch(() => {});
     }
     const { [episodeId]: _drop, ...rest } = read();

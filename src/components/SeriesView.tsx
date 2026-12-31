@@ -23,6 +23,7 @@ import {
   Heart,
 } from "lucide-react";
 import { seriesNames } from "@/lib/names";
+import { speechOf } from "@/lib/genres";
 import { useMyList } from "@/lib/mylist";
 import { s as phrase } from "@/lib/phrases";
 import { Capacitor } from "@capacitor/core";
@@ -100,6 +101,8 @@ export function SeriesView({
   const anyReady = eps.some((e) => e.status === "ready" && e.video_url);
 
   // Animasyon dizilerinde aylık abonelik de bütün bölümleri açar.
+  const speech = speechOf(s.slug);
+  const dubbed = audioSt === "ready" && state.audioLang !== "tr";
   const animated = s.slug === SNOOZE_SLUG;
   const subOffer = useSubscriptionOffer();
   const owned = ownsSeries(s.slug, state.seasonOwned, useAnimationAccess());
@@ -153,10 +156,18 @@ export function SeriesView({
         e.tracks.find((x) => x.kind === "audio" && x.lang === l && x.status === "ready" && x.url);
       const dub = pick(state.audioLang) ?? pick("tr");
       const audioUrl = dub ? await signedUrl("videos", dub.url) : null;
+      // Altyazılar da iner: seçili dil, arayüz dili ve İngilizce.
+      const subs: { url: string; lang: string }[] = [];
+      for (const l of new Set([state.subLang, lang, "en"])) {
+        const row = e.tracks.find((x) => x.kind === "subs" && x.lang === l && x.status === "ready" && x.url);
+        const su = row ? await signedUrl("videos", row.url) : null;
+        if (su) subs.push({ url: su, lang: l });
+      }
       await offline.download(
         e.id,
         url,
         audioUrl && dub ? { url: audioUrl, lang: dub.lang } : undefined,
+        subs,
       );
       toast.success(t("download_done", { n: e.n }));
     } catch {
@@ -270,13 +281,13 @@ export function SeriesView({
           </button>
         )}
 
-        <section className="mt-6 rounded-2xl bg-card p-4 text-sm">
+        {speech && <section className="mt-6 rounded-2xl bg-card p-4 text-sm">
           <h2 className="font-bold">{t("lang_box")}</h2>
           <p className="mt-2 flex justify-between">
             <span>
-              {t("audio")}: {LANG_NAMES[state.audioLang]}
+              {t("audio")}: {LANG_NAMES[dubbed ? state.audioLang : speech]}
             </span>
-            <span className="text-muted-foreground">{st(audioSt)}</span>
+            <span className="text-muted-foreground">{st(anyReady ? "ready" : audioSt)}</span>
           </p>
           {state.subLang !== "off" && (
             <p className="mt-1 flex justify-between">
@@ -292,17 +303,12 @@ export function SeriesView({
               {t("no_video")}
             </p>
           )}
-          {anyReady && audioSt !== "ready" && (
-            <p className="mt-3 text-xs text-muted-foreground">
-              {t("dub_missing", { lang: LANG_NAMES[state.audioLang] })}
-            </p>
-          )}
           {anyReady && subSt !== "ready" && state.subLang !== "off" && (
             <p className="mt-1 text-xs text-muted-foreground">
               {t("sub_missing", { lang: SUB_NAMES[state.subLang] })}
             </p>
           )}
-        </section>
+        </section>}
 
         <h2 className="mt-7 text-sm font-bold">{t("episodes")}</h2>
         <p className="mt-1 text-xs text-muted-foreground">{t("free_ep", { n: FREE_EPISODES })}</p>

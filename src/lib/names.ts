@@ -8,6 +8,8 @@ export const SERIES_NAMES: Record<string, { en: string; tr: string }> = {
   "son-kutuphaneci": { en: "The Last Librarian", tr: "Son Kütüphaneci" },
   "sessiz-sehir": { en: "Silent City", tr: "Sessiz Şehir" },
   "juno": { en: "Juno", tr: "Juno" },
+  "the-girl-nobody-wanted": { en: "The Girl Nobody Wanted", tr: "Kimsenin İstemediği Kız" },
+  "letter-door-7": { en: "The Letter at Door 7", tr: "7 Numaradaki Mektup" },
   "cat-who-knocks": { en: "The Cat Who Knocks", tr: "Kapıyı Çalan Kedi" },
   "sky-under-ice": { en: "The Sky Under the Ice", tr: "Buzun Altındaki Gökyüzü" },
   "fener-yolu": { en: "The Lantern Road", tr: "Fener Yolu" },

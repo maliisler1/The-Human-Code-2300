@@ -1,3 +1,4 @@
+import { speechOf } from "@/lib/genres";
 import { useAnimationAccess } from "@/components/AnimationSubscribe";
 import { ownsSeries, SNOOZE_SLUG } from "@/lib/animations";
 import { createFileRoute, Link, notFound, useNavigate } from "@tanstack/react-router";
@@ -57,6 +58,8 @@ export function Player() {
   const [tall, setTall] = useState(slug === SNOOZE_SLUG);
   const owned = ownsSeries(slug, state.seasonOwned, useAnimationAccess());
   const ep = eps.find((e) => e.n === n);
+  const speech = speechOf(slug);
+  const audioLangs = LANGS.filter((l) => ep?.tracks.some((x) => x.kind === "audio" && x.lang === l && x.status === "ready" && x.url));
   const next = nextPlayable(eps, n);
   const allowed = !!ep && hasEpisodeAccess(ep, state.unlocked, FREE_EPISODES, owned);
   const completed = useRef(false);
@@ -90,6 +93,13 @@ export function Player() {
       if (local) {
         setSrc(offline.src(local.video));
         if (local.audio) setAudioSrc(offline.src(local.audio));
+        const saved = local.subs?.[state.subLang];
+        if (saved) {
+          try {
+            subBlob = URL.createObjectURL(new Blob([await (await fetch(offline.src(saved))).text()], {type:"text/vtt"}));
+            if (live) setSubSrc(subBlob); else URL.revokeObjectURL(subBlob);
+          } catch { /* altyazı okunamadı: video altyazısız oynar */ }
+        }
         return;
       }
       try {
@@ -208,19 +218,20 @@ export function Player() {
           <button onClick={()=>setCountdown(null)} aria-label={t("cancel_next")}><X/></button>
         </div>}
       </div>
-      <div className="mx-5 mt-3 grid grid-cols-2 gap-3">
-        <label className="block"><span className="text-xs font-semibold text-muted-foreground">{t("audio_lang")}</span>
+      {/* Ses dili yalnızca birden çok seslendirme varsa seçilir; yoksa dizinin konuşma dili yazar. Sözsüz dizide ikisi de yoktur. */}
+      {speech && <div className="mx-5 mt-3 grid grid-cols-2 gap-3">
+        {audioLangs.length > 1 ? <label className="block"><span className="text-xs font-semibold text-muted-foreground">{t("audio_lang")}</span>
           <select aria-label={t("audio_lang")} value={state.audioLang} onChange={e=>{const v=e.target.value as Lang;update(s=>({...s,audioLang:v}));}} className="mt-1 w-full rounded-2xl border bg-card px-3 py-2 text-sm">
-            {LANGS.map(l=><option key={l} value={l}>{LANG_NAMES[l]}</option>)}
-          </select></label>
+            {audioLangs.map(l=><option key={l} value={l}>{LANG_NAMES[l]}</option>)}
+          </select></label> : <div><span className="text-xs font-semibold text-muted-foreground">{t("audio_lang")}</span>
+          <p className="mt-1 rounded-2xl border bg-card px-3 py-2 text-sm">{LANG_NAMES[speech]}</p></div>}
         <label className="block"><span className="text-xs font-semibold text-muted-foreground">{t("sub_lang")}</span>
           <select aria-label={t("sub_lang")} value={state.subLang} onChange={e=>{const v=e.target.value as SubLang|"off";update(s=>({...s,subLang:v}));}} className="mt-1 w-full rounded-2xl border bg-card px-3 py-2 text-sm">
             <option value="off">{t("sub_off")}</option>
             {SUB_LANGS.map(l=><option key={l} value={l}>{SUB_NAMES[l]}</option>)}
           </select></label>
-      </div>
-      {trackStatus(ep,"audio",state.audioLang)!=="ready" && <p className="mx-5 mt-3 text-xs text-muted-foreground">{t("dub_missing",{lang:LANG_NAMES[state.audioLang]})}</p>}
-      {state.subLang!=="off" && trackStatus(ep,"subs",state.subLang)!=="ready" && <p className="mx-5 mt-3 text-xs text-muted-foreground">{t("sub_missing",{lang:SUB_NAMES[state.subLang]})}</p>}
+      </div>}
+      {speech && state.subLang!=="off" && trackStatus(ep,"subs",state.subLang)!=="ready" && <p className="mx-5 mt-3 text-xs text-muted-foreground">{t("sub_missing",{lang:SUB_NAMES[state.subLang]})}</p>}
       <label className="m-5 flex items-center gap-3 rounded-2xl bg-card p-4 text-sm"><input type="checkbox" checked={autoplay} onChange={e=>{setAutoplay(e.target.checked);localStorage.setItem("amc-autoplay",String(e.target.checked));setCountdown(null);}}/>{t("autoplay")}</label>
       {next && <button onClick={goNext} className="mx-5 rounded-full bg-primary px-5 py-3">{t("episode")} {next.n} · {t("watch_now")}</button>}
       {!next && <p className="m-5 text-sm text-muted-foreground">{tr("Şu anda başka yayımlanmış bölüm yok.","No further published episode is available.")}</p>}

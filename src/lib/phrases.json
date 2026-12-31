@@ -2319,26 +2319,6 @@
   "vi": "Trò chơi Kho Giấc Mơ và hơn thế.",
   "zh": "梦境档案游戏等。"
  },
- "New drama series are on the way.": {
-  "ar": "مسلسلات درامية جديدة قادمة.",
-  "bn": "নতুন ড্রামা সিরিজ আসছে।",
-  "de": "Neue Dramaserien sind unterwegs.",
-  "es": "Llegan nuevas series dramáticas.",
-  "fr": "De nouvelles séries dramatiques arrivent.",
-  "hi": "नई ड्रामा सीरीज़ आने वाली हैं।",
-  "id": "Serial drama baru segera hadir.",
-  "it": "Nuove serie drammatiche in arrivo.",
-  "ja": "新作ドラマがまもなく登場。",
-  "ko": "새 드라마 시리즈가 곧 공개됩니다.",
-  "mr": "नवीन नाट्य मालिका येत आहेत.",
-  "pt": "Novas séries de drama a caminho.",
-  "ru": "Новые драмы уже скоро.",
-  "ta": "புதிய நாடகத் தொடர்கள் வருகின்றன.",
-  "te": "కొత్త డ్రామా సిరీస్‌లు రాబోతున్నాయి.",
-  "ur": "نئی ڈراما سیریز آ رہی ہیں۔",
-  "vi": "Phim chính kịch mới sắp ra mắt.",
-  "zh": "新剧情剧即将上线。"
- },
  "See all": {
   "ar": "عرض الكل",
   "bn": "সব দেখুন",
@@ -2518,5 +2498,25 @@
   "ur": "جلد اسکرین پر",
   "vi": "Sắp lên sóng",
   "zh": "即将上映"
+ },
+ "Heartfelt series that feel like films.": {
+  "ar": "مسلسلات مؤثرة بطعم الأفلام.",
+  "bn": "সিনেমার মতো হৃদয়ছোঁয়া সিরিজ।",
+  "de": "Gefühlvolle Serien wie im Kino.",
+  "es": "Series emotivas que se sienten como películas.",
+  "fr": "Des séries émouvantes dignes du cinéma.",
+  "hi": "फ़िल्मों जैसी दिल छू लेने वाली सीरीज़।",
+  "id": "Serial menyentuh hati yang terasa seperti film.",
+  "it": "Serie emozionanti che sembrano film.",
+  "ja": "映画のような心温まるシリーズ。",
+  "ko": "영화 같은 감동적인 시리즈.",
+  "mr": "चित्रपटासारख्या हृदयस्पर्शी मालिका.",
+  "pt": "Séries emocionantes que parecem filmes.",
+  "ru": "Трогательные сериалы, похожие на кино.",
+  "ta": "திரைப்படம் போன்ற மனதைத் தொடும் தொடர்கள்.",
+  "te": "సినిమాల్లాంటి హృద్యమైన సిరీస్‌లు.",
+  "ur": "فلموں جیسی دل چھو لینے والی سیریز۔",
+  "vi": "Những bộ phim dài tập xúc động như phim điện ảnh.",
+  "zh": "如电影般动人的剧集。"
  }
 }

@@ -142,16 +142,9 @@ function Index() {
   const grownUps = (<>
     <section className="mt-5 px-4">
       <h2 className="text-xl text-epic-soft">{s("Sinema", "Cinema")}</h2>
-      <p className="text-xs text-muted-foreground">{s("Yeni drama dizileri yolda.", "New drama series are on the way.")}</p>
+      <p className="text-xs text-muted-foreground">{s("Film tadında, duygu dolu diziler.", "Heartfelt series that feel like films.")}</p>
     </section>
     {newDramas.length > 0 && <SeriesGrid series={newDramas} cols={2} badge={s("Yeni", "New")} />}
-    {/* Yakında: henüz bölümü yayında olmayan yeni dizi, yalnızca afişiyle. */}
-    <section className="mt-3 px-4">
-      <button onClick={() => toast.info(s("{name} yakında geliyor. Erken izleme açıldığında burada görünecek.", "{name} is coming soon. Early access will appear here when it opens.", { name: "The Letter at Door 7" }))} className="relative block w-32 text-start">
-        <img src="/trailers/letter-door-7_poster.jpg" alt="The Letter at Door 7 · 7 Numaradaki Mektup" loading="lazy" className="aspect-[2/3] w-full rounded-2xl object-cover" />
-        <span className="absolute left-1.5 top-1.5 rounded-full bg-black/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-gold">{s("Yakında", "Coming soon")}</span>
-      </button>
-    </section>
   </>);
   // Kategoriler: en yeni dizi her zaman başta.
   const inCategory = (key: string) => {
@@ -201,7 +194,7 @@ function Index() {
         <h2 className="text-xl text-epic-soft">{titles[tab]}</h2>
         {list.length === 0 && <p className="py-8 text-center text-sm text-muted-foreground">{s("Yeni diziler yolda.", "New series are on the way.")}</p>}
       </section>
-      {list.length > 0 && <SeriesGrid series={list} badge={tab === "new" ? s("Yeni", "New") : undefined} />}
+      {list.length > 0 && <SeriesGrid series={list} />}
       {tab === "drama" && grownUps}
     </>);
   };

@@ -141,7 +141,7 @@ function Index() {
   const newDramas = goingSorted.filter((g) => NEW_DRAMA_SLUGS.includes(g.slug));
   const grownUps = (<>
     <section className="mt-5 px-4">
-      <h2 className="text-xl text-epic-soft">{s("Sinema", "Cinema")}</h2>
+      <h2 className="text-xl text-epic-soft">{s("Sinema Dizileri", "Cinema Series")}</h2>
       <p className="text-xs text-muted-foreground">{s("Film tadında, duygu dolu diziler.", "Heartfelt series that feel like films.")}</p>
     </section>
     {newDramas.length > 0 && <SeriesGrid series={newDramas} cols={2} badge={s("Yeni", "New")} />}
@@ -181,9 +181,9 @@ function Index() {
             <span className="mt-0.5 block text-xs font-bold text-white/90">{s("Film gibi kısa diziler", "Cinematic short series")}</span>
           </span>
         </button>
+        {grownUps}
         {Object.keys(titles).map((key) => row(key, titles[key]!, inCategory(key), go))}
         {row("kids", s("Büyümeyen Çocuklar", "Kids at Heart"), older.slice(12), go)}
-        {grownUps}
         <button onClick={() => go("kids")} className="mx-auto mt-5 block rounded-full bg-gold px-6 py-2 text-sm font-extrabold text-black">
           {s("Tüm diziler ve oyunlar", "All series & games")}
         </button>
@@ -195,7 +195,6 @@ function Index() {
         {list.length === 0 && <p className="py-8 text-center text-sm text-muted-foreground">{s("Yeni diziler yolda.", "New series are on the way.")}</p>}
       </section>
       {list.length > 0 && <SeriesGrid series={list} />}
-      {tab === "drama" && grownUps}
     </>);
   };
   const openCharacter = (ch: UpcomingCharacter) => (ch.video ? setPlay({ src: ch.video, title: ch.name, poster: ch.poster, vertical: true }) : offline());

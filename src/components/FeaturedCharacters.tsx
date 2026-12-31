@@ -252,12 +252,12 @@ export function FeaturedCharacters({
           {([
             { key: "new", label: s("Yeni", "New"), icon: Sparkles },
             { key: "popular", label: s("Popüler", "Popular"), icon: Flame },
+            { key: "adults", label: s("Sinema Dizileri", "Cinema Series"), icon: Clapperboard },
             { key: "drama", label: s("Drama", "Drama"), icon: Drama },
             { key: "fantasy", label: s("Fantastik", "Fantasy"), icon: WandSparkles },
             { key: "scifi", label: s("Bilim Kurgu", "Sci-Fi"), icon: Rocket },
             { key: "comedy", label: s("Komedi", "Comedy"), icon: Laugh },
             { key: "kids", label: s("Büyümeyen Çocuklar", "Kids at Heart"), icon: ToyBrick },
-            { key: "adults", label: s("Sinema", "Cinema"), icon: Clapperboard },
           ] as const).map((m) => (
             <button key={m.key} onClick={() => setTab(m.key)} aria-pressed={tab === m.key} className={`${tile} ${tab === m.key ? "border-gold bg-gold text-black" : "border-gold/25 bg-card text-foreground"}`}>
               <m.icon className={`h-5 w-5 ${tab === m.key ? "text-black" : "text-gold"}`} />

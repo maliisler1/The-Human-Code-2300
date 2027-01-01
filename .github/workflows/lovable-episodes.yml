@@ -51,7 +51,7 @@ jobs:
                       raise
 
           # Aktarılan diziler (yeni dizi eklenince buraya ve aşağıdaki altyazı adımına yazılır).
-          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri','lumi','kurtarma-ekibi','pip','juno','kagittan-turna','fener-yolu','sky-under-ice','cat-who-knocks','letter-door-7','the-girl-nobody-wanted']
+          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri','lumi','kurtarma-ekibi','pip','juno','kagittan-turna','fener-yolu','sky-under-ice','cat-who-knocks','letter-door-7','the-girl-nobody-wanted','the-great-christmas-mix-up']
           files = []
           for slug in SERIES:
               files += sorted(glob.glob('diziler/' + slug + '/assets/out/Bolum*.mp4'), key=lambda p: int(re.search(r'Bolum(\d+)', p).group(1)))[:20]
@@ -122,7 +122,7 @@ jobs:
           LANGS = ['tr','en','zh','hi','es','ar','fr','bn','pt','ru','id','ur','de','ja','mr','te','ta','vi','it','ko']
           ok = 0
           vtts = []
-          for slug in ['the-girl-nobody-wanted','letter-door-7','cat-who-knocks','sky-under-ice','fener-yolu','kagittan-turna']:
+          for slug in ['the-great-christmas-mix-up','the-girl-nobody-wanted','letter-door-7','cat-who-knocks','sky-under-ice','fener-yolu','kagittan-turna']:
               vtts += sorted(glob.glob('diziler/' + slug + '/assets/altyazi/bolum-*/*.vtt'))
           for f in vtts:
               if os.path.basename(f)[:-4] not in LANGS: continue

@@ -83,6 +83,9 @@ jobs:
 
 
   altyazi:
+    # Yeni dizinin kaydı ilk bölüm yüklenince açılır; altyazılar ondan sonra gider.
+    needs: upload
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

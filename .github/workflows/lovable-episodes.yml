@@ -14,7 +14,7 @@ concurrency:
 jobs:
   upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Video süre desteği
@@ -51,7 +51,7 @@ jobs:
                       raise
 
           # Aktarılan diziler (yeni dizi eklenince buraya ve aşağıdaki altyazı adımına yazılır).
-          SERIES = ['the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri','lumi','kurtarma-ekibi','pip','juno','kagittan-turna','fener-yolu','sky-under-ice','cat-who-knocks','letter-door-7','the-girl-nobody-wanted','the-great-christmas-mix-up','the-galaxy-hotel']
+          SERIES = ['the-galaxy-hotel', 'the-human-code-2300', 'kayip-tren', 'gezegen-hatasi', 'yapay-aile', 'robot-okulu', 'son-kutuphaneci', 'ruya-arsivi','sessiz-sehir','kucuk-robot','yarinin-mucitleri','lumi','kurtarma-ekibi','pip','juno','kagittan-turna','fener-yolu','sky-under-ice','cat-who-knocks','letter-door-7','the-girl-nobody-wanted','the-great-christmas-mix-up']
           files = []
           for slug in SERIES:
               files += sorted(glob.glob('diziler/' + slug + '/assets/out/Bolum*.mp4'), key=lambda p: int(re.search(r'Bolum(\d+)', p).group(1)))[:20]
